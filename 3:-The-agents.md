@@ -5,7 +5,7 @@ It can be executed from the command line and thus be triggered from inside scrip
 ### Command line example
 When executed without any switch the help text is shown  
 **java -cp "C:\Users\micke\workspace\jVakt\bin" Jvakt.RptToJv**  
-response:
+response:  
 _-- Inet: Acer-Predator/192.168.1.191_  
 
 _RptToDW 1.0 Date 2017-02-01_01_  
