@@ -17,4 +17,13 @@ it checks for timeouts. i.e. where the agents has failed to report the status in
 It checks for reported errors where the accepted number of errors has been exceeded.
 If an OK has been received any corresponding errors in the console is removed.
 It triggers a plugin for the agent is such is registered.
+
+## SendMail.java
+SendMail sends mail showing the involved row whenever the status has changed either way. 
+
+## SendMailSTS.java
+SendMailSTS is meant to be executed at regular intervals. e.g. every second hour.
+It sends the current status. Usually it will show a healthy organization.
+It's up to the on-call-duty person to react if an expected status mail doesn't appear.
  
+
