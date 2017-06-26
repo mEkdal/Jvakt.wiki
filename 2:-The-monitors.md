@@ -5,7 +5,7 @@ monIpPorts is meant to be executed on regular intervals e.g. every 5 minutes.
 The input is read from text files with the text monIpPorts in its name and the suffix .csv.  
 e.g monIpPorts_SAP.csv  
 A row can look like this:   
-Google;www.google.se;80;Mickes sdf telefon  
+_**Google;www.google.se;80;Mickes sdf telefon**_  
 The first field (Google in this instance) is the ID.  
 Second field is the hostname of the server. An IP-address is also okay.  
 The third field is the port number to check.  
