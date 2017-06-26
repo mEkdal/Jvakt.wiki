@@ -36,7 +36,7 @@ _**Google;www.google.se;80;;Google;Check access to search engine IP address**_
 The first field (Google in this instance) is the ID.  
 Second field is the host name of the server. An IP-address is also okay.  
 The third field is the port number to check.  
-The fourth field is the webfile. (i.e. the part of the URL after the / )
-The fifth field is a an expected response test from the web-server.
+The fourth field is the webfile. (i.e. the part of the URL after the / )  
+The fifth field is a an expected response test from the web-server.  
 The sixth field is a descriptive field.
   
