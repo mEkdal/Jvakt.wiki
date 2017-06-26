@@ -18,7 +18,7 @@ If it fail it will make a second try using the ping command found in the OS.
 The status will be sent to the server instance by use of the class sendMsg.
 monIpAddr is meant to be executed on regular intervals e.g. every 5 minutes.
 The input is read from text files with the text monIpAddr in its name and the suffix .csv.  
-e.g monIpPorts_IBM.csv  
+e.g monIpAddr_IBM.csv  
 A row can look like this:   
 _**Google;www.google.se;Check access to search engine IP address**_  
 The first field (Google in this instance) is the ID.  
