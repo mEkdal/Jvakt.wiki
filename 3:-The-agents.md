@@ -18,5 +18,5 @@ _-ok      -> status=OK_
 _-err     -> status=ERR_  
 _-info    -> status=INFO_  
 _-sts     - default is OK_  
-_-body    - Any descriptive text_
+_-body    - Any descriptive text_  
 _-type    - R=repetetive I=immediate S=scheduled D=delete P=plugin A=active_  
