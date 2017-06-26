@@ -14,9 +14,9 @@ _by Michael Ekdal Perstorp Sweden._
 _-host    - default is 127.0.0.1_  
 _-port    - default is 1956_  
 _-id_  
-_-ok      -> status=OK_  
-_-err     -> status=ERR_  
-_-info    -> status=INFO_  
+_-ok      -> sts=OK_  
+_-err     -> sts=ERR_  
+_-info    -> sts=INFO_  
 _-sts     - default is OK_  
 _-body    - Any descriptive text_  
 _-type    - R=repetetive I=immediate S=scheduled D=delete P=plugin A=active_  
