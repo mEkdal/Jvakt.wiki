@@ -11,3 +11,10 @@ It is syncronized which means the update of the database will be made one update
 ServerThread parses the message from the client. Then it disconnects from the client and sends the message as an object to the DBupdate instance and waits until it has finished.
 A number of ServerThread's might be active at the same time waiting for the DBupdate to finish.
  
+## CheckStatus.java
+CheckStatus keeps the console up to date.
+it checks for timeouts. i.e. where the agents has failed to report the status in time.
+It checks for reported errors where the accepted number of errors has been exceeded.
+If an OK has been received any corresponding errors in the console is removed.
+It triggers a plugin for the agent is such is registered.
+ 
