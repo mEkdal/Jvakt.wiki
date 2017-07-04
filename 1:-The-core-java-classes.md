@@ -44,3 +44,15 @@ console.java uses also the three clases **consoleCR.java**, **consoleDM.java** a
 
 javaw -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console
 
+## console2html.java
+console2html creates a html file with the status.   
+The file **console.properties** is read and the following parameters need to be present:  
+database = Jvakt  
+dbuser = console  
+dbpassword = Jvakt
+dbhost = localhost  
+dbport = 5433  
+jvhost = 127.0.0.1  
+jvport = 1956  
+
+java -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console2html
