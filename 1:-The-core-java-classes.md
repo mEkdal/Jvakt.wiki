@@ -42,4 +42,5 @@ jvport = 1956
 
 console.java uses also the three clases **consoleCR.java**, **consoleDM.java** and **consoleROW.java**.  
 
+javaw -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console
 
