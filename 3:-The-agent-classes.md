@@ -31,9 +31,11 @@ It expects three text files to be present, CheckLogs.srch, CheckLogs.okay and Ch
 
 
 The parameters and their meaning are:   
--dir = The name of the directory to scan, like **-dir c:\\Temp\**  
+-dir = The name of the directory to scan, like **-dir c:\Temp\**  
 -suf = The suffix of the files you want to include in the scan, like **-suf .log**  
 -pos = Text that must be contained in the file names, like **-pos glassfish**  
 -id  = Used as identifier in monitoring system.  
 -psav= A switch that saves the position of the scanned file until next scan. No rename of the logfile is made.  
 -ren = A switch that makes the scanned file be renamed instead of saving position.
+
+java -cp "C:\jVakt\bin;C:postgresql-9.4.1211.jar" Jvakt.CheckLogs -dir c:\logs\ -suf .log -id TestSystemA -psav
