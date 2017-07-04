@@ -29,4 +29,15 @@ It's up to the on-call-duty person to react if an expected status mail doesn't a
 ## SendMsg.java
 SendMsg is used by other classes to send messages to the server instance.
 
+## console.java
+console is a GUI program used to keep an eye of the status while present at work.   
+The file **console.properties** is read and the following parameters need to be present:  
+database = Jvakt  
+dbuser = console  
+dbpassword = Jvakt
+dbhost = localhost  
+dbport = 5433  
+jvhost = 127.0.0.1  
+jvport = 1956  
+
 
