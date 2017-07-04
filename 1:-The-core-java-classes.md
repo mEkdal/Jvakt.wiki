@@ -40,4 +40,6 @@ dbport = 5433
 jvhost = 127.0.0.1  
 jvport = 1956  
 
+console.java uses also the three clases **consoleCR.java**, **consoleDM.java** and **consoleROW.java**.  
+
 
