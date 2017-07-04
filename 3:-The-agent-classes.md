@@ -28,6 +28,7 @@ It expects three text files to be present, CheckLogs.srch, CheckLogs.okay and Ch
 **CheckLogs.srch** must contain error strings to search for. e.g. **ORA-**  
 **CheckLogs.okay** Can be empty. Strings considered okay even when triggered by the CheckLogs.srch file. e.g. **ORA-01013**   
 **CheckLogs.srch** Can be empty. Can contain strings that must be present. e.g. **Successfull transfer**   
+It needs the jVakt.properties file containing jvphost and jvport.
 
 
 The parameters and their meaning are:   
