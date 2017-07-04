@@ -20,3 +20,20 @@ _-info    -> sts=INFO_
 _-sts     - default is OK_  
 _-body    - Any descriptive text_  
 _-type    - R=repetetive I=immediate S=scheduled D=delete P=plugin A=active_  
+
+## CheckLogs.java
+CheckLogs is used to check text file based logs of different types.
+It can be executed from the command line.   
+It expects three text files to be present, CheckLogs.srch, CheckLogs.okay and CheckLogs.must.   
+CheckLogs.srch must contain error strings to search for. e.g. **ORA-**
+CheckLogs.okay Can be empty. Strings considered okay even when triggered by the CheckLogs.srch file. e.g. **ORA-01013**   
+CheckLogs.srch Can be empty. Can contain strings that must be present. e.g. **Successfull transfer**   
+
+
+The parameters and their meaning are:   
+-dir = The name of the directory to scan, like **-dir c:\\Temp\**  
+-suf = The suffix of the files you want to include in the scan, like **-suf .log**  
+-pos = Text that must be contained in the file names, like **-pos glassfish**  
+-id  = Used as identifier in monitoring system.  
+-psav= A switch that saves the position of the scanned file until next scan. No rename of the logfile is made.  
+-ren = A switch that makes the scanned file be renamed instead of saving position.
