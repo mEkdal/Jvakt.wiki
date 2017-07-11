@@ -1,6 +1,13 @@
 ## RptToJv.java
 RptToJv is the main class to be used by agent reporting.
-It can be executed from the command line and thus be triggered from inside scripts and other system where a command can be called.
+It can be executed from the command line and thus be triggered from inside scripts and other system where a command can be called.  
+
+### Type of report
+The type of the report is important.
+R is the preferred type to use whenever possible. It requires the agent to report the status of the object at regular intervals. If the agent fails to report the status the server side will notice lateness and issue a warning.
+S is used when a event is monitored happen every day or a specific weekday. e.g. use RptToJv.java in backup scripts to monitor the backups. A warning will be issued when the report is late.   
+I is used at any time to send a warning or information to the console. No lateness tests are possible.    
+
 
 ### Command line example
 When executed without any switch the help text is shown  
@@ -19,7 +26,7 @@ _-err     -> sts=ERR_
 _-info    -> sts=INFO_  
 _-sts     - default is OK_  
 _-body    - Any descriptive text_  
-_-type    - R=repetetive I=immediate S=scheduled D=delete P=plugin A=active_  
+_-type    - R=repetetive I=immediate S=scheduled_  
 
 ## CheckLogs.java
 CheckLogs is used to check text file based logs of different types.
