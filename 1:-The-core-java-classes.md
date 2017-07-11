@@ -22,7 +22,7 @@ It triggers a plugin for the agent is such is registered.
 SendMail sends mail showing the involved row whenever the status has changed either way. 
 
 ## SendMailSTS.java
-SendMailSTS is meant to be executed at regular intervals. e.g. every second hour.
+SendMailSTS is meant to be executed at regular intervals. e.g. every hour.
 It sends the current status. Usually it will show a healthy organization.
 It's up to the on-call-duty person to react if an expected status mail doesn't appear.
  
