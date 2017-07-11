@@ -25,7 +25,12 @@ SendMail sends mail showing the involved row whenever the status has changed eit
 SendMailSTS is meant to be executed at regular intervals. e.g. every hour.
 It sends the current status. Usually it will show a healthy organization.
 It's up to the on-call-duty person to react if an expected status mail doesn't appear.
- 
+
+### Colors  
+Magenta - is a serious error. The difference from red is the value in the importance column is below 3.    
+Red     - is identified as a warning.The difference from magenta is the value in the importance column is 3 or higher.    
+Yellow  - is identified as a warning no matter the importance. It's because the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
+      
 ## SendMsg.java
 SendMsg is used by other classes to send messages to the server instance.
 
