@@ -4,7 +4,7 @@ The jar file postgresql-9.4.1211.jar is used during the development.
 ## create the database   
 CREATE DATABASE "Jvakt"
   WITH ENCODING='UTF8'
-       OWNER="ITOC"
+       OWNER="Jvakt"
        CONNECTION LIMIT=-1;
 
 ## create the Status table   
