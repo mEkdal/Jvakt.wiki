@@ -41,7 +41,6 @@ CREATE TABLE IF NOT EXISTS Status (
 	PRIMARY KEY ( id, prio, type ));  
   
 COMMENT ON TABLE status IS 'Status of the agents';  
-/* Comment for the columns */  
 COMMENT ON COLUMN status.state   IS 'A=Active I=Inactive D=Dormant';  
 COMMENT ON COLUMN status.id     IS 'Descriptive key';  
 COMMENT ON COLUMN status.prio    IS '1=7/24 2=not nigths 3=Office hours 4=Info';  
