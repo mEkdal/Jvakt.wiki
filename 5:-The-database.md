@@ -11,7 +11,6 @@ CREATE ROLE console LOGIN
   ENCRYPTED PASSWORD 'md57fb7257b8a1c9fc9b0e5d19b7d9dc073'  
   NOSUPERUSER INHERIT NOCREATEDB NOCREATEROLE NOREPLICATION;  
 
-
 ## create the database   
 CREATE DATABASE "Jvakt"
   WITH ENCODING='UTF8'
@@ -80,4 +79,6 @@ COMMENT ON COLUMN Console.type    IS 'R=Repeated I=Immediate S=Scheduled';
 COMMENT ON COLUMN Console.condat  IS 'The time of latest console update';  
 COMMENT ON COLUMN Console.status  IS 'OKAY or not';  
 COMMENT ON COLUMN Console.body    IS 'text by the agent';  
+
+GRANT select on console to "console";
 
