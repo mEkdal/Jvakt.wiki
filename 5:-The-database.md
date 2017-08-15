@@ -70,6 +70,7 @@ CREATE TABLE IF NOT EXISTS Console (
 	credat 	timestamp,  
 	status 	varCHAR(255) not null,  
 	body	varCHAR(255),  
+	agent	varCHAR(255),  
 	PRIMARY KEY ( id, prio, type, credat ));  
   
 COMMENT ON TABLE status IS 'Status to operator';  
@@ -81,6 +82,8 @@ COMMENT ON COLUMN Console.condat  IS 'The time of latest console update';
 COMMENT ON COLUMN Console.credat  IS 'The time when row was added';  
 COMMENT ON COLUMN Console.status  IS 'OKAY or not';  
 COMMENT ON COLUMN Console.body    IS 'text by the agent';  
+COMMENT ON COLUMN Console.agent   IS 'Description of the reporting agent';  
+
 
 GRANT select on console to "console";
 
