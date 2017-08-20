@@ -1,8 +1,10 @@
 
 
-Jvakt is intended to be reactive, not proactive. The main goal is to keep track of the status while out of office. The console app will make it easy to keep track of the status while in office.
+Jvakt is intended to be reactive, not proactive. 
 
-A problem will show up in the console and/or trigger a mail.
+The main goal is to keep track of the status while out of office. The console app will make it easy to keep track of the status while in office.
+
+A problem will show up in the console and maybe trigger a mail depending of if the rules are fully filled.
 
 A server is always active to receive the status updates from the monitors and agents. The server then updates the tables in the database.
 
