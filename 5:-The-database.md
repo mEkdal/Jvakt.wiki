@@ -98,7 +98,7 @@ CREATE TABLE IF NOT EXISTS ConsoleHst (
 	status 	varCHAR(255) not null,  
 	body	varCHAR(255),  
 	agent	varCHAR(255),  
-	PRIMARY KEY ( id, prio, type, credat ));  
+	PRIMARY KEY ( credat ));  
   
 COMMENT ON TABLE status IS 'Status to operator';  
 COMMENT ON COLUMN Console.credat  IS 'The time when row was added';  
