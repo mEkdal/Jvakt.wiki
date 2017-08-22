@@ -73,7 +73,7 @@ CREATE TABLE IF NOT EXISTS Console (
 	agent	varCHAR(255),  
 	PRIMARY KEY ( id, prio, type, credat ));  
   
-COMMENT ON TABLE status IS 'Status to operator';  
+COMMENT ON TABLE Console IS 'Status to operator';  
 COMMENT ON COLUMN Console.count   IS '#Duplicates';  
 COMMENT ON COLUMN Console.id      IS 'Id';  
 COMMENT ON COLUMN Console.prio    IS '1=7/24 2=not nigths 3=Office hours 4=Info';  
@@ -100,16 +100,16 @@ CREATE TABLE IF NOT EXISTS ConsoleHst (
 	agent	varCHAR(255),  
 	PRIMARY KEY ( credat ));  
   
-COMMENT ON TABLE status IS 'Status to operator';  
-COMMENT ON COLUMN Console.credat  IS 'The time when row was added';  
-COMMENT ON COLUMN Console.deldat  IS 'The time when the row was deleted';  
-COMMENT ON COLUMN Console.count   IS '#Duplicates';  
-COMMENT ON COLUMN Console.id      IS 'Id';  
-COMMENT ON COLUMN Console.prio    IS '1=7/24 2=not nigths 3=Office hours 4=Info';  
-COMMENT ON COLUMN Console.type    IS 'R=Repeated I=Immediate S=Scheduled';  
-COMMENT ON COLUMN Console.status  IS 'OKAY or not';  
-COMMENT ON COLUMN Console.body    IS 'text by the agent';  
-COMMENT ON COLUMN Console.agent   IS 'Description of the reporting agent';  
+COMMENT ON TABLE ConsoleHst IS 'Console history';  
+COMMENT ON COLUMN ConsoleHst.credat  IS 'The time when row was added';  
+COMMENT ON COLUMN ConsoleHst.deldat  IS 'The time when the row was deleted';  
+COMMENT ON COLUMN ConsoleHst.count   IS '#Duplicates';  
+COMMENT ON COLUMN ConsoleHst.id      IS 'Id';  
+COMMENT ON COLUMN ConsoleHst.prio    IS '1=7/24 2=not nigths 3=Office hours 4=Info';  
+COMMENT ON COLUMN ConsoleHst.type    IS 'R=Repeated I=Immediate S=Scheduled';  
+COMMENT ON COLUMN ConsoleHst.status  IS 'OKAY or not';  
+COMMENT ON COLUMN ConsoleHst.body    IS 'text by the agent';  
+COMMENT ON COLUMN ConsoleHst.agent   IS 'Description of the reporting agent';  
 
 
 GRANT select on console to "console";
