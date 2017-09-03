@@ -98,7 +98,7 @@ CREATE TABLE IF NOT EXISTS ConsoleHst (
 	status 	varCHAR(255) not null,  
 	body	varCHAR(255),  
 	agent	varCHAR(255),  
-	PRIMARY KEY ( credat ));  
+	PRIMARY KEY ( credat, id, prio, type ));  
   
 COMMENT ON TABLE ConsoleHst IS 'Console history';  
 COMMENT ON COLUMN ConsoleHst.credat  IS 'The time when row was added';  
