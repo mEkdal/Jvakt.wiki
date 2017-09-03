@@ -112,4 +112,4 @@ COMMENT ON COLUMN ConsoleHst.body    IS 'text by the agent';
 COMMENT ON COLUMN ConsoleHst.agent   IS 'Description of the reporting agent';  
 
 
-GRANT select on console to "console";
+GRANT select on consoleHst to "console";
