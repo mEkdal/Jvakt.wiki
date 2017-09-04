@@ -38,7 +38,9 @@ CREATE TABLE IF NOT EXISTS Status (
 	plugin	varCHAR(255),  
 	agent	varCHAR(255),  
 	PRIMARY KEY ( id, prio, type ));  
-  
+
+ALTER TABLE status ALTER COLUMN chkday TYPE character varying(255);
+
 COMMENT ON TABLE status IS 'Status of the agents';  
 COMMENT ON COLUMN status.state   IS 'A=Active I=Inactive D=Dormant';  
 COMMENT ON COLUMN status.id     IS 'Descriptive key';  
@@ -47,7 +49,7 @@ COMMENT ON COLUMN status.type    IS 'R=Repeated I=Immediate S=Scheduled';
 COMMENT ON COLUMN status.status  IS 'OKAY or not';  
 COMMENT ON COLUMN status.body    IS 'Any text delivered by the agent';  
 COMMENT ON COLUMN status.rptdat  IS 'The time of the agent report';  
-COMMENT ON COLUMN status.chkday  IS '*ALL *MON *TUE *WEEKDAY...';  
+COMMENT ON COLUMN status.chkday  IS '*ALL MON TUE... ';  
 COMMENT ON COLUMN status.chktim  IS 'The end time for check';  
 COMMENT ON COLUMN status.errors  IS 'Number of error status reported';  
 COMMENT ON COLUMN status.accerr  IS 'Number of errors accepted before a msg is triggered';  
