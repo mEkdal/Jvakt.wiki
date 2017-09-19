@@ -26,7 +26,7 @@ CREATE TABLE IF NOT EXISTS Status (
 	status 	varCHAR(255) not null,  
 	body	varCHAR(255),  
  	rptdat 	timestamp,  
-	chkday	CHAR(10),  
+	chkday	varCHAR(255),  
 	chktim	TIME,  
 	errors	integer,	  
 	accerr	integer,	  
@@ -38,8 +38,6 @@ CREATE TABLE IF NOT EXISTS Status (
 	plugin	varCHAR(255),  
 	agent	varCHAR(255),  
 	PRIMARY KEY ( id, prio, type ));  
-
-ALTER TABLE status ALTER COLUMN chkday TYPE character varying(255);
 
 COMMENT ON TABLE status IS 'Status of the agents';  
 COMMENT ON COLUMN status.state   IS 'A=Active I=Inactive D=Dormant';  
