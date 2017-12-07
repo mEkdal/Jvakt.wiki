@@ -36,8 +36,8 @@ CREATE TABLE IF NOT EXISTS Status (
  	condat	timestamp,  
 	info	varCHAR(255),  
 	plugin	varCHAR(255),  
-	agent	varCHAR(255),
-	sms 	varCHAR(1),
+	agent	varCHAR(255),   
+	sms 	varCHAR(1),   
         smsdat	timestamp,   
 	PRIMARY KEY ( id, prio, type ));  
 
