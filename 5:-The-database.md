@@ -37,8 +37,8 @@ CREATE TABLE IF NOT EXISTS Status (
 	info	varCHAR(255),  
 	plugin	varCHAR(255),  
 	agent	varCHAR(255), 
-	sms 	varCHAR(1),  
-	smsdat	timestamp,   
+	sms 	varCHAR(1),
+        smsdat	timestamp,   
 	PRIMARY KEY ( id, prio, type ));  
 
 COMMENT ON TABLE status IS 'Status of the agents';  
