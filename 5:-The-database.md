@@ -36,7 +36,9 @@ CREATE TABLE IF NOT EXISTS Status (
  	condat	timestamp,  
 	info	varCHAR(255),  
 	plugin	varCHAR(255),  
-	agent	varCHAR(255),  
+	agent	varCHAR(255), 
+	sms 	varCHAR(1),  
+	smsdat	timestamp,   
 	PRIMARY KEY ( id, prio, type ));  
 
 COMMENT ON TABLE status IS 'Status of the agents';  
@@ -51,13 +53,15 @@ COMMENT ON COLUMN status.chkday  IS '*ALL MON TUE... ';
 COMMENT ON COLUMN status.chktim  IS 'The end time for check';  
 COMMENT ON COLUMN status.errors  IS 'Number of error status reported';  
 COMMENT ON COLUMN status.accerr  IS 'Number of errors accepted before a msg is triggered';  
-COMMENT ON COLUMN status.msg     IS '1=tagged for to be handled bu the msg routine';  
+COMMENT ON COLUMN status.msg     IS 'Blank,M,R,S or T. To be handled by the msg routine';  
 COMMENT ON COLUMN status.msgdat  IS 'Time the msg routine was triggered';  
 COMMENT ON COLUMN status.console IS 'C=tagged for to be shown/removed on/from the console';  
 COMMENT ON COLUMN status.condat  IS 'Time the console was updated';  
 COMMENT ON COLUMN status.info    IS 'Description of the checkpoint';  
 COMMENT ON COLUMN status.plugin  IS 'The plugin to run when msg is triggered';  
 COMMENT ON COLUMN status.agent   IS 'Description of the reporting agent';  
+COMMENT ON COLUMN status.sms     IS 'Blank,M,R,S or T. To be handled by the SMS routine';  
+COMMENT ON COLUMN status.smsdat  IS 'Time the SMS routine was triggered';  
 
 
 ## create the console table   
