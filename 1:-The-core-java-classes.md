@@ -19,10 +19,17 @@ If an OK has been received any corresponding errors in the console is removed.
 It triggers a plugin for the agent is such is registered.
 
 ## SendMail.java
-SendMail sends mail showing the involved row whenever the status has changed either way. 
+SendMail sends mail whenever the status has changed either way. 
 The prio must be below 30. It is used for more important issues to mail interested parties.
 SendMail sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
 The property toEmail in file **jVakt.properties** is read to decide the interested parties.
+
+## SendSMS.java
+SendSMS sends a SMS text message whenever the status has changed either way. 
+The prio must be below 30. It is used for more important issues to SMS text interested parties.
+SendSMS sends SMS text decided by the CheckStatus program. The Status table is read and updated regarding SMS issues.
+The property toSMS in file **jVakt.properties** is read to decide the interested parties.
+To send SMS via a "**Cinterion MC55i Terminal GPRS modem with serial conn**" and a "**W&T COM Port Redirector**" that connects the terminal to ethernet.
 
 
 ## SendMail30.java
