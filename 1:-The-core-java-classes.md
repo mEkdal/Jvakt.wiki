@@ -4,15 +4,15 @@ It starts a single instance of DBupdate instance and listen for connections on a
 When a new connection is made it is transferred to a new instance of the ServerThread which from now on handle the communication while the server is waiting for new connections. 
 
 ## DBupdate.java
-DBupdate is meant to be the single instance to handle the update logic.
-It is syncronized which means the update of the database will be made one update after anohter.
+DBupdate is started by Server.java and is a single instance tasked to handle the database update logic.
+It is synchronized which means the update of the database will be made one update after another.
 
 ## ServerThread.java
 ServerThread parses the message from the client. Then it disconnects from the client and sends the message as an object to the DBupdate instance and waits until it has finished.
-A number of ServerThread's might be active at the same time waiting for the DBupdate to finish.
+A number of ServerThread might be active at the same time waiting for the DBupdate to finish.
  
 ## CheckStatus.java
-CheckStatus keeps the console up to date.
+CheckStatus read the status table and keeps the status codes and the console table up to date.
 it checks for timeouts. i.e. where the agents has failed to report the status in time.
 It checks for reported errors where the accepted number of errors has been exceeded.
 If an OK has been received any corresponding errors in the console is removed.
@@ -22,34 +22,34 @@ It triggers a plugin for the agent is such is registered.
 SendMail sends mail showing the involved row whenever the status has changed either way. 
 The prio must be below 30. It is used for more important issues to mail interested parties.
 SendMail sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
-The property toEmail in file jVakt.properties is read to decide the interested parties.
+The property toEmail in file **jVakt.properties** is read to decide the interested parties.
 
 
 ## SendMail30.java
 SendMail30 sends mail whenever a status row has changed either way.
 The prio must be 30 and above. It is used for lesser important issues to be able to mail interested parties.
 SendMail30 sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
-The file SendMail30-01.csv is read to decide the interested parties.
+The file **SendMail30-01.csv** is read to decide the interested parties.
  
 ## SendMailSTS.java
-SendMailSTS is meant to be executed at regular intervals. e.g. every hour.
-It sends the current status. Usually it will show a healthy organization.
+SendMailSTS is meant to be executed at regular intervals. e.g. every third hour.
+It sends the current status. Usually it will show a healthy status.
 It's up to the on-call-duty person to react if an expected status mail doesn't appear.
 
 ### Colors  
-Magenta - is a serious error. The difference from red is the value in the importance column is below 3.    
-Red     - is identified as a warning.The difference from magenta is the value in the importance column is 3 or higher.    
-Yellow  - is identified as a warning no matter the importance. It's because the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
+Magenta - is a serious error. The difference from red is the value in the importance column is below 30.    
+Red     - is a warning.The difference from magenta is the value in the importance column is 30 or higher.    
+Yellow  - is a warning no matter the importance. It's could be the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
       
 ## SendMsg.java
 SendMsg is used by other classes to send messages to the server instance.
 
 ## console.java
-console is a GUI program used to keep an eye of the status while present at work.   
+console is a GUI program used to keep an eye of the status while present at site.   
 The file **console.properties** is read and the following parameters need to be present:  
 database = Jvakt  
 dbuser = console  
-dbpassword = Jvakt
+dbpassword = pw
 dbhost = localhost  
 dbport = 5433  
 jvhost = 127.0.0.1  
@@ -64,7 +64,7 @@ console2html creates a html file with the status.
 The file **console.properties** is read and the following parameters need to be present:  
 database = Jvakt  
 dbuser = console  
-dbpassword = Jvakt
+dbpassword = pw
 dbhost = localhost  
 dbport = 5433  
 jvhost = 127.0.0.1  
