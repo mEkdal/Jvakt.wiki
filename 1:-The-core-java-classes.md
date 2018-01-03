@@ -20,7 +20,17 @@ It triggers a plugin for the agent is such is registered.
 
 ## SendMail.java
 SendMail sends mail showing the involved row whenever the status has changed either way. 
+The prio must be below 30. It is used for more important issues to mail interested parties.
+SendMail sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
+The property toEmail in file jVakt.properties is read to decide the interested parties.
 
+
+## SendMail30.java
+SendMail30 sends mail whenever a status row has changed either way.
+The prio must be 30 and above. It is used for lesser important issues to be able to mail interested parties.
+SendMail30 sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
+The file SendMail30-01.csv is read to decide the interested parties.
+ 
 ## SendMailSTS.java
 SendMailSTS is meant to be executed at regular intervals. e.g. every hour.
 It sends the current status. Usually it will show a healthy organization.
