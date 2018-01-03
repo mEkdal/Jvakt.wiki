@@ -56,7 +56,7 @@ console is a GUI program used to keep an eye of the status while present at site
 The file **console.properties** is read and the following parameters need to be present:  
 database = Jvakt  
 dbuser = console  
-dbpassword = pw
+dbpassword = pw   
 dbhost = localhost  
 dbport = 5433  
 jvhost = 127.0.0.1  
