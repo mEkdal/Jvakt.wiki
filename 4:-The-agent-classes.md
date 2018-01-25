@@ -47,4 +47,4 @@ The parameters and their meaning are:
 -psav= A switch that saves the position of the scanned file until next scan. No rename of the logfile is made.  
 -ren = A switch that makes the scanned file be renamed instead of saving position.
 
-java -cp "C:\jVakt\bin;C:postgresql-9.4.1211.jar" Jvakt.CheckLogs -dir c:\logs\ -suf .log -id TestSystemA -psav
+java -cp C:\jVakt\bin Jvakt.CheckLogs -dir c:\logs\ -suf .log -id TestSystemA -psav
