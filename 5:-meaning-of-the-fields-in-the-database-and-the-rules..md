@@ -1,4 +1,7 @@
 ## Meaning of the fields in the status table.
+Note that a row will be auto-created with default values.
+If one or more with a matching id is found all will be updated with the new status,
+
 ### state	A=Active I=Inactive D=Dormant
 Dormant means eny errors regarding the row is visible in the Console but no mail or SMS text messages are issued.
 
