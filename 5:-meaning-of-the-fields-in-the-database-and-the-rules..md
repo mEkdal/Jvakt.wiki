@@ -21,10 +21,10 @@ Any number below **30** will make it more important and the color magenta will b
 ## type	R=Repeated I=Immediate S=Scheduled
 The type field governs how the row will be handled.
 **R** will make Jvakt.CheckStatus expect the row to be updated at regular intervals. 
-Less than 20 minutes is expected or a time-out warning will be issued.
-**I** is an immediate message. It will be shown at once in the console. It is intended for impromptu messages that cannot be prepared for. e.g. a new type of error message fond in a log.
+Less than 20 minutes is expected or a time-out warning will be issued.       
+**I** is an immediate message. It will be shown at once in the console. It is intended for impromptu messages that cannot be prepared for. e.g. a new type of error message fond in a log.      
 **S** will make Jvakt.CheckStatus expect the row to be updated at a specific time found in field chktime. 
-A time-out warning will be issued if the row is not updated.
+A time-out warning will be issued if the row is not updated.      
 
 ## status	OK, INFO, "Timed out" or ERR.
 OK is the common status use.  
@@ -51,21 +51,21 @@ It will be zero as soon a OK is reported in.
 
 ## accerr	Number of errors accepted before a msg is triggered
 Acceptable number of errors before the row is handled.
-A row of type S should normally be 0.
-A row of type R could be higher than 0 to allow for temporary outages.
+A row of type **S** should normally be 0.     
+A row of type **R** could be higher than 0 to allow for temporary outages.
 
 ## msg	tagged to be handled by the msg routine.
 Could have a value of M, T, R or S.
 An **M** means a warning mail should be sent    
-**T** means a Time-out mail.  
-**S** means a mail has been sent. 
-**R** means a mail indicating the problem is solved and status is OK should be sent.
+**T** means a Time-out mail.   
+**S** means a mail has been sent.   
+**R** means a mail indicating the problem is solved and status is OK should be sent.   
 
 ## msgdat	Time the msg routine was triggered
 Timestamp of when the mail was sent.
 
 ## console	C=tagged for to be shown/removed on/from the console
-Could have a value of C.
+Could have a value of C.     
 **C** means the row should me visible in the Console.
 
 ## condat	Time the console was updated
@@ -85,9 +85,9 @@ The host-name and IP-address of the agent whom updated the row.
 ## sms	tagged to be handled by the SMS text routine.
 Could have a value of M, T, R or S.
 **M** means a warning SMS text should be sent.    
-**T** means a Time-out mail. 
-**S** means a SMS text has been sent. 
-**R** means a SMS text indicating the problem is solved and status is OK should be sent.
+**T** means a Time-out mail.   
+**S** means a SMS text has been sent.   
+**R** means a SMS text indicating the problem is solved and status is OK should be sent.   
 
 ## smsdat	
 Timestamp of when the SMS text was sent.
