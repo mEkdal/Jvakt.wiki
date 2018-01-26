@@ -37,9 +37,9 @@ An explanatory body of text. e.g. the text found in a log file.
 The timestamp when the status of the row was updated.
 
 ## chkday	*ALL or MON TUE WED THU FRI SAT SUN
-***ALL** is the default value and means the row is considered all days of week.
+***ALL** is the default value and means the row is considered all days of week.    
 For instance a combo of **MON TUE THU** will make the row considered on Monday, Tuesday and Thursday. 
-Note that a simple space is expected a a separator.
+Note that a simple space is expected as a separator.
 
 ## chktim	The time for check
 The row is handled after this time, when the row type is **R**.
