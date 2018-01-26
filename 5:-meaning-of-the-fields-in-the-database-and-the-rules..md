@@ -55,8 +55,8 @@ A row of type **S** should normally be 0.
 A row of type **R** could be higher than 0 to allow for temporary outages.
 
 ## msg	tagged to be handled by the msg routine.
-Could have a value of M, T, R or S.
-An **M** means a warning mail should be sent    
+Could have a value of M, T, R or S.   
+**M** means a warning mail should be sent    
 **T** means a Time-out mail.   
 **S** means a mail has been sent.   
 **R** means a mail indicating the problem is solved and status is OK should be sent.   
@@ -83,7 +83,7 @@ The fields **id**, **prio**, **status **and **body **are sent as parameters.
 The host-name and IP-address of the agent whom updated the row.
 
 ## sms	tagged to be handled by the SMS text routine.
-Could have a value of M, T, R or S.
+Could have a value of M, T, R or S.   
 **M** means a warning SMS text should be sent.    
 **T** means a Time-out mail.   
 **S** means a SMS text has been sent.   
