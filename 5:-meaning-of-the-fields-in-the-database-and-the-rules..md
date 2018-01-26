@@ -6,7 +6,8 @@ pgAdmin can also be used to create more rows of same id but with for instance di
 The fields state, prio, type, chkday, chktim and accerr are fields sometimes in need of other values than the default.
 
 ### state	A=Active I=Inactive D=Dormant
-Dormant means eny errors regarding the row is visible in the Console but no mail or SMS text messages are issued.
+A is the default value set in an auto-created row.    
+Dormant means any errors regarding the row is visible in the Console but no mail or SMS text messages are issued.
 
 ### id	Descriptive key
 This is the base identification field. 
