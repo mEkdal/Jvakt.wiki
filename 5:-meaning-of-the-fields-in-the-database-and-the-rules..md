@@ -1,22 +1,22 @@
 ## Meaning of the fields in the status table.
 Note that a row will be auto-created with default values.   
 If one or more row with a matching id is found, all will be updated with the new status.   
-A row can be manually updated by a tool like **pgAdmin** to change the default values.    
+A row can be manually updated by a tool like **pgAdmin** or **SQuirrel SQL** to change the default values.    
 pgAdmin can also be used to create more rows of same id but with for instance different prio.   
 The fields state, prio, type, chkday, chktim and accerr are fields sometimes in need of other values than the default.
 
 ### state	A=Active I=Inactive D=Dormant
-A is the default value set in an auto-created row.    
-Dormant means any errors regarding the row is visible in the Console but no mail or SMS text messages are issued.
+**A** is the default value set in an auto-created row.    
+**D** means any errors regarding the row is visible in the Console but no mail or SMS text messages are issued.
 
 ### id	Descriptive key
 This is the base identification field. 
-There might be several rows with the same id but with different properties like prio and type.
+There might be several rows with the same id but with different properties like **prio** and **type**.
 
 ### prio	Priority
 This field will give the chance to have multiple rows with the same id.
 Default is prio 30. 
-Any number below 30 will make it more important and the color magenta will be used in the console to make it pop. Number 10 and below will make any error known around the clock disregarding the chktim field.
+Any number below **30** will make it more important and the color magenta will be used in the console to make it pop. Number **10** and below will make any error known around the clock disregarding the chktim field.
 
 ## type	R=Repeated I=Immediate S=Scheduled
 The type field governs how the row will be regarded.
@@ -27,7 +27,8 @@ Less than 20 minutes is expected or a time-out warning will be issued.
 A time-out warning will be issued if the row is not updated.
 
 ## status	OK, INFO, "Timed out" or ERR.
-OK is the common status use. An OK will not be shown in the Console except if the record of of type I.
+OK is the common status use.  
+A status of OK will not be shown in the Console except if the record of of type **I**.
 
 ## body	Any text delivered by the agent
 An explanatory body of text. e.g. the text found in a log file. 
@@ -36,8 +37,8 @@ An explanatory body of text. e.g. the text found in a log file.
 The timestamp when the status of the row was updated.
 
 ## chkday	*ALL or MON TUE WED THU FRI SAT SUN
-*ALL is the default value and means the row is considered all days of week.
-A combo of MON TUE THU will make the row considered on mondag, tuesday and thursday. 
+***ALL** is the default value and means the row is considered all days of week.
+For instance a combo of **MON TUE THU** will make the row considered on Monday, Tuesday and Thursday. 
 Note that a simple space is expected a a separator.
 
 ## chktim	The time for check
