@@ -15,11 +15,11 @@ There might be several rows with the same id but with different properties like 
 
 ### prio	Priority
 This field will give the chance to have multiple rows with the same id.
-Default is prio 30. 
-Any number below **30** will make it more important and the color magenta will be used in the console to make it pop. Number **10** and below will make any error known around the clock disregarding the chktim field.
+Default is prio 30.   
+Any number below **30** will make it more important and the color magenta will be used in the console to make it pop.    Number **10** and below will make any error known around the clock disregarding the chktim field.
 
 ## type	R=Repeated I=Immediate S=Scheduled
-The type field governs how the row will be regarded.
+The type field governs how the row will be handled.
 **R** will make Jvakt.CheckStatus expect the row to be updated at regular intervals. 
 Less than 20 minutes is expected or a time-out warning will be issued.
 **I** is an immediate message. It will be shown at once in the console. It is intended for impromptu messages that cannot be prepared for. e.g. a new type of error message fond in a log.
@@ -42,7 +42,7 @@ For instance a combo of **MON TUE THU** will make the row considered on Monday, 
 Note that a simple space is expected a a separator.
 
 ## chktim	The time for check
-The row is considered after this time, when a row type of R.
+The row is handled after this time, when the row type is **R**.
 The row is checked if it is updated at this time, when a row type of S.
 
 ## errors	Number of error status reported
@@ -50,22 +50,23 @@ A counter of the number of errors reported in.
 It will be zero as soon a OK is reported in.
 
 ## accerr	Number of errors accepted before a msg is triggered
-Acceptable number of errors before the row is considered.
-A row of type S should normaly be 0.
+Acceptable number of errors before the row is handled.
+A row of type S should normally be 0.
 A row of type R could be higher than 0 to allow for temporary outages.
 
 ## msg	tagged to be handled by the msg routine.
 Could have a value of M, T, R or S.
-An M means a warning mail should be sent, T means a Time-out mail. 
-S means a mail has been sent. 
-R means a mail indicating the problem is solved and status is OK should be sent.
+An **M** means a warning mail should be sent    
+**T** means a Time-out mail.  
+**S** means a mail has been sent. 
+**R** means a mail indicating the problem is solved and status is OK should be sent.
 
 ## msgdat	Time the msg routine was triggered
 Timestamp of when the mail was sent.
 
 ## console	C=tagged for to be shown/removed on/from the console
 Could have a value of C.
-C means the row should me visible in the Console.
+**C** means the row should me visible in the Console.
 
 ## condat	Time the console was updated
 Timestamp of when the console updates.
@@ -76,16 +77,17 @@ An optional descriptive field of comments set by hand.
 ## plugin	The plugin to run when msg is triggered
 An optional program triggered when a Error is reported.
 e.g. C:\JavaSrc\Plugin01.cmd
-The fields id prio status and body are sens as parameters.
+The fields **id**, **prio**, **status **and **body **are sent as parameters.
 
 ## agent	Description of the reporting agent
-The hostname and ip-address of the agent whom updated the row.
+The host-name and IP-address of the agent whom updated the row.
 
 ## sms	tagged to be handled by the SMS text routine.
 Could have a value of M, T, R or S.
-An M means a warning SMS text should be sent, T means a Time-out mail. 
-S means a SMS text has been sent. 
-R means a SMS text indicating the problem is solved and status is OK should be sent.
+**M** means a warning SMS text should be sent.    
+**T** means a Time-out mail. 
+**S** means a SMS text has been sent. 
+**R** means a SMS text indicating the problem is solved and status is OK should be sent.
 
-smsdat	
+## smsdat	
 Timestamp of when the SMS text was sent.
