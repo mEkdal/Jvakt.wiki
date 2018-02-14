@@ -1,6 +1,7 @@
-The database used is a PostgreSQL server v9.5 database.   
-The jar file postgresql-9.4.1211.jar is used during the development.  
+The database used is PostgreSQL.
 
+Tested versions
+PostgreSQL v9.6.x   
 
 ## create the users   
 CREATE ROLE "Jvakt" LOGIN  
