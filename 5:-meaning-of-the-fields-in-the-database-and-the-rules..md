@@ -1,5 +1,5 @@
 ## Meaning of the fields in the status table.
-Note that a row will be auto-created with default values.   
+Whenever **RptToJv** starts to report in a row will be auto-created with default values.   
 If one or more row with a matching id is found, all will be updated with the new status.   
 A row can be manually updated by a tool like **pgAdmin** or **SQuirrel SQL** to change the default values.    
 pgAdmin can also be used to create more rows of same id but with for instance different prio.   
@@ -8,6 +8,7 @@ The fields state, prio, type, chkday, chktim and accerr are fields sometimes in 
 ### state	A=Active I=Inactive D=Dormant
 **A** is the default value set in an auto-created row.    
 **D** means any errors regarding the row is visible in the Console but no mail or SMS text messages are issued.
+**I** means the row is ignored.
 
 ### id	Descriptive key
 This is the base identification field. 
