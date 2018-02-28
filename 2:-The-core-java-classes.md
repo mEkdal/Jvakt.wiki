@@ -47,6 +47,7 @@ It's up to the on-call-duty person to react if an expected status mail doesn't a
 **Magenta** - is a serious error. The difference from red is the value in the importance column is below 30.    
 **Red**     - is a warning.The difference from magenta is the value in the importance column is 30 or higher.    
 ****Yellow****  - is a warning no matter the importance. It's could be the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
+**Orange**     - is a warning. A row of type S or R has not reported in within the time limits.    
       
 ## SendMsg.java
 SendMsg is used by other classes to send messages to the server instance.
