@@ -44,7 +44,7 @@ Note that a simple space is expected as a separator.
 
 ## chktim	The time for check
 When the row type is **R** it will be checked for repetitive updates after this time. 
-    Max 20 minuted delay is allowed then a TOut status is issued.      
+    Max 20 minuted delay is allowed then a **TOut** status is issued.      
 When the row type is **S** it will be checked if it is updated at this time.     
     This is useful to keep track of for instance backup jobs running once a day.      
 
@@ -57,7 +57,7 @@ Acceptable number of errors before the row is handled.
 A row of type **S** should normally be 0.     
 A row of type **R** could be higher than 0 to allow for temporary outages.
 
-## msg	tagged to be handled by the msg routine.
+## msg	tagged to be handled by the SendMail program.
 Could have a value of M, T, R or S.   
 **M** means a warning mail should be sent    
 **T** means a Time-out mail.   
@@ -85,7 +85,7 @@ The fields **id**, **prio**, **status **and **body **are sent as parameters.
 ## agent	Description of the reporting agent
 The host-name and IP-address of the agent whom updated the row.
 
-## sms	tagged to be handled by the SMS text routine.
+## sms	tagged to be handled by the SendSMS program.
 Could have a value of M, T, R or S.   
 **M** means a warning SMS text should be sent.    
 **T** means a Time-out mail.   
