@@ -27,7 +27,7 @@ Less than 20 minutes is expected or a time-out warning will be issued.
 **S** will make Jvakt.CheckStatus expect the row to be updated at a specific time found in field chktime. 
 A time-out warning will be issued if the row is not updated.      
 
-## status	OK, INFO, "Timed out" or ERR.
+## status	OK, INFO, TOut or ERR.
 OK is the common status use.  
 A status of OK will not be shown in the Console except if the record of of type **I**.
 
