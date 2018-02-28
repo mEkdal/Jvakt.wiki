@@ -43,8 +43,10 @@ For instance a combo of **MON TUE THU** will make the row considered on Monday, 
 Note that a simple space is expected as a separator.
 
 ## chktim	The time for check
-The row is handled after this time, when the row type is **R**.
-The row is checked if it is updated at this time, when a row type of S.
+When the row type is **R** it will be checked for repetitive updates after this time. 
+    Max 20 minuted delay is allowed then a TOut status is issued.      
+When the row type is **S** it will be checked if it is updated at this time.     
+    This is useful to keep track of for instance backup jobs running once a day.      
 
 ## errors	Number of error status reported
 A counter of the number of errors reported in.
