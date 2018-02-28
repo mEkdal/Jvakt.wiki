@@ -4,14 +4,14 @@ Jvakt is a monitoring system which is intended to be reactive, not proactive.
 
 The main goal is to keep track of the servers status while out of office. The console app will make it easy to keep track of the status while in office.
 
-A problem will show up in the console and maybe trigger a mail depending on the rules.
+A problem will show up in the console and maybe trigger a mail or SMS text message depending on the rules.
 
 The Jvakt server job receives status updates from the monitors and agents. The server then updates its tables in the database.
 
-A checking job is started on regular intervals to check the tables and send mails and/or SMS texts if necessary.
+A monitoring job is started on regular intervals to check the tables and send mails and/or SMS texts if necessary.
 
 There is a monitoring job started at regular intervals checking access to resources like IP-addresses, IP-ports, mail and web servers.
 
-Status jobs is started at regular intervals to send status mails or SMS texts.
+Status jobs can be started at regular intervals to send status mails or SMS texts.
 
 
