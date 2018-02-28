@@ -12,7 +12,7 @@ In might be necessary to update new row if the default rules is not sufficient.
 
 ### Command line example
 When executed without any switch the help text is shown  
-**java -cp "C:\Users\micke\workspace\jVakt\bin" Jvakt.RptToJv**  
+**java -cp C:\JavaSrc Jvakt.RptToJv**  
 response:  
 _-- Inet: Acer-Predator/192.168.1.191_  
 
