@@ -58,7 +58,7 @@ A row of type **S** should normally be 0.
 A row of type **R** could be higher than 0 to allow for temporary outages.
 
 ## msg	tagged to be handled by the SendMail program.
-Could have a value of M, T, R or S.   
+Could have a value of M, T, R, S or empty.   
 **M** means a warning mail should be sent    
 **T** means a Time-out mail.   
 **S** means a mail has been sent.   
@@ -86,7 +86,7 @@ The fields **id**, **prio**, **status **and **body **are sent as parameters.
 The host-name and IP-address of the agent whom updated the row.
 
 ## sms	tagged to be handled by the SendSMS program.
-Could have a value of M, T, R or S.   
+Could have a value of M, T, R, S or empty.   
 **M** means a warning SMS text should be sent.    
 **T** means a Time-out mail.   
 **S** means a SMS text has been sent.   
