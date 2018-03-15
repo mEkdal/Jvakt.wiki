@@ -64,7 +64,7 @@ COMMENT ON COLUMN status.agent   IS 'Description of the reporting agent';
 COMMENT ON COLUMN status.sms     IS 'Blank,M,R,S or T. To be handled by the SMS routine';  
 COMMENT ON COLUMN status.smsdat  IS 'Time the SMS routine was triggered';  
 
-GRANT select on status to "console";
+GRANT select on status to "console";    
 GRANT update on status to "console";
 
 ## create the console table   
