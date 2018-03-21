@@ -45,7 +45,8 @@ Usually used with records of of type **I**.
 An explanatory body of text. e.g. the text found in a log file. 
 
 ## rptdat	The time of the report
-The timestamp when the status of the row was updated.
+The timestamp when the status of the row was updated.          
+It is updated every time a monitor or agent updates the status. e.g every time the status from a ping is reported in.      
 
 ## chkday	*ALL or MON TUE WED THU FRI SAT SUN
 ***ALL** is the default value and means the row is considered all days of week.    
