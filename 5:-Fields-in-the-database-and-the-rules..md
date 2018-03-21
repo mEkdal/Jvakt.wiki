@@ -20,16 +20,26 @@ Default is prio 30.
 Any number below **30** will make it more important and the color magenta will be used in the console to make it pop.    Number **10** and below will make any error known around the clock disregarding the chktim field.
 
 ## type	R=Repeated I=Immediate S=Scheduled
-The type field governs how the row will be handled.
+The type field governs how the row will be handled.      
 **R** will make Jvakt.CheckStatus expect the row to be updated at regular intervals. 
 Less than 20 minutes is expected or a time-out warning will be issued.       
 **I** is an immediate message. It will be shown at once in the console. It is intended for impromptu messages that cannot be prepared for. e.g. a new type of error message fond in a log.      
 **S** will make Jvakt.CheckStatus expect the row to be updated at a specific time found in field chktime. 
 A time-out warning will be issued if the row is not updated.      
+**D** will make it marked for deletion. The housekeeping job will delete it.      
+
 
 ## status	OK, INFO, TOut or ERR.
-OK is the common status use.  
-A status of OK will not be shown in the Console except if the record of of type **I**.
+-**OK** is the common status use.  
+A status of OK will not be shown in the Console except if the record of of type **I**.        
+-**ERR** is set when an error is found.          
+Used when an error is found by a monitor or agent e.g. when a ping times out.        
+-**TOut** is set when the the rptdat timestamp isn't updated in due time.          
+When the type is **S** the **rptdat** is expected to be updated at any time before the **chktim** at the days of **chkday**.         
+When the type is **R** the **rptdat** is expected to be updated at least every 20 minutes after the **chktim** at the days of **chkday**.         
+-**INFO** informational message.   
+Usually used with records of of type **I**.        
+
 
 ## body	Any text delivered by the agent
 An explanatory body of text. e.g. the text found in a log file. 
