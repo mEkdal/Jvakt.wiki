@@ -53,10 +53,10 @@ It is updated every time a monitor or agent updates the status. e.g every time t
 For instance a combo of **MON TUE THU** will make the row considered on Monday, Tuesday and Thursday. 
 Note that a simple space is expected as a separator.
 
-## chktim	The time for check
+## chktim	The time for check ( HH:MM:SS )       
 When the row type is **R** it will be checked for repetitive updates after this time. 
     Max 20 minuted delay is allowed then a **TOut** status is issued.      
-When the row type is **S** it will be checked if it is updated at this time.     
+When the row type is **S** there will be a check at the the time set by chkday/chktim.     
     This is useful to keep track of for instance backup jobs running once a day.      
 
 ## errors	Number of error status reported
@@ -65,10 +65,10 @@ It will be zero as soon a OK is reported in.
 
 ## accerr	Number of errors accepted before a msg is triggered
 Acceptable number of errors before the row is handled.
-A row of type **S** should normally be 0.     
+A row of type **S** should normally be 0. This is because the check is only made once a day.     
 A row of type **R** could be higher than 0 to allow for temporary outages.
 
-## msg	tagged to be handled by the SendMail program.
+## msg	set by the ChkStatus pgm to be handled by the SendMail program.      
 Could have a value of M, T, R, S or empty.   
 **M** means a warning mail should be sent    
 **T** means a Time-out mail.   
