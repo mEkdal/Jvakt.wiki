@@ -56,6 +56,7 @@ For instance a combo of **MON TUE THU** will make the row considered on Monday, 
 Note that a simple space is expected as a separator.
 
 ## chktim	The time for check ( HH:MM:SS )       
+The format span is from 00:00:00 until 24:00:00.
 When the row type is **R** it will be checked for repetitive updates after this time. 
     Max 20 minuted delay is allowed then a **TOut** status is issued.      
 When the row type is **S** there will be a check at the the time set by chkday/chktim.     
