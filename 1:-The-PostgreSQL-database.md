@@ -66,6 +66,7 @@ COMMENT ON COLUMN status.smsdat  IS 'Time the SMS routine was triggered';
 
 GRANT select on status to "console";    
 GRANT update on status to "console";
+GRANT insert on status to "console";
 
 ## create the console table   
 CREATE TABLE IF NOT EXISTS Console (  
