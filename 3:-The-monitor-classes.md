@@ -12,7 +12,7 @@ The third field is the port number to check.
 The fourth field is a descriptive field.
 
 ## monIpAddr.java
-java -cp c:\JavaSrc;c:\JavaSrc\platform-3.5.1.jar;c:\JavaSrc\jna-3.5.1.jar;c:\JavaSrc\icmp4j.jar Jvakt.monIPAddr -loop -norun -config C:\JavaSrc\MonIPAddrSpec       
+java -cp c:\JavaSrc;c:\JavaSrc\platform-3.5.1.jar;c:\JavaSrc\jna-3.5.1.jar;c:\JavaSrc\icmp4j.jar Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrSpec       
 
 The parameters and their meaning are:
 -config         The dir of the input files. Like: "-dir c:\Temp"       
