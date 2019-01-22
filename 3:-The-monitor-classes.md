@@ -12,6 +12,14 @@ The third field is the port number to check.
 The fourth field is a descriptive field.
 
 ## monIpAddr.java
+java -cp c:\JavaSrc;c:\JavaSrc\platform-3.5.1.jar;c:\JavaSrc\jna-3.5.1.jar;c:\JavaSrc\icmp4j.jar Jvakt.monIPAddr -loop -norun -config C:\JavaSrc\MonIPAddrSpec       
+
+The parameters and their meaning are:
+-config         The dir of the input files. Like: "-dir c:\Temp"       
+-run            To actually update the status on the server side.       
+-loop           To ping every second.      
+-host           Check a single host.      
+
 monIpAddr will check if the connection of a IP address is available.
 It will first use the native java function isReachable.  
 If it fail it will make a second try using the ping command found in the OS. 
