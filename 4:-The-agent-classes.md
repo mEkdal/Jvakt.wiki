@@ -6,7 +6,7 @@ It can be executed from the command line and thus be triggered from inside scrip
 The type of the report is important.  
 **R** is the preferred type to use whenever possible. It requires the agent to report the status of the object at regular intervals. If the agent fails to report the status the server side will notice lateness and issue a warning.   
 **S** is used when an event monitored happens every day or a specific weekday. e.g. use RptToJv.java in backup scripts to monitor the backups. A warning will be issued when the report is late.   
-**T** is used when an event monitored has n known time when to report . No time out warning will be issued.   
+**T** is used when an event monitored has no known time when to report . No time out warning will be issued.   
 **I** is used at any time to send a warning or information to the console. No lateness tests are possible.    
 If no previous row exists in the status table it will be created.   
 In might be necessary to update new row if the default rules is not sufficient.  
@@ -17,7 +17,7 @@ When executed without any switch the help text is shown
 response:  
 _-- Inet: Acer-Predator/192.168.1.191_  
 
-_RptToDW 1.0 Date 2017-02-01_01_  
+_RptToDW (2017-02-01) _  
 _by Michael Ekdal Perstorp Sweden._  
 
 _-host    - default is 127.0.0.1_  
@@ -28,7 +28,7 @@ _-err     -> sts=ERR_
 _-info    -> sts=INFO_  
 _-sts     - default is OK_  
 _-body    - Any descriptive text_  
-_-type    - R=repetetive I=immediate S=scheduled_  
+_-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete _  
 
 ## CheckLogs.java
 CheckLogs is used to check text file based logs of different types.
