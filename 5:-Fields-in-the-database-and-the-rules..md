@@ -39,7 +39,6 @@ Used when an error is found by a monitor or agent e.g. when a ping times out.
 When the type is **S** the **rptdat** is expected to be updated at any time before the **chktim** at the days of **chkday**.         
 When the type is **R** the **rptdat** is expected to be updated at least every 20 minutes after the **chktim** at the days of **chkday**.         
 When the type is **T** no time out checks are made.         
-
 -**INFO** informational message.   
 Usually used with records of of type **I**.        
 
