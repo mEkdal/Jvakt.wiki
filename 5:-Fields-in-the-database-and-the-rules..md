@@ -26,7 +26,7 @@ Less than 20 minutes is expected or a time-out warning will be issued.
 **I** is an immediate message. It will be shown at once in the console. It is intended for impromptu messages that cannot be prepared for. e.g. a new type of error message fond in a log.      
 **S** will make Jvakt.CheckStatus expect the row to be updated at a specific time found in field chktime. 
 A time-out warning will be issued if the row is not updated.      
-**T** if en status of ERR is reported, iwill make Jvakt.CheckStatus issue a error in the console and mail and/or SMS. But not time out will be issued.      
+**T** if a status of ERR is reported, an error in the console and mail and/or SMS is issued. But no time out will be issued.      
 **D** will make it marked for deletion. The housekeeping job will delete it.      
 
 
