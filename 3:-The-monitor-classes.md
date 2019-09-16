@@ -54,3 +54,19 @@ The fourth field is the webfile. (i.e. the part of the URL after the / )
 The fifth field is a an expected response test from the web-server.  
 The sixth field is a descriptive field.
   
+
+## monHttps.java
+monHttps will check if the connection of a web server is available.
+The status will be sent to the server instance by use of the class sendMsg.
+monHttps is meant to be executed on regular intervals e.g. every 5 minutes.
+The input is read from text files with the text monHttps in its name and the suffix .csv.  
+e.g. **monHttps_01.csv**  
+A row can look like this:   
+_**Google;www.google.se;443;;Google;Check access to search engine IP address**_  
+The first field (Google in this instance) is the ID.  
+Second field is the host name of the server. An IP-address is also okay.  
+The third field is the port number to check.  
+The fourth field is the webfile. (i.e. the part of the URL after the / )  
+The fifth field is a an expected response test from the web-server.  
+The sixth field is a descriptive field.
+  
