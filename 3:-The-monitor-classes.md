@@ -75,7 +75,7 @@ The sixth field is a descriptive field.
 monDB_Oracle will check if an Oracle database is available.
 monDB_Oracle is meant to be executed on regular intervals e.g. every minute.
 The input parameters read from the arguments.  
-java -cp c:\JavaSrc;c:\JavaSrc\ojdbc6.jar Jvakt.MonDB_Oracle -run -host host.domain.com -port 1521 -sid xx -user ORAUSER -pw orapw -table PRD.LEVELS -where "level = 0"     
+**java -cp c:\JavaSrc;c:\JavaSrc\ojdbc6.jar Jvakt.MonDB_Oracle -run -host host.domain.com -port 1521 -sid xx -user ORAUSER -pw orapw -table PRD.LEVELS -where "level = 0"**     
      
 -config The dir of the input files. Like: -dir c:\Temp\    
 -run    To actually update the status in Jvakt.    
