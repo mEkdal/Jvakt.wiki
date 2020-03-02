@@ -67,7 +67,9 @@ cmdSts = javaw -cp console.jar Jvakt.consoleSts
 \# Will establish a http connection to the server and check if the response is the expected.    
 \# ID ; host name ; port ; the URL path ; string expected in the response ; description    
 \# SAP    
-SAP_Glassfish_1_Prod;host.domain.com;8080;/sub/healthcheck;DB connection OK;SAP sample system    
+SAP_netweaver_1_Prod;host1.domain.com;8080;/sub/healthcheck;DB connection OK;SAP sample system    
+\# Oracle    
+SAP_Glassfish_2_Test;host1.domain.com;8090;/ora/healthcheck;DB connection OK;ORA sample system    
 
 ### monHttps-01.csv
 
