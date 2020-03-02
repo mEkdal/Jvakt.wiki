@@ -38,7 +38,7 @@ The prio is by default 30 and above, but it's possible to monitor for rows down 
 SendMail30 sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
 The file **SendMail30-01.csv** is read to decide the interested parties.
  
-## SendMailSTS.java
+## SendMailSTS
 SendMailSTS is meant to be executed at regular intervals. e.g. every third hour.
 It sends the current status. Usually it will show a healthy status.
 It's up to the on-call-duty person to react if an expected status mail doesn't appear.
@@ -49,10 +49,10 @@ It's up to the on-call-duty person to react if an expected status mail doesn't a
 ****Yellow****  - is a warning no matter the importance. It's could be the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
 **Orange**     - is a warning. A row of type S or R has not reported in within the time limits.    
       
-## SendMsg.java
+## SendMsg 
 SendMsg is used by other classes to send messages to the server instance.
 
-## console.java
+## console 
 console is a GUI program used to keep an eye of the status while present at site.   
 The file **console.properties** is read and the following parameters need to be present:  
 database = Jvakt  
@@ -67,7 +67,7 @@ console.java uses also the three clases **consoleCR.java**, **consoleDM.java** a
 
 javaw -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console
 
-## console2html.java
+## console2html
 console2html creates a html file with the status.   
 The file **console.properties** is read and the following parameters need to be present:  
 database = Jvakt  
