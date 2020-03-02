@@ -73,8 +73,9 @@ The sixth field is a descriptive field.
 
 ## monDB_Oracle
 monDB_Oracle will check if an Oracle database is available.
-monDB_Oracle is meant to be executed on regular intervals e.g. every minute.
-The input parameters read from the arguments:       
+monDB_Oracle is meant to be executed on regular intervals e.g. every 5 minutes.
+The input parameters is read from the arguments line:       
+       
 **java -cp c:\JavaSrc;c:\JavaSrc\ojdbc6.jar Jvakt.MonDB_Oracle -run -host host.domain.com -port 1521 -sid xx -user ORAUSER -pw orapw -table PRD.LEVELS -where "level = 0"**     
      
 -config The dir of the input files. Like: -dir c:\Temp\    
@@ -91,13 +92,14 @@ The input parameters read from the arguments:
   
 ## monDB_SQL
 monDB_SQL will check if an Microsoft SQL server database is available.
-monDB_SQL is meant to be executed on regular intervals e.g. every minute.
-The input parameters read from the arguments:       
+monDB_SQL is meant to be executed on regular intervals e.g. every 5 minutes.
+The input parameters is sent from the arguments line:       
+      
 **java -Djava.library.path=C:\JavaSrc -cp c:\JavaSrc;c:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -run -noshow -nolist -host host.domain.com -inst  default -coll PCW -table pcw.TBTCO -where " [JOBNAME] like 'EU_R%' and  STATUS = 'A' "**     
 
-The **java -Djava.library.path=C:\JavaSrc** is to to a single logon to the SQL database. Using this feature you don't need to enter -user and -pw.
-The **sqljdbc_auth.dll** file must residein the C:\JavaSrc in the example above. You must use the 32 or 64 bit version depending on which version of java you use. 
-When you download a suitable mssql-jdbc.jar from Microsoft you will find both the jar. file and the dll files inside.
+The **java -Djava.library.path=C:\JavaSrc** is when to use single logon to the SQL database. When you usie this feature you don't need to enter -user and -pw.
+The **sqljdbc_auth.dll** file must reside in the C:\JavaSrc in the example above. You must use the 32 or 64 bit version depending on which version of java you use. 
+When you download a suitable mssql-jdbc.jar from Microsoft you will get an archive file where you will find both the jar file and the dll files inside.
 You might have to use _elevated mode_ in Windows to make it work.
       
 -config The dir of the input files. Like: -dir c:\Temp\    
