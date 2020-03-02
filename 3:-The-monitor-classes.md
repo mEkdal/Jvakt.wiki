@@ -80,8 +80,27 @@ The input parameters read from the arguments.
 -config The dir of the input files. Like: -dir c:\Temp\    
 -run    To actually update the status in Jvakt.    
 -host   The host name or IP address of the Oracle server      
--port   The port number of the Oracle server.     
+-port   The port number of the Oracle server. The default is 1521.     
 -sid    The sid of the Oracle database.     
+-user   The username in the Oracle database.      
+-pw     The password.     
+-table  The table to query.      
+-where  The where statement of the query.      
+-show   Show the response from the server.      
+-list   List the result from the query.     
+  
+## monDB_Oracle
+monDB_Oracle will check if an Oracle database is available.
+monDB_SQL is meant to be executed on regular intervals e.g. every minute.
+The input parameters read from the arguments.  
+**java -cp c:\JavaSrc;c:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -run -noshow -nolist -host host.domain.com -inst  default -coll PCW -table pcw.TBTCO -where " [JOBNAME] like 'EU_R%' and  STATUS = 'A' "**     
+     
+-config The dir of the input files. Like: -dir c:\Temp\    
+-run    To actually update the status in Jvakt.    
+-host   The host name or IP address of the Oracle server      
+-port   The port number of the SQL server. The default is 1433.     
+-inst   The instance of the SQL database.     
+-coll   The collection of the SQL database.     
 -user   The username in the Oracle database.      
 -pw     The password.     
 -table  The table to query.      
