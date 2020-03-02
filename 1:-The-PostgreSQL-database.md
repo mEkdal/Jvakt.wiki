@@ -40,6 +40,8 @@ CREATE TABLE IF NOT EXISTS Status (
 	agent	varCHAR(255),   
 	sms 	varCHAR(1),   
         smsdat	timestamp,   
+        msg30 character varying(1) COLLATE pg_catalog."default",
+        msgdat30 timestamp without time zone,
 	PRIMARY KEY ( id, prio, type ));  
 
 COMMENT ON TABLE status IS 'Status of the agents';  
@@ -63,6 +65,8 @@ COMMENT ON COLUMN status.plugin  IS 'The plugin to run when msg is triggered';
 COMMENT ON COLUMN status.agent   IS 'Description of the reporting agent';  
 COMMENT ON COLUMN status.sms     IS 'Blank,M,R,S or T. To be handled by the SMS routine';  
 COMMENT ON COLUMN status.smsdat  IS 'Time the SMS routine was triggered';  
+COMMENT ON COLUMN status.msg30   IS 'Blank,M,R,S or T. To be handled by the MSG30 routine';  
+COMMENT ON COLUMN status.msgdat30 IS 'Time the MSG30 routine was triggered';  
 
 GRANT select on status to "console";    
 GRANT update on status to "console";    
