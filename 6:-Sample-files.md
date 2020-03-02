@@ -42,7 +42,22 @@ SMSport = 8000
 toSMS = +46737050505     
 
 
-### console.properties
+### console.properties       
+\# PostgreSQL DB name       
+database = Jvakt       
+\# PostgreSQL user name and pw. read only access       
+dbuser = console       
+dbpassword = Jvakt       
+\# host name and port of PostgreSQL server       
+dbhost = localhost       
+dbport = 5432       
+\# host name and port of Jvakt server process       
+jvhost = 127.0.0.1       
+jvport = 1956       
+\# The command to start the history app, which runs a a completley separate process.        
+cmdHst = javaw -cp console.jar Jvakt.consoleHst       
+cmdSts = javaw -cp console.jar Jvakt.consoleSts       
+
 
 
 ## csv files
