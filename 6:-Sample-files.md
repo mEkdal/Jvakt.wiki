@@ -32,9 +32,11 @@ imapRW = N
 imapFolder= INBOX     
 --- mode of the server. active or dormant. When dormant no mail is sent.     
 mode = active     
---- To send SMS via a "Cinterion MC55i Terminal GPRS modem with serial conn" and a "W&T COM Port Redirector" that      connects the terminal to ethernet.     
+--- To send SMS via a "Cinterion MC55i Terminal GPRS modem with serial conn" and      
+--- a "W&T COM Port Redirector" that connects the terminal to ethernet.     
 --- "W&T COM Port Redirector" https://www.wut.de/e-58www-10-inus-000.php     
---- Cinterion MC55i Terminal GPRS modem with serial conn http://www.warburtech.co.uk/products/gsm/terminals/cinterion.mc55i.terminal/     
+--- Cinterion MC55i Terminal GPRS modem with serial conn      
+--- http://www.warburtech.co.uk/products/gsm/terminals/cinterion.mc55i.terminal/     
 --- "W&T COM Port Redirector" https://www.wut.de/e-58www-10-inus-000.php/SMShost = 111.222.333.444     
 SMSport = 8000     
 toSMS = +46737050505     
