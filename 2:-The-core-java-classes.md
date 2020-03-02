@@ -1,30 +1,30 @@
-## Server.java
+## Server
 The core listener. 
 It starts a single instance of DBupdate instance and listen for connections on an IP-port (default is 1956).
 When a new connection is made it is transferred to a new instance of the ServerThread which from now on handle the communication while the server is waiting for new connections. 
 
-## DBupdate.java
-DBupdate is started by Server.java and is a single instance tasked to handle the database update logic.
+## DBupdate
+DBupdate is started by Server and is a single instance tasked to handle the database update logic.
 It is synchronized which means the update of the database will be made one update after another.
 
-## ServerThread.java
-ServerThread parses the message from the client. Then it disconnects from the client and sends the message as an object to the DBupdate instance and waits until it has finished.
+## ServerThread
+ServerThread is started by Server and parses the message from the client. Then it disconnects from the client and sends the message as an object to the DBupdate instance and waits until it has finished.
 A number of ServerThread might be active at the same time waiting for the DBupdate to finish.
  
-## CheckStatus.java
+## CheckStatus
 CheckStatus read the status table and keeps the status codes and the console table up to date.
 it checks for timeouts. i.e. where the agents has failed to report the status in time.
 It checks for reported errors where the accepted number of errors has been exceeded.
 If an OK has been received any corresponding errors in the console is removed.
 It triggers a plugin for the agent is such is registered.
 
-## SendMail.java
+## SendMail
 SendMail sends mail whenever the status has changed either way. 
 The prio must be below 30. It is used for more important issues to mail interested parties.
 SendMail sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
 The property toEmail in file **jVakt.properties** is read to decide the interested parties.
 
-## SendSMS.java
+## SendSMS
 SendSMS sends a SMS text message whenever the status has changed either way. 
 The prio must be below 30. It is used for more important issues to SMS text interested parties.
 SendSMS sends SMS text decided by the CheckStatus program. The Status table is read and updated regarding SMS issues.
@@ -32,9 +32,9 @@ The property toSMS in file **jVakt.properties** is read to decide the interested
 To send SMS via a "**Cinterion MC55i Terminal GPRS modem with serial conn**" and a "**W&T COM Port Redirector**" that connects the terminal to ethernet.
 
 
-## SendMail30.java
+## SendMail30
 SendMail30 sends mail whenever a status row has changed either way.
-The prio must be 30 and above. It is used for lesser important issues to be able to mail interested parties.
+The prio is by default 30 and above, but it's possible to monitor for rows down to prio 0. It is used for lesser important issues to be able to mail interested parties.
 SendMail30 sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
 The file **SendMail30-01.csv** is read to decide the interested parties.
  
