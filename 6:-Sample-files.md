@@ -74,7 +74,7 @@ ORA_Glassfish_Test;host1.domain.com;8090;/ora/healthcheck;DB connection OK;ORA s
 ### monHttps-01.csv    
 \# Checks the response from a HTTPS request.    
 \# Will establish a https connection to the server and check if the response is the expected.    
-\# ID ; host name ; port ; the URL path ; string expected in the response ; description    
+**\# ID ; host name ; port ; the URL path ; string expected in the response ; description**    
 \# Check ADFS server https://adfs.domain.com/adfs/fs/federationserverservice.asmx    
 ADFS server;adfs.domain.com;443;/adfs/fs/federationserverservice.asmx;federationserverservice;Perstorp ADFS server ( https://adfs.domain.com/adfs/fs/federationserverservice.asmx )    
 
@@ -86,7 +86,7 @@ ADFS server;adfs.domain.com;443;/adfs/fs/federationserverservice.asmx;federation
 \# i.e. The host will be OK of the wan is down.     
 \# This to avoid all hosts behind a wan is marked in error when the wan is lost.         
 \# Add a single line to test the wan.         
-\# status: Statusfältet kan fyllas i med INFO om men inte vill den ska sända ERR, vilket är default värdet.    
+\# status: The status field can be INFO if ERR isn't wanted.    
 AS400_PPSE08;ppse08;AS400 Production server at remote site;10.7.61.1    
 AS400_WAN;10.7.61.1;WAN Production servers at remote site    
 
