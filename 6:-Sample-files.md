@@ -1,12 +1,12 @@
 ## Properties files   
 
 ### jVakt.properties
-# PostgreSQL DB name
+* PostgreSQL DB name
 database = Jvakt
-# PostgreSQL user name and pw. Update access
+* PostgreSQL user name and pw. Update access
 dbuser = Jvakt
 dbpassword = pw
-# host name and port of PostgreSQL server
+*# host name and port of PostgreSQL server
 dbhost = 127.0.0.1
 dbport = 5432
 # host name and port of Jvakt server process
