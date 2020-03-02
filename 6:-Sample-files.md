@@ -1,7 +1,7 @@
 ## Properties files   
 
-### jVakt.properties
-\# PostgreSQL DB name     
+### jVakt.properties    
+\# PostgreSQL DB name         
 database = Jvakt    
 \# PostgreSQL user name and pw. Update access    
 dbuser = Jvakt     
@@ -60,14 +60,14 @@ cmdSts = javaw -cp console.jar Jvakt.consoleSts
 
 
 
-## csv files
+## csv files    
 
-\# monHttp-01.csv
-\# Checks the response from a HTTP request.
-\# Will establish a http connection to the server and check if the response is the expected.
-\# ID ; host name ; port ; the URL path ; string expected in the response ; description
-\# SAP
-SAP_Glassfish_1_Prod;host.domain.com;8080;/sub/healthcheck;DB connection OK;SAP sample system
+\# monHttp-01.csv    
+\# Checks the response from a HTTP request.    
+\# Will establish a http connection to the server and check if the response is the expected.    
+\# ID ; host name ; port ; the URL path ; string expected in the response ; description    
+\# SAP    
+SAP_Glassfish_1_Prod;host.domain.com;8080;/sub/healthcheck;DB connection OK;SAP sample system    
 
 ### monHttps-01.csv
 
