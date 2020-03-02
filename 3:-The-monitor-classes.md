@@ -74,7 +74,7 @@ The sixth field is a descriptive field.
 ## monDB_Oracle
 monDB_Oracle will check if an Oracle database is available.
 monDB_Oracle is meant to be executed on regular intervals e.g. every minute.
-The input parameters read from the arguments.  
+The input parameters read from the arguments:       
 **java -cp c:\JavaSrc;c:\JavaSrc\ojdbc6.jar Jvakt.MonDB_Oracle -run -host host.domain.com -port 1521 -sid xx -user ORAUSER -pw orapw -table PRD.LEVELS -where "level = 0"**     
      
 -config The dir of the input files. Like: -dir c:\Temp\    
@@ -89,10 +89,10 @@ The input parameters read from the arguments.
 -show   Show the response from the server.      
 -list   List the result from the query.     
   
-## monDB_Oracle
-monDB_Oracle will check if an Oracle database is available.
+## monDB_SQL
+monDB_SQL will check if an Microsoft SQL server database is available.
 monDB_SQL is meant to be executed on regular intervals e.g. every minute.
-The input parameters read from the arguments.  
+The input parameters read from the arguments:       
 **java -cp c:\JavaSrc;c:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -run -noshow -nolist -host host.domain.com -inst  default -coll PCW -table pcw.TBTCO -where " [JOBNAME] like 'EU_R%' and  STATUS = 'A' "**     
      
 -config The dir of the input files. Like: -dir c:\Temp\    
