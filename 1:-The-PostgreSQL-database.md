@@ -40,7 +40,7 @@ CREATE TABLE IF NOT EXISTS Status (
 	agent	varCHAR(255),   
 	sms 	varCHAR(1),   
         smsdat	timestamp,   
-        msg30 character varying(1) COLLATE pg_catalog."default",    
+        msg30 character varying(1),    
         msgdat30 timestamp without time zone,    
 	PRIMARY KEY ( id, prio, type ));  
 
