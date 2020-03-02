@@ -102,9 +102,20 @@ The host-name and IP-address of the agent whom updated the row.
 ## sms	tagged to be handled by the SendSMS program.
 Could have a value of M, T, R, S or empty.   
 **M** means a warning SMS text should be sent.    
-**T** means a Time-out mail.   
+**T** means a Time-out SMS text should be sent.   
 **S** means a SMS text has been sent.   
 **R** means a SMS text indicating the problem is solved and status is OK should be sent.   
 
 ## smsdat	
+Timestamp of when the SMS text was sent.      
+
+## msg30 tagged to be handled by the SendSMS30 program.
+Could have a value of M, T, R, S or empty.   
+**M** means a warning mail should be sent.    
+**T** means a Time-out mail.   
+**S** means a mail has been sent.   
+**R** means a mail indicating the problem is solved and status is OK should be sent.   
+
+## smsdat	
 Timestamp of when the SMS text was sent.
+
