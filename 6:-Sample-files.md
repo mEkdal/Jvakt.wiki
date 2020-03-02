@@ -78,7 +78,14 @@ ORA_Glassfish_Test;host1.domain.com;8090;/ora/healthcheck;DB connection OK;ORA s
 \# Check ADFS server https://adfs.domain.com/adfs/fs/federationserverservice.asmx    
 ADFS server;adfs.domain.com;443;/adfs/fs/federationserverservice.asmx;federationserverservice;Perstorp ADFS server ( https://adfs.domain.com/adfs/fs/federationserverservice.asmx )    
 
-### monIPAddr-01.csv
+### monIPAddr-01.csv    
+\# Checks the response of an IP-address.    
+\# IPv4. Will try to establish a TCP connection to port 7 (Echo) and will use ICMP (ping) as a fallback.     
+\# ID ; host ; description ; wan router ; status    
+\# wan router: Finns ip adress till WAN router angiven måste den svara på ping för att testen ska gälla. Hosten blir alltså markerad OK om wan är nere.    
+\# status: Statusfältet kan fyllas i med INFO om men inte vill den ska sända ERR, vilket är default värdet.    
+AS400_PPSE08;ppse08;PRISM Production server IceCon;10.7.61.1    
+
 
 ### monIpPorts-01.csv
 
