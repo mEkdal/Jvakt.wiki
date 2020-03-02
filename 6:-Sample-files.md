@@ -80,12 +80,15 @@ ADFS server;adfs.domain.com;443;/adfs/fs/federationserverservice.asmx;federation
 
 ### monIPAddr-01.csv    
 \# Checks the response of an IP-address.    
-\# IPv4. Will try to establish a TCP connection to port 7 (Echo) and will use ICMP (ping) as a fallback.     
-\# ID ; host ; description ; wan router ; status    
-\# wan router: Finns ip adress till WAN router angiven måste den svara på ping för att testen ska gälla. Hosten blir alltså markerad OK om wan är nere.    
+\# IPv4. monIPAddr will try to establish a TCP connection to port 7 (Echo) and will use ICMP (ping) as a fallback.     
+\# **ID ; host ; description ; wan router ; status**     
+\# wan router: If an IP-address is entered, it must answer to a ping ping to activate this test.     
+\# i.e. The host will be OK of the wan is down.     
+\# This to avoid all hosts behind a wan is marked in error when the wan is lost.         
+\# Add a single line to test the wan.         
 \# status: Statusfältet kan fyllas i med INFO om men inte vill den ska sända ERR, vilket är default värdet.    
-AS400_PPSE08;ppse08;PRISM Production server IceCon;10.7.61.1    
-
+AS400_PPSE08;ppse08;AS400 Production server at remote site;10.7.61.1    
+AS400_WAN;10.7.61.1;WAN Production servers at remote site    
 
 ### monIpPorts-01.csv
 
