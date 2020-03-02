@@ -93,8 +93,13 @@ The input parameters read from the arguments:
 monDB_SQL will check if an Microsoft SQL server database is available.
 monDB_SQL is meant to be executed on regular intervals e.g. every minute.
 The input parameters read from the arguments:       
-**java -cp c:\JavaSrc;c:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -run -noshow -nolist -host host.domain.com -inst  default -coll PCW -table pcw.TBTCO -where " [JOBNAME] like 'EU_R%' and  STATUS = 'A' "**     
-     
+**java -Djava.library.path=C:\JavaSrc -cp c:\JavaSrc;c:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -run -noshow -nolist -host host.domain.com -inst  default -coll PCW -table pcw.TBTCO -where " [JOBNAME] like 'EU_R%' and  STATUS = 'A' "**     
+
+The **java -Djava.library.path=C:\JavaSrc** is to to a single logon to the SQL database. Using this feature you don't need to enter -user and -pw.
+The **sqljdbc_auth.dll** file must residein the C:\JavaSrc in the example above. You must use the 32 or 64 bit version depending on which version of java you use. 
+When you download a suitable mssql-jdbc.jar from Microsoft you will find both the jar. file and the dll files inside.
+You might have to use _elevated mode_ in Windows to make it work.
+      
 -config The dir of the input files. Like: -dir c:\Temp\    
 -run    To actually update the status in Jvakt.    
 -host   The host name or IP address of the Oracle server      
