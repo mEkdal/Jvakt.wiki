@@ -1,18 +1,18 @@
-## monIpPorts.java
+## monIpPorts
 monIpPorts will check if the connection of a IP port is available.
 The status will be sent to the server instance by use of the class sendMsg.
-monIpPorts is meant to be executed on regular intervals e.g. every 5 minutes.
+monIpPorts is meant to be executed on regular intervals e.g. every minute.
 The input is read from text files with the text monIpPorts in its name and the suffix .csv.  
 e.g. **monIpPorts_01.csv**  
 A row can look like this:   
 _**Google;www.google.se;80;Check port of big search engine**_  
 The first field (Google in this instance) is the ID.  
-Second field is the host-name of the server. An IP-address is also okay.  
+The second field is the host name of the server. An IP-address is also okay.  
 The third field is the port number to check.  
 The fourth field is a descriptive field.
 
-## monIpAddr.java
-java -cp c:\JavaSrc;c:\JavaSrc\platform-3.5.1.jar;c:\JavaSrc\jna-3.5.1.jar;c:\JavaSrc\icmp4j.jar Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrSpec       
+## monIpAddr
+java -cp c:\JavaSrc Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrSpec       
 
 The parameters and their meaning are:
 -config         The dir of the input files. Like: "-dir c:\Temp"       
@@ -21,10 +21,10 @@ The parameters and their meaning are:
 -host           Check a single host.      
 
 monIpAddr will check if the connection of a IP address is available.
-It will first use the native java function isReachable.  
+It will first use the native java function isReachable (echo).  
 If it fail it will make a second try using the ping command found in the OS. 
 The status will be sent to the server instance by use of the class sendMsg.
-monIpAddr is meant to be executed on regular intervals e.g. every 5 minutes.
+monIpAddr is meant to be executed on regular intervals e.g. every minute.
 The input is read from text files with the text monIpAddr in its name and the suffix .csv.  
 e.g. **monIpAddr_01.csv**  
 A row can look like this:   
@@ -39,10 +39,10 @@ If the connection to it succeeds, the monitor will report a fail, if it not succ
 A host in a remote will no report a fail if this second address fails. The hosts is probable accessible even when the remote connection is down. 
 A separate test to the gateway address is recommended to get the warning of a lost connection.
 
-## monHttp.java
+## monHttp
 monHttp will check if the connection of a web server is available.
 The status will be sent to the server instance by use of the class sendMsg.
-monHttp is meant to be executed on regular intervals e.g. every 5 minutes.
+monHttp is meant to be executed on regular intervals e.g. every minute.
 The input is read from text files with the text monHttp in its name and the suffix .csv.  
 e.g. **monHttp_01.csv**  
 A row can look like this:   
@@ -55,7 +55,7 @@ The fifth field is a an expected response test from the web-server.
 The sixth field is a descriptive field.
   
 
-## monHttps.java
+## monHttps
 monHttps will check if the connection of a web server is available.
 The status will be sent to the server instance by use of the class sendMsg.
 monHttps is meant to be executed on regular intervals e.g. every 5 minutes.
