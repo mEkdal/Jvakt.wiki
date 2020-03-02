@@ -71,7 +71,12 @@ SAP_netweaver_Prod;host1.domain.com;8080;/sub/healthcheck;DB connection OK;SAP s
 \# Oracle    
 ORA_Glassfish_Test;host1.domain.com;8090;/ora/healthcheck;DB connection OK;ORA sample system    
 
-### monHttps-01.csv
+### monHttps-01.csv    
+\# Checks the response from a HTTPS request.    
+\# Will establish a https connection to the server and check if the response is the expected.    
+\# ID ; host name ; port ; the URL path ; string expected in the response ; description    
+\# Check ADFS server https://adfs.domain.com/adfs/fs/federationserverservice.asmx    
+ADFS server;adfs.domain.com;443;/adfs/fs/federationserverservice.asmx;federationserverservice;Perstorp ADFS server ( https://adfs.perscorp.com/adfs/fs/federationserverservice.asmx )    
 
 ### monIPAddr-01.csv
 
