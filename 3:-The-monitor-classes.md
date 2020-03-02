@@ -70,3 +70,21 @@ The fourth field is the webfile. (i.e. the part of the URL after the / )
 The fifth field is a an expected response test from the web-server.  
 The sixth field is a descriptive field.
   
+
+## monDB_Oracle
+monDB_Oracle will check if an Oracle database is available.
+monDB_Oracle is meant to be executed on regular intervals e.g. every minute.
+The input parameters read from the arguments.  
+java -cp c:\JavaSrc;c:\JavaSrc\ojdbc6.jar Jvakt.MonDB_Oracle -run -host host.domain.com -port 1521 -sid xx -user ORAUSER -pw orapw -table PRD.LEVELS -where "level = 0"     
+-config The dir of the input files. Like: -dir c:\Temp\    
+-run    To actually update the status in Jvakt.    
+-host   The host name or IP address of the Oracle server      
+-port   The port number of the Oracle server.     
+-sid    The sid of the Oracle database.     
+-user   The username in the Oracle database.      
+-pw     The password.     
+-table  The table to query.      
+-where  The where statement of the query.      
+-show   Show the response from the server.      
+-list   List the result from the query.     
+  
