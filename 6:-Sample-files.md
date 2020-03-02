@@ -15,7 +15,7 @@ jvport = 1956
 \# receivers of status mail, comma separated multiple addresses allowed     
 toSts = receiver1@gmail.com,receiver2@gmail.com     
 \# receivers of error and warning mail, comma separated multiple addresses allowed     
-toEmail = receiver1@gmail.com,receiver1@gmail.com     
+toEmail = receiver1@gmail.com,receiver2@gmail.com     
 \# Sender email address     
 fromEmail = sender@gmail.com     
 \# properties of smtp and imap connection. Note that the smtpuser and smtppwd is used in the imap connection too.     
@@ -27,7 +27,6 @@ imaphost = imap.gmail.com
 imapport = 993     
 imapport = 143     
 imapSSL = Y     
-     
 imapRW = N     
 imapFolder= INBOX     
 \# mode of the server. active or dormant. When dormant no mail is sent.     
