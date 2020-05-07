@@ -42,6 +42,7 @@ CREATE TABLE IF NOT EXISTS Status (
         smsdat	timestamp,   
         msg30 character varying(1),    
         msgdat30 timestamp without time zone,    
+        chktimto TIME,
 	PRIMARY KEY ( id, prio, type ));  
 
 COMMENT ON TABLE status IS 'Status of the agents';  
@@ -53,7 +54,7 @@ COMMENT ON COLUMN status.status  IS 'OKAY or not';
 COMMENT ON COLUMN status.body    IS 'Any text delivered by the agent';  
 COMMENT ON COLUMN status.rptdat  IS 'The time of the agent report';  
 COMMENT ON COLUMN status.chkday  IS '*ALL MON TUE... ';  
-COMMENT ON COLUMN status.chktim  IS 'The end time for check';  
+COMMENT ON COLUMN status.chktim  IS 'The start time for check';  
 COMMENT ON COLUMN status.errors  IS 'Number of error status reported';  
 COMMENT ON COLUMN status.accerr  IS 'Number of errors accepted before a msg is triggered';  
 COMMENT ON COLUMN status.msg     IS 'Blank,M,R,S or T. To be handled by the msg routine';  
@@ -67,7 +68,7 @@ COMMENT ON COLUMN status.sms     IS 'Blank,M,R,S or T. To be handled by the SMS 
 COMMENT ON COLUMN status.smsdat  IS 'Time the SMS routine was triggered';  
 COMMENT ON COLUMN status.msg30   IS 'Blank,M,R,S or T. To be handled by the MSG30 routine';  
 COMMENT ON COLUMN status.msgdat30 IS 'Time the MSG30 routine was triggered';  
-
+COMMENT ON COLUMN status.chktimto  IS 'The end time for check';  
 GRANT select on status to "console";    
 GRANT update on status to "console";    
 GRANT insert on status to "console";
