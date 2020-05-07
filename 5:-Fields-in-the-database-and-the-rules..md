@@ -116,6 +116,6 @@ Could have a value of M, T, R, S or empty.
 **S** means a mail has been sent.   
 **R** means a mail indicating the problem is solved and status is OK should be sent.   
 
-## smsdat	
-Timestamp of when the SMS text was sent.
+## msg30dat	
+Timestamp of when the mail was sent.
 
