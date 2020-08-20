@@ -8,7 +8,7 @@ THe Jvakt.Server starts in dormant mode which means it won't send any mail or SM
 Sample startup scripts (win):         
 **StartServer.cmd:**          
 @rem - The Activate_dly.cmd activates Jvakt.Server 15 minutes after start.       
-**start "Activate" activate_dly.cmd**
+**start "Activate" activate_dly.cmd**        
 @rem - Jvakt.server receives all reports from all agents amd monitors and updates the database.        
 **C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log**
 
