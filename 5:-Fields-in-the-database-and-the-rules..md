@@ -55,8 +55,8 @@ It is updated every time a monitor or agent updates the status. e.g every time t
 For instance a combo of **MON TUE THU** will make the row considered on Monday, Tuesday and Thursday. 
 Note that a simple space is expected as a separator.
 
-## chktim	The time for check ( HH:MM:SS )       
-The format span is from 00:00:00 until 24:00:00.           
+## chktim	The start time for check ( HH:MM:SS )       
+The format span is from 00:00:00 until 23:59:59.           
 When the row type is **R** it will be checked for repetitive updates after this time. 
     Max 20 minuted delay is allowed then a **TOut** status is issued.      
 When the row type is **S** there will be a check at the the time set by chkday/chktim.     
@@ -116,6 +116,8 @@ Could have a value of M, T, R, S or empty.
 **S** means a mail has been sent.   
 **R** means a mail indicating the problem is solved and status is OK should be sent.   
 
-## msg30dat	
+## msgdat30	
 Timestamp of when the mail was sent.
 
+## chktimto	The end time for checks ( HH:MM:SS )       
+The format span is from 00:00:00 until 23:59:59. The default value is 23:59:59.          
