@@ -9,10 +9,14 @@ Sample startup scripts (win):
 **StartServer.cmd:**          
 @rem - The Activate_dly.cmd activates Jvakt.Server 15 minutes after start.       
 **start "Activate" activate_dly.cmd**
-
 @rem - Jvakt.server receives all reports from all agents amd monitors and updates the database.        
 **C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log**
- 
+
+**Activate_dly.cmd:**          
+@rem Aktivates the Jvakt.Server after 15 minutes       
+timeout 900        
+**C:\Java\jdk\bin\java.exe -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config D:\Jvakt-console\config >> activate.log**       
+exit       
 
 ## DBupdate
 DBupdate is started by Server and is a single instance tasked to handle the database update logic.
