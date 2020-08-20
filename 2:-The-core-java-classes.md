@@ -20,7 +20,7 @@ timeout 900
 exit       
 
 ## DBupdate
-DBupdate is started by Server and is a single instance tasked to handle the database update logic.
+The DBupdate is started by Server and is used as a single instance tasked to handle the database update logic.
 It is synchronized which means the update of the database will be made one update after another.
 
 ## ServerThread
@@ -32,7 +32,12 @@ CheckStatus read the status table and keeps the status codes and the console tab
 it checks for timeouts. i.e. where the agents has failed to report the status in time.
 It checks for reported errors where the accepted number of errors has been exceeded.
 If an OK has been received any corresponding errors in the console is removed.
-It triggers a plugin for the agent is such is registered.
+It triggers a plugin for the agent if such is registered.      
+
+Sample startup scripts (win):         
+**CheckStatus.cmd:**          
+@rem - The CheckStatus.cmd should be started by the Task Scheduler every minute.          
+**C:\Java\jdk\bin\java.exe -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.CheckStatus**     
 
 ## SendMail
 SendMail sends mail whenever the status has changed either way. 
