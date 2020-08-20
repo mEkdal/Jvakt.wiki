@@ -11,10 +11,10 @@ The fields state, prio, type, chkday, chktim and accerr are fields sometimes in 
 **I** means the row is ignored.
 
 ### id	Descriptive key
-This is the base identification field. 
-There might be several rows with the same id but with different properties like **prio** and **type**.
+This is the base part of the key, the prio field is the other. 
+There might be several rows with the same id but with different **prio**.
 
-### prio	Priority
+### prio     Priority
 This field will give the chance to have multiple rows with the same id.
 Default is prio 30.   
 Any number below **30** will make it more important and the color magenta will be used in the console to make it pop.    Number **10** and below will make any error known around the clock disregarding the chktim field.
