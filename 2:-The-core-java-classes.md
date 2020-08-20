@@ -28,11 +28,12 @@ ServerThread is started by Server and parses the message from the client. Then i
 A number of ServerThread might be active at the same time waiting for the DBupdate to finish.
  
 ## CheckStatus
-CheckStatus read the status table and keeps the status codes and the console table up to date.
+CheckStatus reads the status table and keeps the status codes and the console table up to date.
 it checks for timeouts. i.e. where the agents has failed to report the status in time.
 It checks for reported errors where the accepted number of errors has been exceeded.
 If an OK has been received any corresponding errors in the console is removed.
 It triggers a plugin for the agent if such is registered.      
+It's dependent on the PostgreSQL database and the file **Jvakt.properties**.     
 
 Sample startup scripts (win):         
 **CheckStatus.cmd:**          
