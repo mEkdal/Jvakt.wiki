@@ -5,7 +5,8 @@ It starts a single thread/instance of the class DBupdate and listen for connecti
 When a new connection is made it is transferred to a new thread/thread of the class ServerThread, which from now on handles the current connection.         In the meantime the server instance is waiting for new connections.        
 THe Jvakt.Server starts in dormant mode which means it won't send any mail or SMS, just show any issues in the console.
 
-Sample startup script (win):         
+Sample startup scripts (win).         
+StartServer.cmd:          
 @rem - The **Activate_dly.cmd** activates Jvakt.Server 15 minutes after start.       
 **start "Activate" activate_dly.cmd**
 
