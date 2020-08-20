@@ -6,7 +6,7 @@ When a new connection is made it is transferred to a new thread/thread of the cl
 THe Jvakt.Server starts in dormant mode which means it won't send any mail or SMS, just show any issues in the console.
 
 Sample startup scripts (win):         
-**StartServer.cmd:**          
+**StartServer.cmd (should be started by the Task Scheduler when the server starts.)**          
 @rem - The Activate_dly.cmd activates Jvakt.Server 15 minutes after start.       
 **start "Activate" activate_dly.cmd**        
 @rem - Jvakt.server receives all reports from all agents amd monitors and updates the database.        
