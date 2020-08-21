@@ -58,6 +58,12 @@ SendSMS sends SMS text decided by the CheckStatus program. The Status table is r
 The property toSMS in file **jVakt.properties** is read to decide the interested parties.
 To send SMS via a "**Cinterion MC55i Terminal GPRS modem with serial conn**" and a "**W&T COM Port Redirector**" that connects the terminal to ethernet.
 
+Sample startup scripts (win):         
+**SendSMS.cmd:**          
+@rem - The SendSMS.cmd should be started by the Task Scheduler every minute.          
+****java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendSMS -config D:\Jvakt-console\config >> SendSMS.log 2> SendSMSE.log**     
+
+
 
 ## SendMail30
 SendMail30 sends mail whenever a status row has changed either way.
