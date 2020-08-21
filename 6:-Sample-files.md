@@ -91,13 +91,13 @@ AS400_AS08;as08;AS400 Production server at remote site;10.7.61.1
 AS400_WAN;10.7.61.1;WAN Production servers at remote site    
 
 ### monIpPorts-01.csv
-# Checks the response of a port at an IP-address.
-# IPv4. Will try to establish a TCP connection to the port. 
-# ID ; host name ; port ; description
-# AS400    
+\# Checks the response of a port at an IP-address.
+\# IPv4. Will try to establish a TCP connection to the port. 
+\# ID ; host name ; port ; description
+\# AS400    
 AS400_AS08;as08.domain.com;23;Produktion 
 AS400_AS10;as10.domain.com;23;Test   
-# IUCLID    
+\# IUCLID    
 SVR475_ChesarDerby;svr475.domain.com;3306;Chesar 3 Derby DB    
 REACH_IUCLID6;svr477.DOMAIN.COM;8080;IUCLID 6.0    
 REACH_Chesar3;svr475.domain.com;8080;Chesar3    
