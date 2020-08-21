@@ -103,6 +103,18 @@ REACH_IUCLID6;svr477.DOMAIN.COM;8080;IUCLID 6.0
 REACH_Chesar3;svr475.domain.com;8080;Chesar3     
 
 ### SendMail30-01.csv
+\### Sends mail to interested persons (normally prio 30 and upward)    
+\### Some part of the first field must match the ID of the checkpoint.    
+\# part of the ID ; mail address ; lowest prio of interest (default is 30 )    
+\# SAP    
+SAP_;user1@gmail.com;0    
+SAP_;user2@live.com;0     
+MAIL_From_SAP;user1@gmail.com    
+MAIL_From_SAP;user3@hotmail.com    
+\#LAN     
+Unomaly;user1@live.com    
+Unomaly;user2@gmail.com;35    
+Unomaly;user4@hotmail.com    
 
 ## cmd files
 
