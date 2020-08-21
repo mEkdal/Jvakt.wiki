@@ -61,22 +61,30 @@ To send SMS via a "**Cinterion MC55i Terminal GPRS modem with serial conn**" and
 Sample startup scripts (win):         
 **SendSMS.cmd:**          
 @rem - The SendSMS.cmd should be started by the Task Scheduler every minute.          
-****java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendSMS -config D:\Jvakt-console\config >> SendSMS.log 2> SendSMSE.log**     
-
-
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.SendSMS -config D:\Jvakt-console\config >> SendSMS.log 2> SendSMSE.log**     
 
 ## SendMail30
 SendMail30 sends mail whenever a status row has changed either way.
 The prio is by default 30 and above, but it's possible to monitor for rows down to prio 0. It is used for lesser important issues to be able to mail interested parties.
 SendMail30 sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
 The file **SendMail30-01.csv** is read to decide the interested parties.
+
+Sample startup scripts (win):         
+**SendMail30.cmd:**          
+@rem - The SendMail30.cmd should be started by the Task Scheduler every minute.          
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendMail30 -config D:\Jvakt-console\config >> SendMail30.log 2> SendMail30E.log**     
  
 ## SendMailSTS
 SendMailSTS is meant to be executed at regular intervals. e.g. every third hour.
 It sends the current status. Usually it will show a healthy status.
 It's up to the on-call-duty person to react if an expected status mail doesn't appear.
 
-### Colors  
+Sample startup scripts (win):         
+**SendMailSTS.cmd:**          
+@rem - The SendMailSTS.cmd should be started by the Task Scheduler at suitable times when a status mail is wanted.          
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendMailSTS -config D:\Jvakt-console\config >> SendMailSTS.log 2> SendMailSTSE.log**     
+ 
+### Colors in the html body of the email     
 **Magenta** - is a serious error. The difference from red is the value in the importance column is below 30.    
 **Red**     - is a warning.The difference from magenta is the value in the importance column is 30 or higher.    
 ****Yellow****  - is a warning no matter the importance. It's could be the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
