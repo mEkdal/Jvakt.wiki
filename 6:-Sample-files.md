@@ -93,7 +93,7 @@ AS400_WAN;10.7.61.1;WAN Production servers at remote site
 ### monIpPorts-01.csv
 \# Checks the response of a port at an IP-address.
 \# IPv4. Will try to establish a TCP connection to the port. 
-\# ID ; host name ; port ; description
+\# ID ; host name ; port ; description    
 \# AS400    
 AS400_AS08;as08.domain.com;23;Produktion 
 AS400_AS10;as10.domain.com;23;Test   
