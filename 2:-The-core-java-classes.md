@@ -38,13 +38,18 @@ It's dependent on the PostgreSQL database and the file **Jvakt.properties**.
 Sample startup scripts (win):         
 **CheckStatus.cmd:**          
 @rem - The CheckStatus.cmd should be started by the Task Scheduler every minute.          
-**C:\Java\jdk\bin\java.exe -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.CheckStatus**     
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.CheckStatus**     
 
 ## SendMail
 SendMail sends mail whenever the status has changed either way. 
 The prio must be below 30. It is used for more important issues to mail interested parties.
 SendMail sends mail decided by the CheckStatus program. The Status table is read and updated regarding mail issues.
-The property toEmail in file **jVakt.properties** is read to decide the interested parties.
+The property toEmail in file **jVakt.properties** is read to decide the interested parties.     
+
+Sample startup scripts (win):         
+**SendMail.cmd:**          
+@rem - The SendMail.cmd should be started by the Task Scheduler every minute.          
+****java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendMail**     
 
 ## SendSMS
 SendSMS sends a SMS text message whenever the status has changed either way. 
