@@ -84,8 +84,8 @@ ADFS server;adfs.domain.com;443;/adfs/fs/federationserverservice.asmx;federation
 \# **ID ; host ; description ; wan router ; status**     
 \# wan router: If an IP-address is entered, it must answer to a ping ping to activate this test.     
 \# i.e. The host will be OK of the wan is down.     
-\# This to avoid all hosts behind a wan is marked in error when the wan is lost.         
-\# Add a single line to test the wan.         
+\# This is used to avoid that all hosts behind a wan are marked as in error when the wan is lost.         
+\# Add a separate single line to test the wan.         
 \# status: The status field can be INFO if ERR isn't wanted.    
 AS400_AS08;as08;AS400 Production server at remote site;10.7.61.1    
 AS400_WAN;10.7.61.1;WAN Production servers at remote site    
