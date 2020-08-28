@@ -35,7 +35,7 @@ mode = active
 \# yes, creates automatically new lines in the status table.     
 \# no, prohibits new lines in the status table and free info messages.     
 \# When no, create a line in the status table with id=INFO-to-console type=T and state=A. Else the F9 in the console won't work.     
-autocreate=yes
+autocreate=yes     
 \# To send SMS via a "Cinterion MC55i Terminal GPRS modem with serial conn" and      
 \# a "W&T COM Port Redirector" that connects the terminal to ethernet.     
 \# "W&T COM Port Redirector" https://www.wut.de/e-58www-10-inus-000.php     
