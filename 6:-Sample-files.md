@@ -142,7 +142,12 @@ move /Y console.work console.html
     
 
 ### Housekeeping.cmd
-
+set PGPASSWORD=pw
+"C:\Program Files (x86)\PostgreSQL\9.6\bin\psql.exe" -d Jvakt -U Jvakt -c "select * from consolehst where credat < now()::date - 62;" > Housekeeping.log     
+"C:\Program Files (x86)\PostgreSQL\9.6\bin\psql.exe" -d Jvakt -U Jvakt -c "delete from consolehst where credat < now()::date - 62;" > Housekeeping.log     
+"C:\Program Files (x86)\PostgreSQL\9.6\bin\psql.exe" -d Jvakt -U Jvakt -c "select * from status where type = 'D';" > Housekeeping.log    
+"C:\Program Files (x86)\PostgreSQL\9.6\bin\psql.exe" -d Jvakt -U Jvakt -c "delete from status where type = 'D';" > Housekeeping.log      
+     
 ### StartServer.cmd
 
 ### activate_dly.cmd
