@@ -124,6 +124,22 @@ Unomaly;user4@hotmail.com
 ## cmd files
 
 ### basejobs.cmd
+@rem *** CheckStatus cecks for errors and time-outs. It sets the proper status to if mail or SMS are to be sent or if shown in the console. ***    
+java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.CheckStatus -config D:\Jvakt-console\config >> CheckStatus.log 2>> CheckStatusE.log    
+    
+@rem *** SendMail30 sends mail according to the file SendMail30-01.csv. It is mainly interested of prio from 30 and above. ***    
+java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail.jar Jvakt.SendMail30 -config D:\Jvakt-console\config >> SendMail30.log 2> SendMail30E.log    
+     
+@rem *** SendMail sends mail according to the file jVakt.properties. It is only interested of prio below 30. ***    
+java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail.jar Jvakt.SendMail -config D:\Jvakt-console\config >> SendMail.log 2> SendMailE.log    
+    
+@rem *** SendSMS sends SMS according to the file jVakt.properties. Olny prio 29 or below. ***    
+java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.SendSMS -config D:\Jvakt-console\config >> SendSMS.log 2> SendSMSE.log    
+
+@rem *** console2html creates a html file of the console. The file then copies to the webserver ***    
+java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.console2html -config D:\Jvakt-console\config > console.work 2> consoleE.log
+move /Y console.work console.html    
+    
 
 ### Housekeeping.cmd
 
