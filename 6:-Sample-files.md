@@ -44,7 +44,9 @@ autocreate=yes
 \# "W&T COM Port Redirector" https://www.wut.de/e-58www-10-inus-000.php     
 SMShost = 111.222.333.444     
 SMSport = 8000     
-toSMS = +46737050505     
+toSMS = +46737050505    
+\# dbwritesMax gives the number after a disconnect and a new reconnect to the Db is made.
+dbwritesMax = 10000     
 
 
 ### console.properties       
