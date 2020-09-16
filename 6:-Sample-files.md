@@ -45,7 +45,7 @@ autocreate=yes
 SMShost = 111.222.333.444     
 SMSport = 8000     
 toSMS = +46737050505    
-\# dbwritesMax gives the number after a disconnect and a new reconnect to the Db is made.
+\# dbwritesMax gives the number after a disconnect and a new reconnect to the Db is made.    
 dbwritesMax = 10000     
 
 
