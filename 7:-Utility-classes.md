@@ -141,12 +141,11 @@ java -cp c:\JavaSrc\ Jvakt.ManFiles -parfile Copy2fs.par -jvakt -id PROD-Copy2fs
 
 **-- ManFile is executing the rows inside the parameter file To-From.par in a never ending loop.**  
 C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile To-From -loop  
-
-Beginning of To-From.par file  
+_Beginning of To-From.par file_  
 -run -move -suf .txt -pos EX2_ -list -nosub -sdir E:\ToY   -tdir \\fs\FromX  -adir E:\Copies 
 -run -move -suf .txt -pos EX2_ -list -nosub -sdir \\fs\ToX -tdir E:\FromY    
-End of To-From.par file  
- 
+_End of To-From.par file_  
+  
 **-- ManFile is moving files depending on content in the files.**  
 java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\Integrations\IN -Pos Totalin -suf .txt -tdir \\fs\Integrations\IN\TI003553 -scan FileContent -nosub -log C:\Log\Move_Files_To_FS.log
 
