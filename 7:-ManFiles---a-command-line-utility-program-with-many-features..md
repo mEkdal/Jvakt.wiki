@@ -70,7 +70,7 @@ A any string in the file name to look for. like "-pos per"
 **-expath**    
 (exclude) string in the path name. like "-expath INV"  
 **-exfile**  
-(exclude) string in the file name. like "-exfile TEMP01" 
+(exclude) string in the file name. like "-exfile TEMP01"  
 **-fdat**  
 Select files from the date it was last changed.  
 like -fdat 20181101000000  
