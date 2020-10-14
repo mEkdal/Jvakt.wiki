@@ -15,7 +15,7 @@ NOTE: Used in a par file no single or dubble quotes are allowed anyware in the f
 The name of the source directory, like "-sdir c:\source"  
 **-tdir**  
 The name of the target directory, like "-tdir c:\target"  
-**-adir** 
+**-adir**  
 The name of the archive directory, like "-adir c:\archive"  
 **-sub**  
 The subdirectories are searched.(default)  
@@ -29,9 +29,9 @@ Move the files
 All selected files are deleted from the source directory!  
 **-nodel**  
 No files are deleted. (default)  
-**-list** 
+**-list**  
 The selected files are listed.(default)  
-**-nolist** 
+**-nolist**  
 The selected files are NOT listed.  
 **-log**     
 Write to specific log file. like "-log c:\logg.txt"  
@@ -39,31 +39,31 @@ Write to specific log file. like "-log c:\logg.txt"
 Live, no simulation  
 **-norun**          
 Simulation. No copies, moves or deletions are made (default)  
-**-ded** 
+**-ded**  
 Empty sub-directories are deleted from the source directory.  
-**-noded** 
+**-noded**  
 No delete of empty sub-directories. (default)  
 **-repl**  
 Replace target files. (default)  
 **-norepl**  
 Do NOT Replace target file.  
-**-nrunq**  
+**-nrunq**   
 Used with -norepl to create a new unique file on target.  
-**-append** 
+**-append**  
 Append an existing target file  
 **-nfile**   
 Name of the new file. Used with append to merge a number of related files.  
 **-unique**  
 The moved or copied file is sufixed with the unique string _YYYYMMDDHHMMSS. like (_20100111113539)  
-**-flat** 
+**-flat**  
 Files are copied or moved to the -sdir without the original directory structure.  
 **-noflat**   
 Files are copied or moved to the -sdir with the original directory structure (default)  
-**-suf** 
+**-suf**  
 A file suffix to look for. like "-suf .log"  
-**-pref** 
+**-pref**  
 A file prefix to look for. like "-pref Z"  
-**-pos**  
+**-pos**   
 A any string in the file name to look for. like "-pos per"  
 **-inpath**  
 (include) string in the path name. like "-inpath INV"  
