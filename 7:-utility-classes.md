@@ -1,1 +1,175 @@
 ## ManFiles 
+ManFiles 
+The program ManFiles is a command line utility program with many features.    
+
+The parameters and switches in ManFiles are:    
+
+### -parfile    
+The name prefix of the parameter file (default is ManFiles). 
+The suffix must end with .par.
+In the default case, files named ManFiles01.par, ManFiles02.par and so on will be found.
+The files must reside in the current directory.
+NOTE: Used in a par file -sdir and -tdir can contain maximum one blank in the string.
+NOTE: Used in a par file no single or dubble quotes are allowed anyware in the file.
+### -sdir
+The name of the source directory, like "-sdir c:\source"
+-tdir
+The name of the target directory, like "-tdir c:\target"
+-adir 
+The name of the archive directory, like "-adir c:\archive"
+-sub
+The subdirectories are searched.(default)
+-nosub
+The subdirectories are NOT searched.
+-copy
+Copy the files
+-move 
+Move the files
+-del   
+All selected files are deleted from the source directory!
+-nodel  
+No files are deleted. (default)
+-list 
+The selected files are listed.(default)
+-nolist 
+The selected files are NOT listed.
+-log     
+Write to specific log file. like "-log c:\logg.txt"
+-run  
+Live, no simulation
+-norun          
+Simulation. No copies, moves or deletions are made (default)
+-ded 
+Empty sub-directories are deleted from the source directory.
+-noded 
+No delete of empty sub-directories. (default)
+-repl  
+Replace target files. (default)
+-norepl  
+Do NOT Replace target file.
+-nrunq
+Used with -norepl to create a new unique file on target.
+-append 
+Append an existing target file
+-nfile   
+Name of the new file. Used with append to merge a number of related files.
+-unique
+The moved or copied file is sufixed with the unique string _YYYYMMDDHHMMSS. like (_20100111113539)
+-flat 
+Files are copied or moved to the -sdir without the original directory structure.
+-noflat   
+Files are copied or moved to the -sdir with the original directory structure (default)
+-suf 
+A file suffix to look for. like "-suf .log "
+-pref 
+A file prefix to look for. like "-pref Z "
+-pos  
+A any string in the file name to look for. like "-pos per"
+-inpath  
+(include) string in the path name. like "-inpath INV"
+-expath    
+(exclude) string in the path name. like "-expath INV"
+-exfile  
+(exclude) string in the file name. like "-exfile TEMP01"
+-fdat  
+Select files from the date it was last changed. 
+like -fdat 20181101000000
+-tdat           
+Select files to the date it was last changed. 
+like -tdat 20181205140000
+-hou            
+Hours since file last changed. like "-hou 48" (default=0)
+-min            
+Minutes since file last changed. like "-min 8" (default=0)
+-sec            
+Seconds since file last changed. like "-sec 30" (default=0)
+-nonewh         
+Select files older than the -hou value (default)
+-newh           
+Select files newer than the -hou value
+-sn             
+Show short file name when list of files.
+-nosn           
+Show long  file name when list of files. (default)
+-?              
+This help text are shown.
+-help           
+This help text are shown.
+-set            
+Shows the program settings.
+-scan           
+The string that is searched for inside the files. It must be a single string with no blanks.
+-cmd1           
+The command part1 to use on files.
+i.e. "print /d:\\ptp165\PBEdicom\" 
+(The selected filename is used as a parameter to the command)
+-cmd2           
+The command part2 to use on files.
+-countc         
+Shows the number of children in each traversed directory.
+-jvakt          
+A switch to enable a report OK or ERR to Jvakt. 
+The default is no reporting to Jvakt. 
+The file Jvakt.properties must be provided
+-id  
+Used as identifier in the Jvakt monitoring system. 
+This is mandatory if the -jvakt switch is used.
+-config         
+The directory where to find the Jvakt.properties file. 
+Like "-config c:\Temp". Optional. 
+The Default is the current directory.
+-loop  
+Executes every second in a never ending loop. 
+No loop is the default value.
+-sleep 
+In seconds. Used with -loop to sleep between checks. 
+The default is one second.
+
+Comments:
+Errorlevel is set to the number of found files. Max value is 255 though.
+
+
+ 
+Examples:
+
+-- Move files from -sdir to -tdir. The text ptp050 must occur inside the file. The files must end with -xml. 
+
+java -cp C:\JavaSrc Jvakt.ManFiles -sdir c:\temp -suf .xml -move -list -tdir C:\tmp -run -scan ptp050 -nosub 
+
+-- Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping. 
+
+java -cp C:\JavaSrc Jvakt.ManFiles -sdir \\ptp180.perscorp.com\inyett -list -nosub -fdat 20150101000000 -tdat 20151231999999 -tdir N:\CHSE\ArchKundfakt\1024\2015 -move -run -loop 
+
+-- ManFile is for ever executing the rows inside the parameter file MoveEXAM2_to-From_EXAM.par
+
+java -cp Jvakt.jar Jvakt.ManFiles -parfile MoveEXAM2_to-From_EXAM.par -loop 
+
+ 
+
+
+-- ManFile is executing the rows inside the parameter file Copy2ptp.par and reporting the status to the Jvakt server.
+
+java -cp c:\JavaSrc\ Jvakt.ManFiles -parfile Copy2ptp.par -jvakt -id SAP_PROD_PCP-Copy2ptp.cmd
+
+ 
+
+
+-- ManFile is executing the rows inside the parameter file MoveEXAM2_to-From_EXAM.par in a never ending loop.
+
+C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile MoveEXAM2_to-From_EXAM -loop
+
+ 
+
+
+
+
+ 
+-- ManFile is moving files depending on content in the files.
+
+C:\Java\jdk\bin\java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\ptp452.perscorp.com\File_Integrations\NORDEA\IN\CRLF -Pos Totalin -suf .txt -tdir \\ptp452.perscorp.com\File_Integrations\NORDEA\IN\CRLF\TI003553 -scan 00TI003553 -nosub -log C:\Batch\Log\Move_Nordea_Files_To_PXP.log
+
+ 
+
+
+
+
