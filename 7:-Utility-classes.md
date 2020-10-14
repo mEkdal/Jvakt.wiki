@@ -127,9 +127,9 @@ The default is one second.
 
 **Comments:**   
 Errorlevel is set to the number of found files. Max value is 255 though.  
- 
+  
 **Examples:**  
-  
+     
 **-- Move files from -sdir to -tdir. The text ptp050 must occur inside the file. The files must end with -xml.** 
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir c:\temp -suf .xml -move -list -tdir C:\tmp -run -scan ptp050 -nosub 
 
@@ -147,4 +147,4 @@ _Beginning of To-From.par file_
 _End of To-From.par file_  
    
 **-- ManFile is moving files depending on content in the files.**  
-java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\IN -Pos Totalin -suf .txt -tdir \\fs\IN\TI003553 -scan FileContent -nosub  
+java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\IN -Pos Totalin -suf .txt -tdir \\fs\IN\T2 -scan FileContent -nosub  
