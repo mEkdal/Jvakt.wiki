@@ -4,7 +4,7 @@ The program ManFiles is a command line utility program with many features.
 
 The parameters and switches in ManFiles are:    
 
-**-parfile    **
+**-parfile**  
 The name prefix of the parameter file (default is ManFiles). 
 The suffix must end with .par.
 In the default case, files named ManFiles01.par, ManFiles02.par and so on will be found.
