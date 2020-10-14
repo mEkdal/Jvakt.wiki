@@ -1,5 +1,5 @@
-## ManFiles 
-ManFiles 
+# ManFiles 
+
 The program ManFiles is a command line utility program with many features.    
 
 The parameters and switches in ManFiles are:    
