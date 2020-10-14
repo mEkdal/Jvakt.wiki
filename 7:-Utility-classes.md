@@ -127,10 +127,10 @@ The default is one second.
 
 **Comments:**   
 Errorlevel is set to the number of found files. Max value is 255 though.  
-  
+     
 **Examples:**  
      
-**-- Move files from -sdir to -tdir. The text ptp050 must occur inside the file. The files must end with -xml.** 
+**-- Move files from -sdir to -tdir. The text ptp050 must occur inside the file. The files must end with -xml.**   
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir c:\temp -suf .xml -move -list -tdir C:\tmp -run -scan ptp050 -nosub 
 
 **-- Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping.** 
