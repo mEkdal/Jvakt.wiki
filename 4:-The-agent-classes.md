@@ -42,15 +42,25 @@ It might need the **jVakt.properties** file containing jvphost and jvport.
 The environmental variable Errorlevel is set to the number of errors found, else 0.    
 
 The parameters and their meaning are:   
-**-dir** = The name of the directory to scan, like **-dir c:\Temp\**  
-**-suf** = The suffix of the files you want to include in the scan, like **-suf .log**  
-**-pos** = Text that must be contained in the file names, like **-pos glassfish**  
-**-id**  = Used as identifier in monitoring system.  
+**-dir** = The name of the directory to scan for log files, like **-dir c:\Temp\**  
+**-suf** = The suffix of the log files you want to include in the scan, like **-suf .log**  
+**-pos** = Text that must be contained in the log file names, like **-pos glassfish**  
+**-id**  = Used as identifier in the Jvakt monitoring system. Optional.  
 **-psav** = A switch that saves the position of the scanned file until next scan. No rename of the logfile is made.  
 **-ren** = A switch that makes the scanned file be renamed instead of saving position.    
-**-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt.    
-**-jvtype** = The type of the Jvakt report. Optional.  The default is **R**.    
-**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Temp\**. Optional. Default is the current directory.    
+**-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
+**-jvtype** = The type of the Jvakt report. Optional.  The default is **R**. Optional.    
+**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Temp\**. The default is the current directory. Optional.    
 **-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...    
 
+This example scans files ending with .log in c:\logs\. The status is sent to the Jvakt server. 
 java -cp C:\JavaSrc **Jvakt.CheckLogs** **-psav** **-dir** c:\logs\ **-suf** .log **-id** TestSystemA 
+
+This example scans files ending with AftgSndFtp.log. The status is sent to the Jvakt server. 
+It also checks the ERRORLEVEL variable and sends an email dpending of the result.   
+java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos AftgSndFtp.log -suf .log -id SEND_FTP_CheckLogs    
+set RC=%ERRORLEVEL%   
+if %RC% EQU 0 ( "send OK mail"  )  
+if %RC% GEQ 1 ( "send FAIL mail" )  
+
+
