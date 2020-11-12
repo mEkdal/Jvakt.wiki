@@ -37,8 +37,9 @@ It expects three text files to be present, **CheckLogs.srch**, **CheckLogs.okay*
 **CheckLogs.srch** must contain error strings to search for. e.g. **ORA-**  
 **CheckLogs.okay** Can be empty. Strings considered okay even when triggered by the CheckLogs.srch file. e.g. **ORA-01013**   
 **CheckLogs.must** Can be empty. Can contain strings that must be present. e.g. **Successfull transfer**   
-It needs the **jVakt.properties** file containing jvphost and jvport.
 
+It might need the **jVakt.properties** file containing jvphost and jvport.  
+The environmental variable Errorlevel is set to the number of errors found, else 0.    
 
 The parameters and their meaning are:   
 **-dir** = The name of the directory to scan, like **-dir c:\Temp\**  
@@ -46,6 +47,10 @@ The parameters and their meaning are:
 **-pos** = Text that must be contained in the file names, like **-pos glassfish**  
 **-id**  = Used as identifier in monitoring system.  
 **-psav** = A switch that saves the position of the scanned file until next scan. No rename of the logfile is made.  
-**-ren** = A switch that makes the scanned file be renamed instead of saving position.
+**-ren** = A switch that makes the scanned file be renamed instead of saving position.    
+**-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt.    
+**-jvtype** = The type of the Jvakt report. Optional.  The default is **R**.    
+**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Temp\**. Optional. Default is the current directory.    
+**-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...    
 
 java -cp C:\JavaSrc **Jvakt.CheckLogs** **-psav** **-dir** c:\logs\ **-suf** .log **-id** TestSystemA 
