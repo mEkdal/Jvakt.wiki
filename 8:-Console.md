@@ -26,3 +26,5 @@ jvport = 1956
 cmdHst = javaw -cp console.jar Jvakt.consoleHst  
 cmdSts = javaw -cp console.jar Jvakt.consoleSts  
 
+![GUI](https://user-images.githubusercontent.com/26957803/99075126-4020c900-25b9-11eb-8fe5-349129691833.png)  
+
