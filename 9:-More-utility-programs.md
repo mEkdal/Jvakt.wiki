@@ -1,4 +1,4 @@
-PropUpdateJv#  
+# PropUpdateJv  
 
 PropUpdateJv is a command line program that changes a **Jvakt.properties** file.  
 
