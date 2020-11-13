@@ -14,6 +14,6 @@ A companion command is:
 
 It's used to set the running server status to either active or dormant. 
 
-The both of them can be scheduled before a service windows where a lot of errors are produced.
-If dormant none of them are triggering any mail or SMS.  
+The both of them can be scheduled before a service windows where a lot of errors are produced.   
+If dormant none of the errors are triggering any mail or SMS.  
 
