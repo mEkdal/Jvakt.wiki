@@ -68,29 +68,29 @@ From here you can change the most common values.
 
 ![Status Screen](https://user-images.githubusercontent.com/26957803/99082259-3781c000-25c4-11eb-8916-d22d1990fb63.png)
 
-Typical tasks are: 
-Set the State field to A, I or D. (A=Active I=Inactive D=Dormant). 
+**Typical tasks are: **
+Set the **State** field to **A**, **I** or **D**. (A=Active I=Inactive D=Dormant). 
 Dormant is used on a row with prio below 30 when you will inhibit warnings via mail or SMS-texts.  
 
-Set the Prio field to below 30 to make it a candidate to the error mail or SMS. 
+Set the **Prio** field to **below 30** to make it a candidate to the error mail or SMS. 
 
-Set the Accerr field to allow for more errors before a warning is issued. This is typical for rows where the Type is 'R'. Else the Accerr field normally is to be zero. 
+Set the **Accerr** field to allow for more errors before a warning is issued.  
+This is typical for rows where the Type is '**R**'. Else the **Accerr** field normally is to be zero. 
   
-Types can be R, I, S or T. 
+Types can be **R**, **I**, **S** or **T**. 
   
-S: Set the Type field to S and Chkday , Chktim and Chktimto to a suitable time. 
+**S**: Set the Type field to S and Chkday , Chktim and Chktimto to a suitable time. 
 This creates a check once a day at the specific time (chktim) each day of chkday (*ALL MON TUE WED THU FRI SAT SUN) that the row is updated and OK.   
 This is mainly used to check daily jobs like backups and similar.  
-R: Set the Type field to R and Chkday , Chktim and Chktimto to a suitable time.  
+**R**: Set the Type field to R and Chkday , Chktim and Chktimto to a suitable time.  
 This creates a check every minute each Chkday after Chktim has passed, expecting the rptdate to be updated within the last 20 minutes.  
-T: Set the Type field to T and Chkday , Chktim and Chktimto to a suitable time. No time-out warning will be issued with type T.  
-This is used by agents reposting at irregular intervalls, like the Diesel power generator and UPS.  
-  
-I: There is little need to set a row with type I.  
+**T**: Set the Type field to T and Chkday , Chktim and Chktimto to a suitable time. No time-out warning will be issued with type T.  
+This is used by agents reposting at irregular intervals, like the Diesel power generator and UPS.  
+**I**: There is little need to set a row with type I.  
 The type I is automatically created by the agent as they send an immediate message and will be purged by the housekeeping routine.  
   
 **Plugin field   **
 It's possible to trigger a cmd file when an error occur.  Enter the name in the plugin field.   
 
-
+![Plugin Field](https://user-images.githubusercontent.com/26957803/99083041-4026c600-25c5-11eb-9ea4-692f6e451dc9.png)
 
