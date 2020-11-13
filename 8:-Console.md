@@ -8,3 +8,20 @@ This depends on where you have stored the classes.
 
 You also need access to a console.properties file in the same folder.  
 
+It must contain these rows:  
+## This file is used by the console GUI.  
+# PostgreSQL DB name  
+database = Jvakt  
+# PostgreSQL user name and pw. read only access  
+dbuser = console  
+dbpassword = pw  
+# host name and port of PostgreSQL server  
+dbhost = jvaktserver.domain.com  
+dbport = 5432  
+# host name and port of Jvakt server process  
+jvhost = jvaktserver.domain.com  
+jvport = 1956  
+# The commands to start the history ans status app, which runs in completely separate processes.  
+cmdHst = javaw -cp console.jar Jvakt.consoleHst  
+cmdSts = javaw -cp console.jar Jvakt.consoleSts  
+
