@@ -66,7 +66,7 @@ id ilike '%checklogs%' and body ilike '%ora-%'
 Use F6 in the console screen to launch the status-window. 
 From here you can change the most common values. 
 
-https://user-images.githubusercontent.com/26957803/99082259-3781c000-25c4-11eb-8916-d22d1990fb63.png
+![Status Screen](https://user-images.githubusercontent.com/26957803/99082259-3781c000-25c4-11eb-8916-d22d1990fb63.png)
 
 Typical tasks are: 
 Set the State field to A, I or D. (A=Active I=Inactive D=Dormant). 
