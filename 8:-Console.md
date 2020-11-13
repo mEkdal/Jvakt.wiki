@@ -54,10 +54,10 @@ Here you can see the history of the rows previously present in the Console.
 
 The SEARCH field is a SQL where statement. It is active when an ending space is present! 
 
-Examples: 
-id ilike '%SAP_PROD%' 
-body ilike '%msgw%' 
-id ilike '%checklogs%' and body ilike '%ora-%' 
+Examples:  
+id ilike '%SAP_PROD%'  
+body ilike '%msgw%'   
+id ilike '%checklogs%' and body ilike '%ora-%'   
 
 ![Search Field](https://user-images.githubusercontent.com/26957803/99080971-5a12d980-25c2-11eb-8db3-9c92c2fc84e6.png)
 
