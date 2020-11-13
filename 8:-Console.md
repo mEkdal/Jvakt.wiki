@@ -89,7 +89,7 @@ This is used by agents reposting at irregular intervals, like the Diesel power g
 **I**: There is little need to set a row with type I.  
 The type I is automatically created by the agent as they send an immediate message and will be purged by the housekeeping routine.  
   
-**Plugin field**
+**Plugin field**   
 It's possible to trigger a cmd file when an error occur.  Enter the name in the plugin field.   
 
 ![Plugin Field](https://user-images.githubusercontent.com/26957803/99083041-4026c600-25c5-11eb-9ea4-692f6e451dc9.png)
