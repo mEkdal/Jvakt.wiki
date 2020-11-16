@@ -122,11 +122,11 @@ The Pingdom 3.1 API is used to check the resources.
 
 -config The dir of the input files. Like: -dir c:\Temp\    
 -run    To actually update the status in Jvakt.    
--host   The host name or IP address of the Pingdom server. Probably api.pingdom.com.      
--web    The part of the URL after the host name. Likly /api/3.1/checks.
+-host   The host name or IP address of the Pingdom server. (api.pingdom.com ).  
+-web    The part of the URL after the host name. (/api/3.1/checks).  
 -port   The port number of the pingdom server. The default is 443.     
 -show   Show the response from the server. i.e more verbose.   
--auth   The authentication string (API-token) identifying you at the pingdom. (https://my.pingdom.com/app/api-tokens)   
+-auth   The authentication string (API-token) identifying you at Pingdom. (https://my.pingdom.com/app/api-tokens)   
   
 
 
