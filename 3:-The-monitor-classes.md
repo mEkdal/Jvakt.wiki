@@ -115,4 +115,20 @@ You might have to use _elevated mode_ in Windows to make it work.
 -where  The where statement of the query.      
 -show   Show the response from the server.      
 -list   List the result from the query.     
+
+## monPingdom
+monPingdom will use your Pingdom account to fetch status of all resources and report to the Jvakt server.  
+The Pingdom 3.1 API is used to check the resources.    
+
+-config The dir of the input files. Like: -dir c:\Temp\    
+-run    To actually update the status in Jvakt.    
+-host   The host name or IP address of the Pingdom server. Probably api.pingdom.com.      
+-web    The part of the URL after the host name. Likly /api/3.1/checks.
+-port   The port number of the pingdom server. The default is 443.     
+-show   Show the response from the server. i.e more verbose.   
+-auth   The authentication string identifying you at the pingdom.   
+  
+
+
+  
   
