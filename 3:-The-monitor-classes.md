@@ -126,7 +126,7 @@ The Pingdom 3.1 API is used to check the resources.
 -web    The part of the URL after the host name. Likly /api/3.1/checks.
 -port   The port number of the pingdom server. The default is 443.     
 -show   Show the response from the server. i.e more verbose.   
--auth   The authentication string identifying you at the pingdom.   
+-auth   The authentication string (API-token) identifying you at the pingdom. (https://my.pingdom.com/app/api-tokens)   
   
 
 
