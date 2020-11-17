@@ -75,7 +75,7 @@ Example of full CL program not included (yet).
 
 Example how to start DW2Jvakt from inside an AS400:   
 **java -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.DW2Jvakt -ah as400.domain.com -jh jvakt.domain.com -jp 1956 -q /qsys.lib/jvakt.lib/jvakt.msgq**  
-or started from a CL program:
+or started from a CL program:    
  **CD         DIR('/JavaSrc')                             
  JAVA       CLASS('Jvakt.DW2Jvakt') PARM('-ah 'as400.domain.com' +        
             '-jp' '1956' +   
