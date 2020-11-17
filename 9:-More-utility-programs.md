@@ -17,3 +17,37 @@ It's used to set the running server status to either active or dormant.
 The both of them can be scheduled before a service windows where a lot of errors are produced.   
 If dormant none of the errors are triggering any mail or SMS.  
 
+# SendMailSingle  
+
+SendMailSingle is a command line program used to send a single simple mail to a number of receivers.  
+
+
+Example:   
+**java.exe -cp \JavaSrc;\JavaSrc\jakarta.mail-1.6.5.jar Jvakt.SendMailSingle -to name1@gmail.com -subject "jVakt triggered message: %1 %3" -body %4 **  
+
+**-config C:\JavaSrc** to make the program find the Jvakt.properties file.  
+**-to**  List of receivers. Comma separeted with no spaces. Like name1@gmail.com,name1@gmail.com     
+**-subject**  The subject of the mail enclosed in double quotation marks.     
+**-body**  The body of the mail enclosed in double quotation marks.     
+
+The Jvakt.properties must contain: 
+smtpuser, smtppwd, smtphost and smtpport.
+
+Like:     
+smtphost = smtp.gmail.com     
+smtpuser = user1@gmail.com    
+smtppwd = pw    
+smtpport = 587     
+   
+
+
+
+
+A companion command is:   
+**java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config C:\JavaSrc**      
+
+It's used to set the running server status to either active or dormant. 
+
+The both of them can be scheduled before a service windows where a lot of errors are produced.   
+If dormant none of the errors are triggering any mail or SMS.  
+
