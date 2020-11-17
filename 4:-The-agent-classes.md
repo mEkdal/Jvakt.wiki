@@ -80,3 +80,19 @@ The status is sent to the Jvakt server.
 The “srch” file contains “key check failure” to be aware of if the host key of the remote host was changed.  
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype R -psav -dir C:\CoreFTPServer\Log\ -suf .log -id CoreFTPServer_CheckLogs  
 
+## CheckDiskSpace  
+CheckDiskSpace is used to the remaining space in the disk drives.   
+It can be executed from the command line.   
+The Jvakt.properties file must be present if the -jvakt switch is used.   
+
+**-id**  = Used as identifier in the Jvakt monitoring system. Optional.  
+**-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
+**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Temp\**. The default is the current directory. Optional.    
+**-drv** = List of drives to be checked. -drv D: 10 150 -drv F: 12 120 -drv C: 12 120    
+On every -drv there has to be three values.  
+First the drive letter (C:), 
+second the minimum percentage allowed (%) 
+and last the minimum allowed disk space (GB).     
+
+
+
