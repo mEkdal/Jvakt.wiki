@@ -52,14 +52,14 @@ Example:
 
 **-config C:\JavaSrc** to make the program find the Jvakt.properties file.  
 
-The Jvakt.properties must contain: 
-jvhost = host.domain.com
-jvport = 1956
-smtpuser = MAILTOJV@domain.com
-smtppwd = pw
-imaphost = imap.domain.com
-imapport = 993
-imapSSL = Y
-imapRW = Y
-imapFolder= INBOX
+The Jvakt.properties must contain:  
+jvhost = host.domain.com   
+jvport = 1956   
+smtpuser = MAILTOJV@domain.com   
+smtppwd = pw   
+imaphost = imap.domain.com   
+imapport = 993    
+imapSSL = Y   
+imapRW = Y   
+imapFolder= INBOX    
    
