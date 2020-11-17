@@ -39,15 +39,3 @@ smtpuser = user1@gmail.com
 smtppwd = pw    
 smtpport = 587     
    
-
-
-
-
-A companion command is:   
-**java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config C:\JavaSrc**      
-
-It's used to set the running server status to either active or dormant. 
-
-The both of them can be scheduled before a service windows where a lot of errors are produced.   
-If dormant none of the errors are triggering any mail or SMS.  
-
