@@ -39,3 +39,25 @@ smtpuser = user1@gmail.com
 smtppwd = pw    
 smtpport = 587     
    
+
+# GetImap4Msg  
+
+GetImap4Msg is a command line program used to analyse mail directed to a mailbox folder and update the Jvakt server.  
+
+
+Example:   
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\jakarta.mail-1.6.5.jar Jvakt.GetImap4Msg -config C:\GetEmail\INBOX**  
+
+**-config C:\JavaSrc** to make the program find the Jvakt.properties file.  
+
+The Jvakt.properties must contain: 
+jvhost = host.domain.com
+jvport = 1956
+smtpuser = MAILTOJV@domain.com
+smtppwd = pw
+imaphost = imap.domain.com
+imapport = 993
+imapSSL = Y
+imapRW = Y
+imapFolder= INBOX
+   
