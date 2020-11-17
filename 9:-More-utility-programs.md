@@ -40,10 +40,12 @@ smtppwd = pw
 smtpport = 587     
    
 
-# GetImap4Msg  
+# GetImap4Msg (example program)   
 
-GetImap4Msg is a command line program used to analyse mail directed to a mailbox folder and update the Jvakt server.  
-
+GetImap4Msg is a command line program used to analyze mail directed Jvakt.   
+It connects to a mailbox folder reads and analyze the mails and update the Jvakt server.  
+The analyze logic is implemented inside the GetImap4Msg source.
+This makes the GetImap4Msg an example which must be adopted to the specific usage.       
 
 Example:   
 **java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\jakarta.mail-1.6.5.jar Jvakt.GetImap4Msg -config C:\GetEmail\INBOX**  
