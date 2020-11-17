@@ -67,6 +67,7 @@ imapFolder= INBOX
 
 DW2Jvakt is a command line program used to analyze msgs in an AS400 server and report to Jvakt.   
 It connects to an AS400 message queue er reads and analyze messages and update the Jvakt server.  
+It is used in an older AS400 with Java 6.
 The analyze logic is implemented inside the DW2Jvakt source.
 This makes the DW2Jvakt an example which must be adopted to the specific usage.       
 The DW2Jvakt should be called from a CL program monitoring the message queue, like    
