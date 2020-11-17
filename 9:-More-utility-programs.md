@@ -71,7 +71,7 @@ The analyze logic is implemented inside the DW2Jvakt source.
 This makes the DW2Jvakt an example which must be adopted to the specific usage.       
 The DW2Jvakt should be called from a CL program monitoring the message queue, like    
 LOOP:       RCVMSG     MSGQ(ITOCTOOLS/&MSGQI) MSGTYPE(*ANY) +   
-Example of full CL program not included.         
+Example of full CL program not included (yet).         
 
 Example how to start DW2Jvakt from inside an AS400:   
 **java -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.DW2Jvakt -ah as400.domain.com -jh jvakt.domain.com -jp 1956 -q /qsys.lib/jvakt.lib/jvakt.msgq**  
