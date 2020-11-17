@@ -72,9 +72,14 @@ This makes the DW2Jvakt an example which must be adopted to the specific usage.
 
 Example from an AS400:   
 **java -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.DW2Jvakt -ah as400.domain.com -jh jvakt.domain.com -jp 1956 -q /qsys.lib/jvakt.lib/jvakt.msgq**  
+or started from a CL program:
+ CD         DIR('/JavaSrc')                             
+ JAVA       CLASS('Jvakt.DW2Jvakt') PARM('-ah 'as400.domain.com' +        
+            '-jp' '1956' +   
+            '-q' '/qsys.lib/jvakt.lib/jvakt.msgq' +   
+           '-jh' 'jvakt.domain.com') +            
+            CLASSPATH('/JavaSrc:/JavaSrc/jt400.jar')     
 
-
-The Jvakt.properties must contain:  
 jvhost = host.domain.com   
 jvport = 1956   
 smtpuser = MAILTOJV@domain.com   
