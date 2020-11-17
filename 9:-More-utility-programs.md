@@ -69,8 +69,11 @@ DW2Jvakt is a command line program used to analyze msgs in an AS400 server and r
 It connects to an AS400 message queue er reads and analyze messages and update the Jvakt server.  
 The analyze logic is implemented inside the DW2Jvakt source.
 This makes the DW2Jvakt an example which must be adopted to the specific usage.       
+The DW2Jvakt should be called from a CL program monitoring the message queue, like    
+LOOP:       RCVMSG     MSGQ(ITOCTOOLS/&MSGQI) MSGTYPE(*ANY) +   
+Example of full CL program not included.         
 
-Example from an AS400:   
+Example how to start DW2Jvakt from inside an AS400:   
 **java -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.DW2Jvakt -ah as400.domain.com -jh jvakt.domain.com -jp 1956 -q /qsys.lib/jvakt.lib/jvakt.msgq**  
 or started from a CL program:
  **CD         DIR('/JavaSrc')                             
@@ -80,13 +83,8 @@ or started from a CL program:
            '-jh' 'jvakt.domain.com') +            
             CLASSPATH('/JavaSrc:/JavaSrc/jt400.jar')**     
 
-jvhost = host.domain.com   
-jvport = 1956   
-smtpuser = MAILTOJV@domain.com   
-smtppwd = pw   
-imaphost = imap.domain.com   
-imapport = 993    
-imapSSL = Y   
-imapRW = Y   
-imapFolder= INBOX    
+-ah = as400.domain.com. Host address of the AS400 server.   
+-jh = jvakt.domain.com. Host address of the Jvakt server.   
+-jp = 1956.   Port of the Jvakt server.      
+-q = /qsys.lib/jvakt.lib/jvakt.msgq - The name of the As400 message queue. 
    
