@@ -15,10 +15,10 @@ The fourth field is a descriptive field.
 java -cp c:\JavaSrc Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrSpec       
 
 The parameters and their meaning are:
--config         The dir of the input files. Like: "-dir c:\Temp"       
--run            To actually update the status on the server side.       
--loop           To ping every second.      
--host           Check a single host.      
+**-config**         The dir of the input files. Like: "-dir c:\Temp"       
+**-run**            To actually update the status on the server side.       
+**-loop**           To ping every second.      
+**-host**           Check a single host.      
 
 monIpAddr will check if the connection of a IP address is available.
 It will first use the native java function isReachable (echo).  
@@ -79,17 +79,17 @@ The input parameters is read from the arguments line:
        
 **java -cp c:\JavaSrc;c:\JavaSrc\ojdbc6.jar Jvakt.MonDB_Oracle -run -host host.domain.com -port 1521 -sid xx -user ORAUSER -pw orapw -table PRD.LEVELS -where "level = 0"**     
      
--config The dir of the input files. Like: -dir c:\Temp\    
--run    To actually update the status in Jvakt.    
--host   The host name or IP address of the Oracle server      
--port   The port number of the Oracle server. The default is 1521.     
--sid    The sid of the Oracle database.     
--user   The username in the Oracle database.      
--pw     The password.     
--table  The table to query.      
--where  The where statement of the query.      
--show   Show the response from the server.      
--list   List the result from the query.     
+**-config** The dir of the input files. Like: -dir c:\Temp\    
+**-run**    To actually update the status in Jvakt.    
+**-host**   The host name or IP address of the Oracle server      
+**-port**   The port number of the Oracle server. The default is 1521.     
+**-sid**    The sid of the Oracle database.     
+**-user**   The username in the Oracle database.      
+**-pw**     The password.     
+**-table**  The table to query.      
+****-where**  The where statement of the query.      **
+**-show**   Show the response from the server.      
+**-list**   List the result from the query.     
   
 ## monDB_SQL
 monDB_SQL will check if an Microsoft SQL server database is available.
@@ -103,30 +103,30 @@ The **sqljdbc_auth.dll** file must reside in the C:\JavaSrc in the example above
 When you download a suitable mssql-jdbc.jar from Microsoft you will get an archive file where you will find both the jar file and the dll files inside.
 You might have to use _elevated mode_ in Windows to make it work.
       
--config The dir of the input files. Like: -dir c:\Temp\    
--run    To actually update the status in Jvakt.    
--host   The host name or IP address of the Oracle server      
--port   The port number of the SQL server. The default is 1433.     
--inst   The instance of the SQL database.     
--coll   The collection of the SQL database.     
--user   The username in the Oracle database.      
--pw     The password.     
--table  The table to query.      
--where  The where statement of the query.      
--show   Show the response from the server.      
--list   List the result from the query.     
+**-config** The dir of the input files. Like: -dir c:\Temp\    
+**-run**    To actually update the status in Jvakt.    
+**-host**   The host name or IP address of the Oracle server      
+**-port**   The port number of the SQL server. The default is 1433.     
+**-inst**   The instance of the SQL database.     
+**-coll**   The collection of the SQL database.     
+**-user**   The username in the Oracle database.      
+**-pw**     The password.     
+**-table**  The table to query.      
+**-where**  The where statement of the query.      
+**-show**   Show the response from the server.      
+**-list**   List the result from the query.     
 
 ## monPingdom
 monPingdom will use your Pingdom account to fetch status of all resources and report to the Jvakt server.  
 The Pingdom 3.1 API is used to check the resources.    
 
--config The dir of the input files. Like: -dir c:\Temp\    
--run    To actually update the status in Jvakt.    
--host   The host name or IP address of the Pingdom server. (api.pingdom.com ).  
--web    The part of the URL after the host name. (/api/3.1/checks).  
--port   The port number of the pingdom server. The default is 443.     
--show   Show the response from the server. i.e more verbose.   
--auth   The authentication string (API-token) identifying you at Pingdom. (https://my.pingdom.com/app/api-tokens)   
+**-config** The dir of the input files. Like: -dir c:\Temp\    
+**-run**    To actually update the status in Jvakt.    
+**-host**   The host name or IP address of the Pingdom server. (api.pingdom.com ).  
+**-web**    The part of the URL after the host name. (/api/3.1/checks).  
+**-port**   The port number of the pingdom server. The default is 443.     
+**-show**   Show the response from the server. i.e more verbose.   
+**-auth**   The authentication string (API-token) identifying you at Pingdom. (https://my.pingdom.com/app/api-tokens)   
   
 
 
