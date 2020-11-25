@@ -1,8 +1,9 @@
 
 
-Jvakt is a monitoring system which is intended to be reactive, not proactive. 
+Jvakt is a **reactive **monitoring system, **not **proactive. 
 
-The main goal is to keep track of the servers status while out of office. The console app will make it easy to keep track of the status while in office.
+The main goal is to keep track of the servers status while out of office. 
+The console app will make it easy to keep track of the status while in office.   
 
 A problem will show up in the console and maybe trigger a mail or SMS text message depending on the rules.
 
@@ -13,5 +14,9 @@ A monitoring job is started on regular intervals to check the tables and send ma
 There is a monitoring job started at regular intervals checking access to resources like IP-addresses, IP-ports, mail and web servers.
 
 Status jobs can be started at regular intervals to send status mails or SMS texts.
+
+The Java Compiler Complience level is 1.6.  
+Newer versions of java are working too. 
+Java 8 is most used so far.   
 
 
