@@ -2,6 +2,7 @@
 
 ### PostgreSql.jar    
 [PostgreSQL JDBC Driver Download](https://jdbc.postgresql.org/download.html)    
+If you are using Java 8 or newer then you should use the JDBC 4.2 version.
 
 ### jakarta.mail.jar    
 
