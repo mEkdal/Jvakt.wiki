@@ -1,7 +1,7 @@
 ## jar files   
 
 ### PostgreSql.jar    
-[PostgreSQL JDBC Driver](https://jdbc.postgresql.org/download.html)    
+[PostgreSQL JDBC Driver Download](https://jdbc.postgresql.org/download.html)    
 
 ### jakarta.mail.jar    
 
