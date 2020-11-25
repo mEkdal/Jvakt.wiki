@@ -1,3 +1,11 @@
+## jar files   
+
+### PostgreSql.jar    
+### jakarta.mail.jar    
+### mssql-jdbc-6.2.1.jre8.jar    
+### ojdbc6.jar    
+### jt400.jar    
+
 ## Properties files   
 
 ### jVakt.properties    
