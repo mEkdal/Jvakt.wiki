@@ -1,10 +1,16 @@
 ## jar files   
 
 ### PostgreSql.jar    
+[PostgreSQL JDBC Driver](https://jdbc.postgresql.org/download.html)    
+
 ### jakarta.mail.jar    
+
 ### mssql-jdbc-6.2.1.jre8.jar    
+
 ### ojdbc6.jar    
+
 ### jt400.jar    
+
 
 ## Properties files   
 
