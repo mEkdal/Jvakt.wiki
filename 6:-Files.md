@@ -7,7 +7,7 @@ If you are using Java 8 or newer then you should use the JDBC 4.2 version.
 ### jakarta.mail.jar    
 [Read about the Jakarta Mail project](https://projects.eclipse.org/projects/ee4j.mail)  
 
-So far the the jakarta.mail-1.6.5 or older versions works, the 2.0.0 is not.
+So far the the jakarta.mail-1.6.5 and older versions works, the 2.0.0 does not.
 
 [Download](https://eclipse-ee4j.github.io/mail/)
 
