@@ -7,9 +7,11 @@ If you are using Java 8 or newer then you should use the JDBC 4.2 version.
 ### jakarta.mail.jar    
 [Read about the Jakarta Mail project](https://projects.eclipse.org/projects/ee4j.mail)  
 
-So far the the jakarta.mail-1.6.5 and older versions works, the 2.0.0 does not.
+The jakarta.mail-2.0.0 and jakarta.activation-api-2.0.0.jar is needed. 
+Older version won't work anymore.
 
 [Download](https://eclipse-ee4j.github.io/mail/)
+[Download API](https://repo1.maven.org/maven2/jakarta/activation/jakarta.activation-api/2.0.0/)
 
 ### mssql-jdbc-6.2.1.jre8.jar    
 
