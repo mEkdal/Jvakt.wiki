@@ -19,6 +19,9 @@ Older versions won't work anymore.
 
 ### jt400.jar    
 
+[JTOpen: The Open Source version of the IBM Toolbox for Java ](http://jt400.sourceforge.net/)
+
+You will find **jt400.jar** inside the downloaded zip file.
 
 ## Properties files   
 
