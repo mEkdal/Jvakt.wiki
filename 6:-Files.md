@@ -23,6 +23,9 @@ e.g. the file **mssql-jdbc-8.4.1.jre8.jar** is suitable for Java 8.
 
 ### ojdbc6.jar    
 
+[Oracle Database 11g JDBC Drivers](https://www.oracle.com/se/database/technologies/jdbcdriver-ucp-downloads.html)   
+
+
 ### jt400.jar    
 
 [JTOpen: The Open Source version of the IBM Toolbox for Java ](http://jt400.sourceforge.net/)
