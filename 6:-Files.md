@@ -23,8 +23,11 @@ e.g. the file **mssql-jdbc-8.4.1.jre8.jar** is suitable for Java 8.
 
 ### ojdbc6.jar    
 
-[Oracle Database 11g JDBC Drivers](https://www.oracle.com/se/database/technologies/jdbcdriver-ucp-downloads.html)   
+[Oracle Database 11g JDBC Drivers](https://www.oracle.com/se/database/technologies/jdbcdriver-ucp-downloads.html)      
+[Oracle Database 12 JDBC Driver](https://www.oracle.com/database/technologies/jdbc-drivers-12c-downloads.html)   
 
+This depends on the version of the DB.   
+Maybe ojdbc7.jar is better with a new Oracle DB but the ojdbc6 has worked fine so far.   
 
 ### jt400.jar    
 
