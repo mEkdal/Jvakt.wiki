@@ -49,7 +49,7 @@ The property toEmail in file **jVakt.properties** is read to decide the interest
 Sample startup scripts (win):         
 **SendMail.cmd:**          
 @rem - The SendMail.cmd should be started by the Task Scheduler every minute.          
-****java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendMail**     
+****java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.SendMail**     
 
 ## SendSMS
 SendSMS sends a SMS text message whenever the status has changed either way. 
@@ -72,7 +72,7 @@ The file **SendMail30-01.csv** is read to decide the interested parties.
 Sample startup scripts (win):         
 **SendMail30.cmd:**          
 @rem - The SendMail30.cmd should be started by the Task Scheduler every minute.          
-**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendMail30 -config D:\Jvakt-console\config >> SendMail30.log 2> SendMail30E.log**     
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.SendMail30 -config D:\Jvakt-console\config >> SendMail30.log 2> SendMail30E.log**     
  
 ## SendMailSTS
 SendMailSTS is meant to be executed at regular intervals. e.g. every third hour.
@@ -82,7 +82,7 @@ It's up to the on-call-duty person to react if an expected status mail doesn't a
 Sample startup scripts (win):         
 **SendMailSTS.cmd:**          
 @rem - The SendMailSTS.cmd should be started by the Task Scheduler at suitable times when a status mail is wanted.          
-**java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;C:\JavaSrc\javax.mail-1.6.2.jar Jvakt.SendMailSTS -config D:\Jvakt-console\config >> SendMailSTS.log 2> SendMailSTSE.log**     
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.SendMailSTS -config D:\Jvakt-console\config >> SendMailSTS.log 2> SendMailSTSE.log**     
  
 ### Colors in the html body of the email     
 **Magenta** - is a serious error. The difference from red is the value in the importance column is below 30.    
