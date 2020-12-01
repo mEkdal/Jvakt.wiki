@@ -15,6 +15,12 @@ Older versions won't work anymore.
 
 ### mssql-jdbc-6.2.1.jre8.jar    
 
+[Download MS SQL JDBC jar file](https://docs.microsoft.com/en-us/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15)
+
+You will find the proper jar file inside the downloaded zip file.   
+e.g. the file **mssql-jdbc-8.4.1.jre8.jar** is suitable for Java 8.    
+
+
 ### ojdbc6.jar    
 
 ### jt400.jar    
