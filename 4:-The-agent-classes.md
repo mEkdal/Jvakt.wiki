@@ -15,9 +15,9 @@ In might be necessary to update new row if the default rules is not sufficient.
 When executed without any switch the help text is shown  
 **java -cp C:\JavaSrc Jvakt.RptToJv**  
 or
-**java -cp Jvakt.jar Jvakt.RptToJv**
-or use the C# version.
-**RptToJv.exe**
+**java -cp Jvakt.jar Jvakt.RptToJv**   
+or use the C# version.   
+**RptToJv.exe**   
 
 response:  
 _-- Inet: Acer-Predator/192.168.1.191_  
