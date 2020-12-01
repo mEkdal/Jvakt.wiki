@@ -14,7 +14,7 @@ In might be necessary to update new row if the default rules is not sufficient.
 ### Command line example
 When executed without any switch the help text is shown  
 **java -cp C:\JavaSrc Jvakt.RptToJv**  
-or
+or  
 **java -cp Jvakt.jar Jvakt.RptToJv**   
 or use the C# version.   
 **RptToJv.exe**   
