@@ -1,3 +1,15 @@
+## java files   
+
+### AdoptOpenJDK    
+
+[AdoptOpenJDK](https://adoptopenjdk.net/index.html)
+
+Jvakt is mainly tested with penJDK 8 (LTS) with JVM HotSpot. Both x64 and x86 is fine. 
+If the Jvakt.Server would need more menory use x64 with the -Xmx parameter    
+
+Like:   
+**C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp Jvakt.jar;postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log**    
+
 ## jar files   
 
 ### PostgreSql.jar    
