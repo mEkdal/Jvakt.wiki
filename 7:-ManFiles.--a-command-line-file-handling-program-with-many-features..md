@@ -60,17 +60,19 @@ Files are copied or moved to the -sdir without the original directory structure.
 **-noflat**   
 Files are copied or moved to the -sdir with the original directory structure (default)  
 **-suf**  
-A file suffix to look for. like "-suf .log"  
+(include) a file suffix to look for. like "-suf .log"  
 **-pref**  
-A file prefix to look for. like "-pref Z"  
+(include) a file prefix to look for. like "-pref Z"  
 **-pos**   
-A any string in the file name to look for. like "-pos per"  
+(include) a any string in the file name to look for. like "-pos per"  
 **-inpath**  
-(include) string in the path name. like "-inpath INV"  
+(include) a string in the path name. like "-inpath INV"  
 **-expath**    
 (exclude) string in the path name. like "-expath INV"  
+  To use more expath strings separate them with a ; like stra;strb   
 **-exfile**  
 (exclude) string in the file name. like "-exfile TEMP01"  
+  To use more exfile strings separate them with a ; like flda;fldb   
 **-fdat**  
 Select files from the date it was last changed.  
 like -fdat 20181101000000  
