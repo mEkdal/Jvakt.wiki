@@ -1,6 +1,7 @@
 ## PostgreSQL database      
 
-[Download PostgreSQL](https://www.postgresql.org/)
+[PostgreSQL](https://www.postgresql.org/)   
+[Download PostgreSQL](https://www.enterprisedb.com/download-postgresql-binaries/)
 
 
 ### AdoptOpenJDK    
