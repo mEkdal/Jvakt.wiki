@@ -6,8 +6,8 @@ The parameters and their meaning are:
 **-jvakt**          A switch to enable report to Jvakt. Default is no connection to Jvakt.   
 **-id**             Used as identifier in the Jvakt monitoring system.   
 **-config**         The directory where to find the Jvakt.properties file. like "-config c:\Temp". Optional. Default is the current directory.   
-**-drv**            Three values are mandatory: the drive, the minimum percentage, the minimum gigabyte. e.g -drv D: 10 150 -drv F: 12 120   
-The returncode is 0 when OK else 12.   
+**-drv**            Three values are mandatory: the **drive**, the minimum **percentage**, the minimum **space** (GB). e.g -drv D: 10 150 -drv F: 12 120   
+The return code is 0 when OK else 12.   
 
 Example:   
 **C:\Java\jdk\bin\java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_DiskSpace -jvakt -drv C: 10 10 -drv D: 5 85 -drv E: 10 35**  
