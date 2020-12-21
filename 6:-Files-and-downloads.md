@@ -178,9 +178,12 @@ Unomaly;user4@hotmail.com
 
 ## Examples of cmd files 
 
-### basejobs.cmd
+### basejobs.cmd  ( recomended to be excuted every minute. )   
 @rem *** CheckStatus cecks for errors and time-outs. It sets the proper status to if mail or SMS are to be sent or if shown in the console. ***    
 java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.CheckStatus -config D:\Jvakt-console\config >> CheckStatus.log 2>> CheckStatusE.log    
+
+@rem *** Check the mailbox for mail directed to Jvakt. This can be executed elsewhere if every minute is too often. ***   
+java -cp C:\JavaSrc;C:\JavaSrc\jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.GetMail2Jvakt -config C:\Mail2Jvakt > Mail2Jvakt.log  2> Mail2JvaktE.log    
     
 @rem *** SendMail30 sends mail according to the file SendMail30-01.csv. It is mainly interested of prio from 30 and above. ***    
 java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\javax.mail.jar Jvakt.SendMail30 -config D:\Jvakt-console\config >> SendMail30.log 2> SendMail30E.log    
