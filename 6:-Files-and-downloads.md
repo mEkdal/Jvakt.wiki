@@ -176,7 +176,7 @@ Unomaly;user1@live.com
 Unomaly;user2@gmail.com;35    
 Unomaly;user4@hotmail.com    
 
-## cmd files
+## Examples of cmd files 
 
 ### basejobs.cmd
 @rem *** CheckStatus cecks for errors and time-outs. It sets the proper status to if mail or SMS are to be sent or if shown in the console. ***    
