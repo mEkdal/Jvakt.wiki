@@ -220,7 +220,22 @@ C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp C:\JavaSrc;C:\JavaSrc\postgre
 
 ### activate_dly.cmd   
 @rem Activates Jvakt.server after 15 minutes   
+@rem If the mode parameter is dormant in Jvakt.properties the active command has to be made twice rendering this first activate command void.   
+@rem If the mode parameter is dormant in Jvakt.properties a second activation has do me made from the console or the activate.cmd.   
 timeout 900    
 java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config D:\Jvakt-console\config >> activate.log    
 exit   
 
+### dormant.cmd   
+@rem in-activates Jvakt.server and changes the mode paramteter in Jvakt.properties to dormant    
+@rem When Jvakt.Server starts and the mode parameter is dormant the active command has to be made twice to take effect.   
+@rem The activate.cmd/dormant.cmd combo is usable during service-windows and similar to avoid unneccesary error mails and SMS texts.     
+java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Dormant -id Jvakt -config D:\Jvakt-console\config >> activate.log    
+java -cp C:\JavaSrc Jvakt.PropUpdateJv -config C:\JavaSrc -mode dormant >> activate.log    
+
+### activate.cmd   
+@rem Activates Jvakt.server and changes the mode paramteter in Jvakt.properties to active    
+@rem When Jvakt.Server starts and the mode parameter is dormant, the active command has to be made twice to take effect.   
+@rem The activate.cmd/dormant.cmd combo is usable during service-windows and similar to avoid unneccesary error mails and SMS texts.     
+java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config D:\Jvakt-console\config >> activate.log   
+java -cp C:\JavaSrc Jvakt.PropUpdateJv -config C:\JavaSrc -mode active >> activate.log   
