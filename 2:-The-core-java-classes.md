@@ -120,3 +120,8 @@ jvhost = 127.0.0.1
 jvport = 1956  
 
 java -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console2html
+
+## GetMail2Jvakt    
+Used to let mail information into Jvakt and make it appear in the console and/or trigger a SMS text message.    
+
+
