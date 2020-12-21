@@ -206,7 +206,16 @@ set PGPASSWORD=pw
 "C:\PostgreSQL\9.6\bin\psql.exe" -d Jvakt -U Jvakt -c "select * from status where type = 'D';"     
 "C:\PostgreSQL\9.6\bin\psql.exe" -d Jvakt -U Jvakt -c "delete from status where type = 'D';"       
      
-### StartServer.cmd
+### StartServer.cmd   
+@rem - Activate_dly activates Jvakt.server 15 minuter after start. (makes Jvakt.Server leave dormant mode)  
+start "Activate" activate_dly.cmd   
+   
+@rem - Saves the old logs       
+java.exe -cp C:\JavaSrc Jvakt.ManFiles -run -sdir C:\JavaSrc -suf .log -tdir C:\JavaSrc\logs -move -unique -nosub
+   
+@rem - Jvakt.server receives status reports from the agents and monitors and updates the database.    
+C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log    
+
 
 ### activate_dly.cmd
 
