@@ -217,5 +217,9 @@ java.exe -cp C:\JavaSrc Jvakt.ManFiles -run -sdir C:\JavaSrc -suf .log -tdir C:\
 C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log    
 
 
-### activate_dly.cmd
+### activate_dly.cmd   
+@rem Activates Jvakt.server after 15 minutes   
+timeout 900    
+java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config D:\Jvakt-console\config >> activate.log    
+exit   
 
