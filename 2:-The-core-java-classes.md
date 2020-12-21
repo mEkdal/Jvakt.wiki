@@ -123,5 +123,34 @@ java -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console2html
 
 ## GetMail2Jvakt    
 Used to let mail information into Jvakt and make it appear in the console and/or trigger a SMS text message.    
+java -cp C:\JavaSrc;C:\JavaSrc\jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.GetMail2Jvakt -config C:\Mail2Jvakt   
+It's usually started from the basejobs.cmd.  
+
+Send a mail to your mail account as in Jvakt.properties **smtpuser** parameter.   
+What you write in the **Subject** field will appear as one line in the console.   
+
+If you enter the string **SMS:** in the subject field the mail will be regarded as a high prio message.    
+The messages will be SMS'ed to the phones in the "**toSMS**" parameter list found in the jVakt.properties file.   
+
+Note the **senders** property in the Jvakt.properties file. 
+**senders** contain comma separated strings that must be found in the sender address to be accepted by GetMail2Jvakt.    
+senders=* allows all senders, Default is no sender is accepted. 
+senders=@domain.com,@domain.se,user1.name,user2.name  
+
+If none of the strings in the list is found in the from field, Jvakt will disregard the mail.  
+This to mitigate the risk of spam in Jvakt.   
+
+The normal and high prio mail creates two entries in the status table. MAIL_2_Jvakt and MAIL_2_Jvakt_Prio.    
+To disable or change the prio or type start the consoleSts program by press F6 in the console.   
+From here you can change the state to I to inactivate the function or maybe change the prio to 5 to force the SMS even during the night.
+I recomend to change type to T on both and the prio on MAIL_2_Jvakt_Prio to be 29 or lesser.   
+If the type remains I the entry will be removed by the housekeeping routine.   
+
+
+
+
+
+
+
 
 
