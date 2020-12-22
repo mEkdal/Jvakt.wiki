@@ -118,7 +118,7 @@ java -cp c:\JavaSrc Jvakt.RptToJv -id SAP_Check -host jvhost -type s -err -body 
 )   
 
 The **-Djava.library.path** is needed to show where the file **sqljdbc_auth.dll** is located.   
-The **sqljdbc_auth.dll** file is needed to when sibgle signon is used to access the SQL-server.  
+The **sqljdbc_auth.dll** file is needed when integrated authentication is used to access the SQL-server.  
 If not present the **-user** and **-pw** parameters must be used.   
 
 **Parameters:  **  
