@@ -103,7 +103,7 @@ dbwritesMax = 10000
 \# senders contain comma separated strings that must be found in the sender address so be accepted by GetMail2Jvakt.       
 \# senders=* accepas all senders. Default is no acceptance.      
 senders = @domain1.com,user1.dname,@domain2.se     
-\# exsubjects contain comma separated strings that must NOT be found in subject or body. This to filter unwanted spam.      
+\# exsubjects contain comma separated strings that must NOT be found in subject or body. This to filter unwanted spam. GetMail2Jvakt.      
 exsubjects = Automatic reply,vacation    
 
 ### console.properties       
