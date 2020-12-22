@@ -29,12 +29,15 @@ Older versions won't work anymore.
 [Download](https://eclipse-ee4j.github.io/mail/)
 [Download API](https://repo1.maven.org/maven2/jakarta/activation/jakarta.activation-api/2.0.0/)
 
-### mssql-jdbc-6.2.1.jre8.jar    
+### mssql-jdbc-6.2.1.jre8.jar and sqljdbc_auth.dll     
 
 [Download MS SQL JDBC jar file](https://docs.microsoft.com/en-us/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server?view=sql-server-ver15)
 
 You will find the proper jar file inside the downloaded zip file.   
 e.g. the file **mssql-jdbc-8.4.1.jre8.jar** is suitable for Java 8.    
+
+You will also find **sqljdbc_auth.dll** inside the zip file.  
+You must use the 32-bit or 64 bit version depending on if the java is 32 or 64 bit.    
 
 
 ### ojdbc6.jar    
