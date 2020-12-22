@@ -104,3 +104,38 @@ or started from a CL program:
 -jp = 1956.   Port of the Jvakt server.      
 -q = /qsys.lib/jvakt.lib/jvakt.msgq - The name of the As400 message queue. 
    
+# MonDB_SQL    
+
+**MonDB_SQL** is a command line program used to query SQL-Server tables.   
+This makes the GetImap4Msg an example which must be adopted to the specific usage.       
+
+Example:   
+java -Djava.library.path=C:\JavaSrc -cp C:\JavaSrc;C:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -show -list -norun -host localhost -inst default -coll SID -table sid.TBTCO -where "[JOBNAME] like 'EU_REORG' and  STATUS = 'R' "    
+IF %ERRORLEVEL% EQU 0 (     
+java -cp c:\JavaSrc Jvakt.RptToJv -id SAP_Check -host jvhost -type s -ok -body "No EU_REORG jobs running"   
+)  else (    
+java -cp c:\JavaSrc Jvakt.RptToJv -id SAP_Check -host jvhost -type s -err -body "EU_REORG jobs STILL running!"   
+)   
+
+The **-Djava.library.path** is needed to show where the file **sqljdbc_auth.dll** is located.   
+The **sqljdbc_auth.dll** file is needed to when sibgle signon is used to access the SQL-server.  
+If not present the **-user** and **-pw** parameters must be used.   
+
+**Parameters:  **  
+-config The directory of the input files. Like: -config c:\Temp\   
+-run    To actually update the status in Jvakt.    
+-host   The host name or IP address of the SQL server.   
+-port   The port number of the SQL server."  
+-inst   The instance of the SQL database."  
+-coll   The collection of the SQL database."  
+-user   The username in the SQL database."  
+-pw     The password.  
+-table  The table to query.  
+-where  The where statement of the query.  
+-show   Show the response from the server.   
+-list   List the result from the query.    
+
+ The **returncode** shows the number of hits made by the query.
+
+**Jvakt.properties:**
+If the -run parameter is used the properties **jvport** and **jvhost** is used in the Jvakt.properties file.   
