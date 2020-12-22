@@ -122,20 +122,20 @@ The **sqljdbc_auth.dll** file is needed to when sibgle signon is used to access 
 If not present the **-user** and **-pw** parameters must be used.   
 
 **Parameters:  **  
--config The directory of the input files. Like: -config c:\Temp\   
--run    To actually update the status in Jvakt.    
--host   The host name or IP address of the SQL server.   
--port   The port number of the SQL server."  
--inst   The instance of the SQL database."  
--coll   The collection of the SQL database."  
--user   The username in the SQL database."  
--pw     The password.  
--table  The table to query.  
--where  The where statement of the query.  
--show   Show the response from the server.   
--list   List the result from the query.    
+**-config** The directory of the input files. Like: -config c:\Temp\   
+**-run**    To actually update the status in Jvakt.    
+**-host**   The host name or IP address of the SQL server.   
+**-port**   The port number of the SQL server."  
+**-inst**   The instance of the SQL database."  
+**-coll**   The collection of the SQL database."  
+**-user**   The username in the SQL database."  
+**-pw**     The password.  
+**-table**  The table to query.  
+**-where**  The where statement of the query.  
+**-show**   Show the response from the server.   
+**-list**   List the result from the query.    
 
  The **returncode** shows the number of hits made by the query.
 
-**Jvakt.properties:**
+**Jvakt.properties:**   
 If the -run parameter is used the properties **jvport** and **jvhost** is used in the Jvakt.properties file.   
