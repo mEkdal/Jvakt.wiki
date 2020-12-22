@@ -100,7 +100,11 @@ SMSport = 8000
 toSMS = +46737050505    
 \# dbwritesMax gives the number after a disconnect and a new reconnect to the Db is made.    
 dbwritesMax = 10000     
-
+\# senders contain comma separated strings that must be found in the sender address so be accepted by GetMail2Jvakt.       
+\# senders=* accepas all senders. Default is no acceptance.      
+senders = @domain1.com,user1.dname,@domain2.se     
+\# exsubjects contain comma separated strings that must NOT be found in subject or body. This to filter unwanted spam.      
+exsubjects = Automatic reply,vacation    
 
 ### console.properties       
 \# PostgreSQL DB name       
