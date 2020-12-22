@@ -132,10 +132,14 @@ What you write in the **Subject** field will appear as one line in the console.
 If you enter the string **SMS:** in the subject field the mail will be regarded as a high prio message.    
 The messages will be SMS'ed to the phones in the "**toSMS**" parameter list found in the jVakt.properties file.   
 
-Note the **senders** property in the Jvakt.properties file. 
-**senders** contain comma separated strings that must be found in the sender address to be accepted by GetMail2Jvakt.    
-senders=* allows all senders, Default is no sender is accepted. 
-senders=@domain.com,@domain.se,user1.name,user2.name  
+Note the **senders** property in the Jvakt.properties file.  
+**senders** contain comma separated strings that must be found in the senders address to be accepted by GetMail2Jvakt.    
+senders=* allows all senders, Default is no sender is accepted.  
+Example: **senders=@domain.com,@domain.se,user1.name,user2.name**   
+
+Note the **exsubjects** property in the Jvakt.properties file.  
+**exsubjects** contain comma separated strings that must NOT found in the subject it body of the mail.    
+Example: **exsubjects=Automatic reply,vacation**   
 
 If none of the strings in the list is found in the from field, Jvakt will disregard the mail.  
 This to mitigate the risk of spam in Jvakt.   
