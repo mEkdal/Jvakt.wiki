@@ -158,10 +158,10 @@ The rows in the file consists of three or four fields separated by semicolons.
 
 When a message is retrieved from the **message queue** it compares with the **search-string** of every row.     
 When a hit is found is saves the **pri**o and the **type** and checks the next row.     
-This means it is the last hit that is used.     
+This means that the last hit is used.     
 If it is not an X the result is sent to the Jvakt server.    
-This means the rows with the lowest prio and shortest search-strings should appear early in the file.     
-So a hit in the row CPF;10;ERR will be replaced by a later row like CPF12;30;INFO and then again CPF1212;X;      
+This means the rows with the lowest **prio** and shortest **search-string** should appear early in the file.     
+So, a hit in the row CPF;10;ERR will be replaced by a later row like CPF12;30;INFO and then again CPF1212;X;      
 
 The exception of this rule is when the **reply** field is used. The **first hit** trigger an auto-answer to the message.    
 
