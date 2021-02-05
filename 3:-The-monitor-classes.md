@@ -146,7 +146,10 @@ It can be included in a CL program like this:
 QSH CMD('JAVA -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.MonAS400msgq +     
 -ah ashost -us asuser -pw aspw -jh jvhost +         
 -q /qsys.lib/qsysmsg.msgq +    
--config /JavaSrc/ > /JavaSrc/monQsysmsg.log')       
+-config /JavaSrc/ > /JavaSrc/monQsysmsg.log')    
+
+It can be submitted to run in the background:       
+SBMJOB     CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)     
                               
 
 
