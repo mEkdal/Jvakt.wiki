@@ -129,6 +129,20 @@ The Pingdom 3.1 API is used to check the resources.
 **-auth**   The authentication string (API-token) identifying you at Pingdom. (https://my.pingdom.com/app/api-tokens)   
   
 
+## MonAS400msgq   
+MonAS400msgq will monitor an AS400 message queue and report to the Jvakt server.  
+The Pingdom 3.1 API is used to check the resources.    
+
+**-config**  The dir of the input files. Like: -dir c:\Temp\    
+**-ah**      The hostname of the AS400 server..    
+**-us**      The as400 user name.  
+**-pw**      The as400 password.  
+**-jh**      The hostname of the Jvakt server.     
+**-jp**      The port of the Jvakt server. ( default 1956).   
+**-dormant** Overrides the filter and sets all priorities below 30 to 51. Used to avoid SMS and mail when the filter is incomplete    
+  
+
+
 
   
   
