@@ -134,10 +134,10 @@ MonAS400msgq will monitor an AS400 message queue and report to the Jvakt server.
 The jt400.jar is used to access As400 and the message queue.         
 
 **-config**  The dir of the input files. Like: -dir c:\Temp\    
-**-ah**      The hostname of the AS400 server..    
+**-ah**      The host-name of the AS400 server..    
 **-us**      The as400 user name.  
 **-pw**      The as400 password.  
-**-jh**      The hostname of the Jvakt server.     
+**-jh**      The host-name of the Jvakt server.     
 **-jp**      The port of the Jvakt server. ( default 1956).   
 **-dormant** Overrides the filter and sets all priorities below 30 to 51. Used to avoid SMS and mail when the filter is incomplete    
 
@@ -151,6 +151,23 @@ QSH CMD('JAVA -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.MonAS400msgq +
 It can be submitted to run in the background:       
 SBMJOB     CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)     
                               
+A file named **monAS400msgq.csv** must be present in the folder indicated by the -config parameter, like /JavaSrc/     
+
+The rows in the file consists of three or four fields separated by semicolons.      
+**Search-string** ; **prio** or an X (default is 1) ; **type** (INFO or ERR) ; **reply** value depending on the message type.
+
+When a message is retrieved from the **message queue** it compares with the **search-string** of every row.     
+When a hit is found is saves the **pri**o and the **type** and checks the next row.     
+This means it is the last hit that is used.     
+If it is not an X the result is sent to the Jvakt server.    
+This means the rows with the lowest prio and shortest search-strings should appear early in the file.     
+So a hit in the row CPF;10;ERR will be replaced by a later row like CPF12;30;INFO and then again CPF1212;X;      
+
+The exception of this rule is when the **reply** field is used. The **first hit** trigger an auto-answer to the message.    
+
+
+ 
+ 
 
 
 
