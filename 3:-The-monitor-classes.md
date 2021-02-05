@@ -145,8 +145,8 @@ It can be started from a CL program lihe this:
 
 QSH CMD('JAVA -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.MonAS400msgq +
 -ah ashost -us asuser -pw aspw -jh jvhost +         
--q /qsys.lib/qsysmsg.msgq  -config /JavaSrc/ +     
- > /JavaSrc/monQsysmsg.log')       
+-q /qsys.lib/qsysmsg.msgq +    
+-config /JavaSrc/ > /JavaSrc/monQsysmsg.log')       
                               
 
 
