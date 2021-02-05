@@ -131,7 +131,7 @@ The Pingdom 3.1 API is used to check the resources.
 
 ## MonAS400msgq   
 MonAS400msgq will monitor an AS400 message queue and report to the Jvakt server.  
-The Pingdom 3.1 API is used to check the resources.    
+The jt400.jar is used to access As400 and the message queue.         
 
 **-config**  The dir of the input files. Like: -dir c:\Temp\    
 **-ah**      The hostname of the AS400 server..    
