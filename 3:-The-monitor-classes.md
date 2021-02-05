@@ -57,7 +57,7 @@ The sixth field is a descriptive field.
 
 ## monHttps
 monHttps will check if the connection of a web server is available.     
-It will also check if the certificate of the server will expire withing 10 days.    
+It will also check if the **certificate** of the server will expire within 10 days.    
 The status will be sent to the server instance by use of the class sendMsg.
 monHttps is meant to be executed on regular intervals e.g. every 5 minutes.
 The input is read from text files with the text monHttps in its name and the suffix .csv.  
