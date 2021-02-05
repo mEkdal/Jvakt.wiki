@@ -140,7 +140,13 @@ The jt400.jar is used to access As400 and the message queue.
 **-jh**      The hostname of the Jvakt server.     
 **-jp**      The port of the Jvakt server. ( default 1956).   
 **-dormant** Overrides the filter and sets all priorities below 30 to 51. Used to avoid SMS and mail when the filter is incomplete    
-  
+
+It can be started from a CL program lihe this:    
+
+QSH CMD('JAVA -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.MonAS400msgq -ah PPSE08 +            
+-us mesenger -pw notify -jh ptp157 +         
+-q /qsys.lib/qsysmsg.msgq  -config /JavaSrc/ > /JavaSrc/monQsysmsg.log')       
+                              
 
 
 
