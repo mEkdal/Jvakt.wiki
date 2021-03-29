@@ -36,7 +36,7 @@ _**Google;www.google.se;Check access to search engine IP address;10.12.13.14**_
 **The fourth field** is an IP-address and it's optional. If the connection to the host fails, the connection to this alternate IP-address is tried. 
 This address is mainly intended for a gateway address to a remote location.
 If the connection to it succeeds, the monitor will report a fail, if it not succeeds it will report a success.
-This means that a host in a remote location will no report a fail if the second address fails. The hosts is probable up and running even though the remote connection is down.      
+This means that a host in a remote location will be reported as OK if the second address fails. The hosts is probable up and running even though the remote connection is down.      
 A separate test to the gateway address is recommended to get the warning of a lost connection.
 
 ## monHttp
