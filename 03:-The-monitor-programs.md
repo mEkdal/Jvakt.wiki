@@ -51,7 +51,7 @@ _**Google;www.google.se;80;;Google;Check access to search engine IP address**_
 **The second field** is the host name of the server. An IP-address is also okay.  
 **The third field** is the port number to check.  
 **The fourth field** is the webfile. (i.e. the part of the URL after the / )  
-**The fifth field** is a an expected response test from the web-server.  
+**The fifth field** is a an expected response string from the web-server.  
 **The sixth field** is a descriptive field which will be sent to the body field in the Jvakt server.    
   
 
@@ -68,7 +68,7 @@ _**Google;www.google.se;443;;Google;Check access to search engine IP address**_
 **The second field** is the host name of the server. An IP-address is also okay.  
 **The third field** is the port number to check.  
 **The fourth field** is the webfile. (i.e. the part of the URL after the / )  
-**The fifth field** is an expected response test from the web-server. If might want to leave this field empty if you want this test because some servers will not sent a file unless you are authorized. You can ise any text string to trigger the test anyway ( like the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is healthy and are not allowing any non authorized access.       
+**The fifth field** is an expected response string from the web-server. You might want to leave this field empty if you don't want this test, because some servers will not sent a file unless you are authorized.      You can use any text string to trigger the test anyway (e.g the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is not allowing any non authorized access (which is good!).       
 **The sixth field** is a descriptive field which will be sent to the body field in the Jvakt server.
   
 
