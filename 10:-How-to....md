@@ -1,4 +1,4 @@
-# How to check if services are running in windows
+## How to check if services are running in windows
 
 @rem *** Check if the "IndexWorker" Service is running ***      
 sc query "IndexWorker" | findstr /i "RUNNING"       
