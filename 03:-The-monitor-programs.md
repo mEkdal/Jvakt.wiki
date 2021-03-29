@@ -87,7 +87,7 @@ The input parameters is read from the arguments line:
 **-user**   The username in the Oracle database.      
 **-pw**     The password.     
 **-table**  The table to query.      
-****-where**  The where statement of the query.      **
+**-where**  The where statement of the query.      
 **-show**   Show the response from the server.      
 **-list**   List the result from the query.     
   
@@ -98,7 +98,7 @@ The input parameters is sent from the arguments line:
       
 **java -Djava.library.path=C:\JavaSrc -cp c:\JavaSrc;c:\JavaSrc\mssql-jdbc.jar Jvakt.MonDB_SQL -run -noshow -nolist -host host.domain.com -inst  default -coll PCW -table pcw.TBTCO -where " [JOBNAME] like 'EU_R%' and  STATUS = 'A' "**     
 
-The **java -Djava.library.path=C:\JavaSrc** is when to use single logon to the SQL database. When you usie this feature you don't need to enter -user and -pw.
+The **java -Djava.library.path=C:\JavaSrc** is when to use single logon to the SQL database. When you use this feature you don't need to enter -user and -pw.
 The **sqljdbc_auth.dll** file must reside in the C:\JavaSrc in the example above. You must use the 32 or 64 bit version depending on which version of java you use. 
 When you download a suitable mssql-jdbc.jar from Microsoft you will get an archive file where you will find both the jar file and the dll files inside.
 You might have to use _elevated mode_ in Windows to make it work.
