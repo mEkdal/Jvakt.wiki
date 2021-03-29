@@ -1,15 +1,15 @@
 ## monIpPorts
 monIpPorts will check if the connection of a IP port is available.
 The status will be sent to the server instance by use of the class sendMsg.
-monIpPorts is meant to be executed on regular intervals e.g. every minute.
+monIpPorts is meant to be executed on regular intervals, like every minute.
 The input is read from text files with the text monIpPorts in its name and the suffix .csv.  
 e.g. **monIpPorts_01.csv**  
 A row can look like this:   
 _**Google;www.google.se;80;Check port of big search engine**_  
-The first field (Google in this instance) is the ID.  
-The second field is the host name of the server. An IP-address is also okay.  
-The third field is the port number to check.  
-The fourth field is a descriptive field.
+**The first field** (Google in this example) is the ID.  
+**The second field** is the host name of the server. An IP-address is also okay.  
+**The third field** is the port number to check.  
+**The fourth field** is a descriptive field.
 
 ## monIpAddr
 java -cp c:\JavaSrc Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrSpec       
@@ -24,19 +24,19 @@ monIpAddr will check if the connection of a IP address is available.
 It will first use the native java function isReachable (echo).  
 If it fail it will make a second try using the ping command found in the OS. 
 The status will be sent to the server instance by use of the class sendMsg.
-monIpAddr is meant to be executed on regular intervals e.g. every minute.
+monIpAddr is meant to be executed on regular intervals, like every minute.
 The input is read from text files with the text monIpAddr in its name and the suffix .csv.  
 e.g. **monIpAddr_01.csv**  
 A row can look like this:   
-_**Google;www.google.se;Check access to search engine IP address**_  
-_**Google;www.google.se;Check access to search engine IP address;10.12.13.14**_  
-The first field (Google in this instance) is the ID.  
-The second field is the host name of the server. An IP-address is also okay.  
-The third field is a descriptive field.
-The fourth field is an IP-address and is optional. It the connection to the host fails, the connection to this alternate IP-address is tried. 
+_**Google;www.google.se;Check access to search engine IP address**_      
+_**Google;www.google.se;Check access to search engine IP address;10.12.13.14**_     
+**The first field** (Google in this example) is the ID.  
+**The second field** is the host name of the server. An IP-address is also okay.  
+**The third field** is a descriptive field.
+**The fourth field** is an IP-address and it's optional. If the connection to the host fails, the connection to this alternate IP-address is tried. 
 This address is mainly intended for a gateway address to a remote location.
 If the connection to it succeeds, the monitor will report a fail, if it not succeeds it will report a success.
-A host in a remote will no report a fail if this second address fails. The hosts is probable accessible even when the remote connection is down. 
+This means that a host in a remote location will no report a fail if this second address fails. The hosts is probable up and running even when the remote connection is down.      
 A separate test to the gateway address is recommended to get the warning of a lost connection.
 
 ## monHttp
@@ -68,7 +68,7 @@ _**Google;www.google.se;443;;Google;Check access to search engine IP address**_
 **The second field** is the host name of the server. An IP-address is also okay.  
 **The third field** is the port number to check.  
 **The fourth field** is the webfile. (i.e. the part of the URL after the / )  
-**The fifth field** is an expected response string from the web-server. You might want to leave this field empty if you don't want this test, because some servers will not sent a file unless you are authorized.      You can use any text string to trigger the test anyway (e.g the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is not allowing any non authorized access (which is good!).       
+**The fifth field** is an expected response string from the web-server. You might want to leave this field empty if you don't want this test, because some servers will not sent a file unless you are authorized.       You can use any text string to trigger the test anyway (e.g the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is not allowing any non authorized access (which is good!).       
 **The sixth field** is a descriptive field which will be sent to the body field in the Jvakt server.
   
 
