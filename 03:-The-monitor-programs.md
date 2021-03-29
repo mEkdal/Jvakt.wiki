@@ -8,7 +8,7 @@ A row can look like this:
 _**Google;www.google.se;80;Check port of big search engine**_  
 **The first field** (Google in this example) is the ID.  
 **The second field** is the host name of the server. An IP-address is also okay.  
-**The third field** is the port number to check.  
+**The third field** is the port number to check.   
 **The fourth field** is a descriptive field.
 
 ## monIpAddr
@@ -32,7 +32,7 @@ _**Google;www.google.se;Check access to search engine IP address**_
 _**Google;www.google.se;Check access to search engine IP address;10.12.13.14**_     
 **The first field** (Google in this example) is the ID.  
 **The second field** is the host name of the server. An IP-address is also okay.  
-**The third field** is a descriptive field.
+**The third field** is a descriptive field.      
 **The fourth field** is an IP-address and it's optional. If the connection to the host fails, the connection to this alternate IP-address is tried. 
 This address is mainly intended for a gateway address to a remote location.
 If the connection to it succeeds, the monitor will report a fail, if it not succeeds it will report a success.
