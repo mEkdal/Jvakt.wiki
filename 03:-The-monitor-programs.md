@@ -150,7 +150,9 @@ It can be included in an AS400 CL program like this:
 **-config /JavaSrc/ > /JavaSrc/monQsysmsg.log')**    
 
 The CL program can be submitted in the AS400 to run in the background:       
-** SBMJOB CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)**     
+**SBMJOB CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)**     
+_SBMJOB CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)_     
+
                               
 A file named **monAS400msgq.csv** must be present in the folder indicated by the -config parameter, like /JavaSrc/     
 
