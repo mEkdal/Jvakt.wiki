@@ -47,12 +47,12 @@ The input is read from text files with the text monHttp in its name and the suff
 e.g. **monHttp_01.csv**  
 A row can look like this:   
 _**Google;www.google.se;80;;Google;Check access to search engine IP address**_  
-The first field (Google in this instance) is the ID.  
-Second field is the host name of the server. An IP-address is also okay.  
-The third field is the port number to check.  
-The fourth field is the webfile. (i.e. the part of the URL after the / )  
-The fifth field is a an expected response test from the web-server.  
-The sixth field is a descriptive field.
+**The first field** (Google in this example) is the ID.  
+**The second field** is the host name of the server. An IP-address is also okay.  
+**The third field** is the port number to check.  
+**The fourth field** is the webfile. (i.e. the part of the URL after the / )  
+**The fifth field** is a an expected response test from the web-server.  
+**The sixth field** is a descriptive field which will be sent to the body field in the Jvakt server.    
   
 
 ## monHttps
@@ -64,12 +64,12 @@ The input is read from text files with the text monHttps in its name and the suf
 e.g. **monHttps_01.csv**  
 A row can look like this:   
 _**Google;www.google.se;443;;Google;Check access to search engine IP address**_  
-The first field (Google in this instance) is the ID.  
-Second field is the host name of the server. An IP-address is also okay.  
-The third field is the port number to check.  
-The fourth field is the webfile. (i.e. the part of the URL after the / )  
-The fifth field is a an expected response test from the web-server. If might want to leave this field empty if you want this test because some servers will not sent a file unless you are authorized. You can ise any text string to trigger the test anyway ( like the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is healthy and are not allowing any non authorized access.       
-The sixth field is a descriptive field.
+**The first field** (Google in this example) is the ID.  
+**The second field** is the host name of the server. An IP-address is also okay.  
+**The third field** is the port number to check.  
+**The fourth field** is the webfile. (i.e. the part of the URL after the / )  
+**The fifth field** is an expected response test from the web-server. If might want to leave this field empty if you want this test because some servers will not sent a file unless you are authorized. You can ise any text string to trigger the test anyway ( like the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is healthy and are not allowing any non authorized access.       
+**The sixth field** is a descriptive field which will be sent to the body field in the Jvakt server.
   
 
 ## monDB_Oracle
