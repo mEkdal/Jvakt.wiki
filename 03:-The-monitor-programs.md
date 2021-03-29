@@ -144,13 +144,13 @@ The jt400.jar is used to access As400 and the message queue.
 
 It can be included in an AS400 CL program like this:    
 
-QSH CMD('JAVA -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.MonAS400msgq +     
--ah ashost -us asuser -pw aspw -jh jvhost +         
--q /qsys.lib/qsysmsg.msgq +    
--config /JavaSrc/ > /JavaSrc/monQsysmsg.log')    
+**QSH CMD('JAVA -cp /JavaSrc:/JavaSrc/jt400.jar Jvakt.MonAS400msgq +     **
+**-ah ashost -us asuser -pw aspw -jh jvhost +         **
+**-q /qsys.lib/qsysmsg.msgq +    **
+**-config /JavaSrc/ > /JavaSrc/monQsysmsg.log')**    
 
 It can be submitted in the AS400 to run in the background:       
-SBMJOB     CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)     
+**SBMJOB     CMD(CALL PGM(JVAKT/MONMSGQMSG)) JOB(MONMSGQMSG) JOBQ(*LIBL/QCTL)**     
                               
 A file named **monAS400msgq.csv** must be present in the folder indicated by the -config parameter, like /JavaSrc/     
 
