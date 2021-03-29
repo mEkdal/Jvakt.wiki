@@ -68,7 +68,7 @@ The first field (Google in this instance) is the ID.
 Second field is the host name of the server. An IP-address is also okay.  
 The third field is the port number to check.  
 The fourth field is the webfile. (i.e. the part of the URL after the / )  
-The fifth field is a an expected response test from the web-server.  
+The fifth field is a an expected response test from the web-server. If might want to leave this field empty if you want this test because some servers will not sent a file unless you are authorized. You can ise any text string to trigger the test anyway ( like the string 401). This will probably cause a 401 return code (Unauthorized) from the server. The 401 code is accepted by Jvakt though. It indicates that the server is healthy and are not allowing any non authorized access.       
 The sixth field is a descriptive field.
   
 
