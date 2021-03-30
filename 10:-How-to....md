@@ -19,8 +19,8 @@ java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
 
 ## How to check a folder for old files queuing up.
-@rem *** Checking a log file and renaming it afterwards ***      
-java -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .txt -sdir E:\Files\APP\In -min 30 -nolist > c:\temp\Check_Folders.txt    
+@rem *** Checking files are imported into APP and not remaining on disk ***      
+java -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .xml -sdir E:\Files\APP\In -min 30 -nolist > c:\temp\Check_Folders.txt    
 IF %ERRORLEVEL% EQU 0 (     
 C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -ok  -body "No files from APP in queue"     
 ) else (     
