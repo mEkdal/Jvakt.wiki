@@ -38,7 +38,8 @@ SendMailSingle is a command line program used to send a single simple mail to a 
 
 
 Example:   
-**java.exe -cp \JavaSrc;\JavaSrc\jakarta.mail-1.6.5.jar Jvakt.SendMailSingle -to name1@gmail.com -subject "jVakt triggered message: %1 %3" -body %4 **  
+**java.exe -cp \JavaSrc;\JavaSrc\jakarta.activation-api-2.2.0.jar;\JavaSrc\jakarta.mail-2.2.0.jar Jvakt.SendMailSingle -to name1@gmail.com -subject "jVakt triggered message: %1 %3" -body %4 **  
+
 
 **-config C:\JavaSrc** to make the program find the Jvakt.properties file.  
 **-to**  List of receivers. Comma separeted with no spaces. Like name1@gmail.com,name1@gmail.com     
