@@ -64,7 +64,7 @@ The analyze logic is implemented inside the GetImap4Msg source.
 This makes the GetImap4Msg an example which must be adopted to the specific usage.       
 
 Example:   
-**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar;C:\JavaSrc\jakarta.mail-1.6.5.jar Jvakt.GetImap4Msg -config C:\GetEmail\INBOX**  
+**java -cp C:\JavaSrc;\JavaSrc\jakarta.activation-api-2.2.0.jar;\JavaSrc\jakarta.mail-2.2.0.jar Jvakt.GetImap4Msg -config C:\GetEmail\INBOX**  
 
 **-config C:\JavaSrc** to make the program find the Jvakt.properties file.  
 
