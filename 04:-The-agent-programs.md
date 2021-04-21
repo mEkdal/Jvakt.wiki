@@ -22,7 +22,7 @@ or in Windows use the C# version.
 response:  
 _-- Inet: Acer-Predator/192.168.1.191_  
 
-_RptToDW (2017-02-01) _  
+_RptToJv (2017-02-01) _  
 _by Michael Ekdal Perstorp Sweden._  
 
 _-host    - default is 127.0.0.1_  
