@@ -90,8 +90,8 @@ Sample startup scripts (win):
 ****Yellow****  - is a warning no matter the importance. It's could be the agent or monitor has stopped to report in the status. This means the real status of the object may be okay, but investigation is necessary.   
 **Orange**     - is a warning. A row of type S or R has not reported in within the time limits.    
       
-## SendMsg 
-SendMsg is used by other classes to send messages to the server instance.
+## SendMsg class     
+TheSendMsg class is used by other classes to send messages to the server instance.      
 
 ## console 
 console is a GUI program used to keep an eye of the status while present at site.   
