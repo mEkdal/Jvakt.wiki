@@ -19,11 +19,11 @@ timeout 900
 **C:\Java\jdk\bin\java.exe -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config D:\Jvakt-console\config >> activate.log**       
 exit       
 
-## DBupdate
+# DBupdate class
 The DBupdate is started by Server and is used as a single instance tasked to handle the database update logic.
 It is synchronized which means the update of the database will be made one update after another.
 
-## ServerThread
+# ServerThread class
 ServerThread is started by Server and parses the message from the client. Then it disconnects from the client and sends the message as an object to the DBupdate instance and waits until it has finished.
 A number of ServerThread might be active at the same time waiting for the DBupdate to finish.
  
