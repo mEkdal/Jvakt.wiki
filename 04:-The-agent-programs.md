@@ -1,7 +1,7 @@
 ## RptToJv.java
-RptToJv is the main program to be used by agent reporting.
-It can be executed from the command line and called by scripts and other system where a command can be called.    
-It has also a C# variant to be used from windows without any need of java. 
+RptToJv is the main program to be used by agent reporting.     
+It can be executed from the command line and called by scripts or other system where a command can be called.    
+It has also a C# variant to be used from windows without any need of java.    
 
 ### Type of report
 The type of the report is important.  
