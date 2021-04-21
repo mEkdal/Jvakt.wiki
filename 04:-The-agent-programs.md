@@ -35,7 +35,7 @@ _-id      - The key of the monitoring set-
 _-ok      -> sts=OK_  
 _-err     -> sts=ERR_  
 _-info    -> sts=INFO_  
-_-sts     - default is OK (or use -ok, -err och -info)_  
+_-sts     - default is OK (or rather use -ok, -err or -info)_  
 _-body    - Any descriptive text_  
 _-prio    - default is 30_     
 _-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_     
