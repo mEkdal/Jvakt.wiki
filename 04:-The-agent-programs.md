@@ -6,11 +6,13 @@ It has also a C# variant to be used from windows without any need of java.
 ### Type of report
 The type of the report is important.  
 **R** is the preferred type to use whenever possible. It requires the agent to report the status of the object at regular intervals. If the agent fails to report the status the server side will notice lateness and issue a warning.   
-**S** is used when an event monitored happens every day or a specific weekday. e.g. use RptToJv.java in backup scripts to monitor the backups. A warning will be issued when the report is late.   
+**S** is used when an event monitored happens every day or a specific weekday. e.g. use RptToJv in backup scripts to monitor the backups. A warning will be issued when the report is late.   
 **T** is used when an event monitored has no known time when to report . No time out warning will be issued.   
 **I** is used at any time to send a warning or information to the console. No lateness tests are possible.    
 If no previous row exists in the status table it will be created.   
 In might be necessary to update new row if the default rules is not sufficient.  
+
+The first use creates a new record in the status table. Once the record is created, you need to use the console program to change values like type and prio.   
 
 ### Command line example
 When executed without any switch the help text is shown  
