@@ -2,7 +2,7 @@
 
 Jvakt is a **reactive** monitoring system, not proactive. 
 
-The main goal is to keep track of the status of servers, applications and so on while in or out of office.    
+The main goal is to keep track of the status of servers, applications, jobs and so on while in or out of office.    
 The console app will make it easy to keep track of the status while in office.   
 
 A problem will show up in the console and maybe trigger a mail or SMS text message depending on the rules.
