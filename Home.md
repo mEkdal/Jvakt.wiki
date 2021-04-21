@@ -11,7 +11,7 @@ The Jvakt server job receives status updates from the monitors and agents. The s
 
 A monitoring job is started on regular intervals to check the tables and send mails and/or SMS texts if necessary.
 
-There is a monitoring job started at regular intervals checking access to resources like IP-addresses, IP-ports, mail and web servers.
+There might be monitoring jobs starting at regular intervals to check access to resources like IP-addresses, IP-ports, mail and web servers.
 
 Status jobs can be started at regular intervals to send status mails or SMS texts.
 
