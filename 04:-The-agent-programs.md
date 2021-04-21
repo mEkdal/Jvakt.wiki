@@ -27,7 +27,7 @@ When executed without any switch the help text is shown
 or  
 **java -cp Jvakt.jar Jvakt.RptToJv**   
 or    
-**RptToJv.exe**   
+**RptToJv.exe -id Script1 -ok -type t -body "All is fine"**   
 
 _-host    - default is 127.0.0.1_  
 _-port    - default is 1956_  
