@@ -19,7 +19,7 @@ When executed without any switch the help text is shown
 **java -cp C:\JavaSrc Jvakt.RptToJv**  
 or  
 **java -cp Jvakt.jar Jvakt.RptToJv**   
-or in Windows use the C# version.   
+or    
 **RptToJv.exe**   
 
 _-host    - default is 127.0.0.1_  
