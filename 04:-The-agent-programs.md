@@ -31,7 +31,7 @@ _-info    -> sts=INFO_
 _-sts     - default is OK_  
 _-body    - Any descriptive text_  
 _-prio    - default is 30_     
-_-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete _  
+_-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_     
 
 ## CheckLogs.java
 CheckLogs is used to check text file based logs of different types.
