@@ -19,8 +19,7 @@ It is the key of the report and is used in the DB to keep track of things.
 
 If no previous row exists in the status table it will be created.   
 In might be necessary to update new row if the default rules is not sufficient.  
-
-The first use creates a new record in the status table. Once the record is created, you need to use the console program to change values like type and prio.   
+Once the record is created, you need to use the console program to change values like type and prio.   
 
 ### Command line example
 When executed without any switch the help text is shown  
