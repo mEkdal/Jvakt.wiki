@@ -3,11 +3,11 @@ RptToJv is the main program to be used by agent reporting.
 It can be executed from the command line and called by scripts or other system where a command can be called.    
 It has also a C# variant to be used from windows without any need of java.    
 
-### ID parameter        
-The ID is important.     
+### The -id parameter        
+The -id is important.     
 It is the key of the report and is used in the DB to keep track of things.     
 
-### Type parameter        
+### The -type parameter        
 
 **R** is the preferred type to use whenever possible. It requires the agent to report the status of the object at regular intervals. If the agent fails to report the status the server side will notice lateness and issue a warning.   
 **S** is used when an event monitored happens every day or a specific weekday. e.g. use RptToJv in backup scripts to monitor the backups. A warning will be issued when the report is late.   
