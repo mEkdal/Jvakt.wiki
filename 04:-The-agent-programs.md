@@ -29,13 +29,13 @@ or
 or    
 **RptToJv.exe -id Script1 -ok -type t -body "All is fine"**   
 
-_-host    - default is 127.0.0.1_  
-_-port    - default is 1956_  
-_-id_  
+_-host    - The host of the Jvakt server. The default is 127.0.0.1_  
+_-port    - The Jvakt server port. The default is 1956_  
+_-id      - The key of the monitoring set-     
 _-ok      -> sts=OK_  
 _-err     -> sts=ERR_  
 _-info    -> sts=INFO_  
-_-sts     - default is OK_  
+_-sts     - default is OK (or use -ok, -err och -info)_  
 _-body    - Any descriptive text_  
 _-prio    - default is 30_     
 _-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_     
