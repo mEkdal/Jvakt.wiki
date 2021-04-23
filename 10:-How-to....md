@@ -27,7 +27,7 @@ C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Fil
 C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -err -body "Files from APP in queue"     
 )     
 
-## How to check a for Windows events by som help from PowerShell.
+## How to check a for Windows Hyper-V events by some help from PowerShell.
 ### CMD file
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
