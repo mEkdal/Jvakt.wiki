@@ -120,7 +120,7 @@ You might have to use _elevated mode_ in Windows to make it work.
 monPingdom will use your Pingdom account to fetch status of all resources and report to the Jvakt server.  
 The Pingdom 3.1 API is used to check the resources.    
 
-The status of **up**, **paused** or **unknown** is considered OK, any other generates an error.     
+A status of **up**, **paused** or **unknown** is considered OK, any other generates an error.     
 
 **-config** The dir of the input files. Like: -dir c:\Temp\    
 **-run**    To actually update the status in Jvakt.    
