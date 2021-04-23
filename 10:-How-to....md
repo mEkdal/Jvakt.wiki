@@ -27,7 +27,7 @@ C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Fil
 C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -err -body "Files from APP in queue"     
 )     
 
-## How to check a for Windows Hyper-V events by some help from PowerShell.
+## How to check a for Windows Hyper-V events by some help from PowerShell.        
 ### CMD file
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
@@ -42,6 +42,31 @@ Warning
 Error     
  W a r n i n g      
  E r r o r     
+
+### CheckLogs.okay file  ( read by the Jvakt-CheckLogs program )      
+10103 Warning    
+19060 Error    
+18012 Error    
+18016 Error    
+32315 Warning     
+
+### CheckLogs.must file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_       
+
+
+## How to check a for Windows Hyper-V replication status by some help from PowerShell.        
+### CMD file
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1
+java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype R -ren -dir C:\MonHyperVstatus\ -pos CheckLogs-tgtsvr -suf .txt -id Hyper-V_tgtsvr_Status     
+java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype R -ren -dir C:\MonHyperVstatus\ -pos CheckLogs-srcsvr -suf .txt -id Hyper-V_srcsvr_Status     
+java -cp C:\JavaSrc Jvakt.ManFiles -run -del -hou 72 -nolist -sdir C:\MonHyperVstatus -suf .sav     
+
+### GetEvents.ps1 file
+Get-VMReplication -ComputerName tgtsvr | Out-File .\CheckLogs-tgtsvr.txt -Encoding utf8     
+Get-VMReplication -ComputerName srcsvr | Out-File .\CheckLogs-srcsvr.txt -Encoding utf8     
+
+### CheckLogs.srch file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_   
 
 ### CheckLogs.okay file  ( read by the Jvakt-CheckLogs program )      
 10103 Warning    
