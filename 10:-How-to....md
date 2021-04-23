@@ -15,8 +15,22 @@ java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -
 @rem *** Checking a log file and renaming it afterwards ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos FtpSnd.log -suf .log -id SEND_FTP_CheckLogs    
 
+### CheckLogs.srch file  ( read by the Jvakt-CheckLogs program )      
+Error      
+### CheckLogs.okay file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_       
+### CheckLogs.must file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_       
+
 @rem *** Checking a log file read-only and saving the position until next check ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
+
+### CheckLogs.srch file  ( read by the Jvakt-CheckLogs program )      
+Error      
+### CheckLogs.okay file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_       
+### CheckLogs.must file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_       
 
 ## How to check a folder for old files queuing up.
 @rem *** Checking files are imported into APP and not remaining on disk ***      
