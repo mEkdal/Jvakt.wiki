@@ -27,4 +27,34 @@ C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Fil
 C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -err -body "Files from APP in queue"     
 )     
 
+## How to check a for Windows events by som help from PowerShell.
+### CMD file
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1
+java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
+
+### GetEvents.ps1 file
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName Svr1  | Out-File .\CheckLogs-svr1.txt -Encoding utf8  -Width 240     
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr2  | Out-File .\CheckLogs-svr2.txt -Encoding utf8  -Width 240         
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr3  | Out-File .\CheckLogs-svr3.txt -Encoding utf8  -Width 240     
+
+### CheckLogs.srch file  ( read by the Jvakt-CheckLogs program )      
+Warning     
+Error     
+ W a r n i n g      
+ E r r o r     
+
+### CheckLogs.okay file  ( read by the Jvakt-CheckLogs program )      
+10103 Warning    
+19060 Error    
+18012 Error    
+18016 Error    
+32315 Warning     
+
+### CheckLogs.must file  ( read by the Jvakt-CheckLogs program )      
+_This file is empty_       
+
+
+
+
+
 
