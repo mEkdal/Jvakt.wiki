@@ -6,7 +6,8 @@ It's a **passive** system where the the "agents" and "monitors" are active and a
 The server monitors that the agents sends a positive update in during the expected intervall.   
 Jvakt issues warnings to the console and sends SMS and Mail where appropriate.    
 
-The monitors and agents are really simple command line programs configured by text files easily updated by a text editor like notepad.    
+The monitors and agents are simple command line programs configured by text files easily updated by a text editor like notepad.    
+Because the RptToJv.exe program is all needed to update the server, it makes it imple to use in your own scripts or anything that can execute a command line program.     
 
 They are mainly started by an OS scheduler. So far we have only used the windows scheduler which never has failed us so far.
 
