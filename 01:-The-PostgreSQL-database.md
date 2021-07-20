@@ -18,6 +18,15 @@ CREATE DATABASE "Jvakt"
        OWNER="Jvakt"
        CONNECTION LIMIT=-1;
 
+
+## (optional) Backup an old database and restore into a new database (example)            
+set PGPASSWORD=pw    
+**Backup old DB**    
+"C:\Program Files (x86)\PostgreSQL\9.6\bin\pg_dump" -h localhost -p 5433 -U postgres -Fc -f C:\temp\BU\PostgreJvakt.cus Jvakt      
+      
+**Restore into new DB**
+"C:\Program Files\PostgreSQL\13\bin\pg_restore" -U postgres -d Jvakt C:\temp\BU\PostgreJvakt.cus     
+
 ## create the Status table   
 CREATE TABLE IF NOT EXISTS Status (  
 	state   CHAR(1),   
