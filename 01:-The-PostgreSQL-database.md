@@ -27,7 +27,7 @@ set PGPASSWORD=pw
 **Restore into new DB**     
 "C:\Program Files\PostgreSQL\13\bin\pg_restore" -U postgres -d Jvakt C:\temp\BU\PostgreJvakt.cus     
       
-## (optional) create the Status table   
+## create the Status table   
 CREATE TABLE IF NOT EXISTS Status (  
 	state   CHAR(1),   
 	id  	varCHAR(255) not null,  
