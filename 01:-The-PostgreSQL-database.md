@@ -3,10 +3,13 @@ The database used is PostgreSQL.
 Tested versions
 PostgreSQL v9.6.x   
 
-## Change pg_hba.conf to allow connections from external PC (example)     
+## Change pg_hba.conf in the data directory to allow connections from external PC (example)     
 ¤IPv4 local connections:      
 ¤host   all             all             **127.0.0.1/32**            scram-sha-256       
 host    all             all             **0.0.0.0/0**               scram-sha-256       
+
+## Change the port in postgresql.conf in the data directory to allow more than one Postgre DB (example)     
+port = 5432      
 
 ## create the users   
 CREATE ROLE "Jvakt" LOGIN  
