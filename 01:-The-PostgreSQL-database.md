@@ -3,6 +3,11 @@ The database used is PostgreSQL.
 Tested versions
 PostgreSQL v9.6.x   
 
+## Change pg_hba.conf to allow connections from external PC (example)     
+# IPv4 local connections:
+#host   all             all             **127.0.0.1/32**            scram-sha-256
+host    all             all             **0.0.0.0/0**               scram-sha-256
+
 ## create the users   
 CREATE ROLE "Jvakt" LOGIN  
   ENCRYPTED PASSWORD 'md59591f073d2aff9d529feba7a60b3b8fd'  
