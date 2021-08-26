@@ -25,7 +25,7 @@ Once the record is created, you need to use the console program to change values
 When executed without any switch the help text is shown  
 **java -cp C:\JavaSrc Jvakt.RptToJv -id Script1 -ok -type R -body "All is fine"**  
 or  
-**java -cp Jvakt.jar Jvakt.RptToJv -id Script2 -err -body "All problem occurred!"**   
+**java -cp Jvakt.jar Jvakt.RptToJv -id Script2 -err -body "A problem occured!"**   
 or    
 **RptToJv.exe -id Server1 -ok -type t -body "All is fine"**   
 
