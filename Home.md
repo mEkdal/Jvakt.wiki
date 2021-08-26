@@ -3,7 +3,8 @@
 Jvakt is a simple **reactive** monitoring system or maybe toolbox. It's **not** proactive.     
 
 It's a **passive** system where the the "agents" and "monitors" are active and are updating the server side.    
-The server monitors that the agents sends a positive update in during the expected intervall.   
+
+The server monitor that the agents makes a positive update during the expected interval.   
 Jvakt issues warnings to the console and sends SMS and Mail where appropriate.    
 
 The monitors and agents are simple command line programs configured by text files easily updated by a text editor like notepad.    
