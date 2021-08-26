@@ -8,7 +8,8 @@ The server monitor that the agents makes a positive update during the expected i
 Jvakt issues warnings to the console and sends SMS and Mail where appropriate.    
 
 The monitors and agents are simple command line programs configured by text files easily updated by a text editor like notepad.    
-Because the RptToJv.exe program is all needed to update the server, it makes it imple to use in your own scripts or anything that can execute a command line program.     
+
+Because the **RptToJv.exe** program is all you need to update the server. It is easily used in your scripts or anything that can execute a command line program.     
 
 They are mainly started by an OS scheduler. So far we have only used the windows scheduler which never has failed us so far.
 
