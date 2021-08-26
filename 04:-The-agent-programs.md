@@ -31,7 +31,7 @@ or
 
 _-host    - The host of the Jvakt server. The default is 127.0.0.1_  
 _-port    - The Jvakt server port. The default is 1956_  
-_-id      - The key of the monitoring set-     
+_-id      - The key of the monitoring set_     
 _-ok      -> short for -sts OK_  
 _-err     -> short for -sts ERR_  
 _-info    -> short for -sts INFO_  
