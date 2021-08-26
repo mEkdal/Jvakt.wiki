@@ -11,10 +11,11 @@ The monitors and agents are simple command line programs configured by text file
 
 Because the **RptToJv.exe** program is all you need to update the server. It is easily used in your scripts or anything that can execute a command line program.     
 
-They are mainly started by an OS scheduler. So far we have only used the windows scheduler which never has failed us so far.
+The various programs are mainly started by an OS scheduler. So far we have only used the windows scheduler which never has failed us so far.
 
-The main goal is to keep track of the status of servers, applications, jobs and so on while in or out of office.    
-The console app will make it easy to keep track of the status while in office.   
+The main goal is to keep track of the status of servers, applications, jobs and so on while in or out of office by the use of SMS and mail.    
+
+While in the office the console app will make it easy to keep track of the status.   
 
 A problem will show up in the console and maybe trigger a mail or SMS text message depending on the rules.
 
