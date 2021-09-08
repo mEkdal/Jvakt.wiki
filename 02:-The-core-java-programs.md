@@ -136,12 +136,13 @@ Note the **senders** property in the Jvakt.properties file!
 **senders** contain comma separated strings that must be found in the senders address to be accepted by GetMail2Jvakt.    
 senders=* allows all senders, Default is no sender is accepted.  
 Example: **senders=@domain.com,@domain.se,user1.name,user2.name**   
+If none of the strings in the list is found in the from field, Jvakt will disregard the mail.  
 
 Note the **exsubjects** property in the Jvakt.properties file!  
 **exsubjects** contain comma separated strings that must NOT found in the subject it body of the mail.    
 Example: **exsubjects=Automatic reply,vacation**   
+If any of the strings in the list is found in the subject field, Jvakt will disregard the mail.  
 
-If none of the strings in the list is found in the from field, Jvakt will disregard the mail.  
 This to mitigate the risk of spam in Jvakt.   
 
 The normal and high prio mail creates two entries in the status table. MAIL_2_Jvakt and MAIL_2_Jvakt_Prio.    
