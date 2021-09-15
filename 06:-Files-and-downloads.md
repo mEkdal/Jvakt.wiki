@@ -110,6 +110,8 @@ senders = @domain1.com,user1.dname,@domain2.se
 \# exsubjects contain comma separated strings that must NOT be found in subject or body. This to filter unwanted spam.  
 \# exsubjects and senders are used by  GetMail2Jvakt.   
 exsubjects = Automatic reply,vacation    
+# How many days to accept before warning of old https certificate     
+CertAgeDays = 100     
 
 ### console.properties       
 \# PostgreSQL DB name       
