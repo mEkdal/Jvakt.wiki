@@ -55,6 +55,11 @@ Maybe ojdbc7.jar is better with a new Oracle DB but the ojdbc6 has worked fine s
 You will find **jt400.jar** inside the downloaded zip file.    
 [Documentation of JT400](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_71/rzahh/page1.htm)
 
+### jfreechart.jar
+The homepage of the JFreeChart is here:  https://www.jfree.org/jfreechart/      
+Donload of the binary jar can be made from here: https://jar-download.com/artifacts/org.jfree/jfreechart     
+
+
 ## Properties files   
 
 ### jVakt.properties    
