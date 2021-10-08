@@ -28,7 +28,6 @@ Older versions won't work anymore.
 
 [Download](https://eclipse-ee4j.github.io/mail/)
 [Download activation API](https://repo1.maven.org/maven2/jakarta/activation/jakarta.activation-api/2.0.0/)
-[Download mail API](https://repo1.maven.org/maven2/jakarta/mail/jakarta.mail-api/2.0.1/)    
 
 ### mssql-jdbc-6.2.1.jre8.jar and sqljdbc_auth.dll     
 
