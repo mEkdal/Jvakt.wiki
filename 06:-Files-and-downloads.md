@@ -115,8 +115,9 @@ senders = @domain1.com,user1.dname,@domain2.se
 \# exsubjects contain comma separated strings that must NOT be found in subject or body. This to filter unwanted spam.  
 \# exsubjects and senders are used by  GetMail2Jvakt.   
 exsubjects = Automatic reply,vacation    
-# How many days to accept before warning of old https certificate     
+\# How many days to accept before warning of old https certificate     
 CertAgeDays = 100     
+
 
 ### console.properties       
 \# PostgreSQL DB name       
@@ -130,11 +131,12 @@ dbport = 5432
 \# host name and port of Jvakt server process       
 jvhost = 127.0.0.1       
 jvport = 1956       
-\# The command to start the history app, which runs a a completley separate process.        
+\# The command to start related apps, which runs a a completely separate process.        
 cmdHst = javaw -cp console.jar Jvakt.consoleHst       
 cmdSts = javaw -cp console.jar Jvakt.consoleSts       
-
-
+cmdStats = javaw -cp /Jvakt/jvakt.jar Jvakt.StatisticsChart    
+\# statsDir is optional. It will help other apps to easy find the folder of the statistical files.     
+statsDir = c:/Jvakt/Stat     
 
 ## csv files    
 
