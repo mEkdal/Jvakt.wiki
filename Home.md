@@ -2,6 +2,10 @@
 
 Jvakt is a simple **reactive** monitoring system or maybe toolbox. It's **not** proactive.     
 
+It monitors http and https, including an optional text in the html stream and the remaining age of the https certificates.      
+It monitors IP ports and IP addresses.    
+It can monitor mail servers, databases, file folders and log files.     
+     
 It's a **passive** system where the the "agents" and "monitors" are active and are updating the server side.    
 
 The server monitor that the agents makes a positive update during the expected interval.   
