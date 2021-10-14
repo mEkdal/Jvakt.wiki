@@ -4,7 +4,7 @@ The status will be sent to the server instance by use of the class sendMsg.
 monIpPorts is meant to be executed on regular intervals, like every minute.      
 
 The command line parameters are:      
-**-config**   The directory of the input files. Like: "-dir c:\Temp"     
+**-config**   The directory of the input files. Like: "-dir c:\Jvakt"     
 **-run**      To actually update the status on the server side. Without it you can test it without update the Jvakt server.        
 **-host**     Check a single host. This is useful if you don't want to use the csv file. Mainly used for test purposes.        
 **-port**     The port of a single host. This is useful if you don't want to use the csv file. Mainly used for test purposes.        
