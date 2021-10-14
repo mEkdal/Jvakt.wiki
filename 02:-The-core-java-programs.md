@@ -126,7 +126,7 @@ Used to let mail information into Jvakt and make it appear in the console and/or
 java -cp C:\JavaSrc;C:\JavaSrc\jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.GetMail2Jvakt -config C:\Mail2Jvakt   
 It's usually started from the basejobs.cmd.  
 
-Send a mail to your mail account as in Jvakt.properties **smtpuser** parameter.   
+Use it by sending a mail to the mail account as seen in the Jvakt.properties file in the **smtpuser** parameter.   
 What you write in the **Subject** field will appear as one line in the console.   
 
 If you enter the string **SMS:** in the subject field the mail will be regarded as a high prio message.    
@@ -150,6 +150,9 @@ To disable or change the prio or type start the consoleSts program by press F6 i
 From here you can change the state to I to inactivate the function or maybe change the prio to 5 to force the SMS even during the night.
 I recomend to change type to T on both and the prio on MAIL_2_Jvakt_Prio to be 29 or lesser.   
 If the type remains I the entry will be removed by the housekeeping routine.   
+
+**GetMail2Jvakt** can also be used to monitor the availability to an email server. It try to log in the the server using the imap protocoll and then logs out again without opening any mail.     
+To use GetMail2Jvakt in this way add the **-id** parameter and the **-nomailcheck** parameter to the command line.     
 
 
 
