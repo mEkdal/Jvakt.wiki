@@ -8,7 +8,7 @@ The command line parameters are:
 **-run**      To actually update the status on the server side. Without it you can test it without update the Jvakt server.        
 **-host**     Check a single host. This is useful if you don't want to use the csv file. Mainly used for test purposes.        
 **-port**     The port of a single host. This is useful if you don't want to use the csv file. Mainly used for test purposes.        
-**-stat**     The directory of the statistics files, like"-dir c:\Jvakt\Stats". This also triggers the statistics functionality.           
+**-stat**     The directory of the output statistics file, like"-dir c:\Jvakt\Stats". This also triggers the statistics functionality.           
 **-show**     Show a more verbose log."         
 
 The input is read from text files with the text monIpPorts in its name and the suffix .csv.  
