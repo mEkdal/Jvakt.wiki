@@ -1,7 +1,16 @@
 ## monIpPorts
 monIpPorts will check if the connection of a IP port is available.
 The status will be sent to the server instance by use of the class sendMsg.
-monIpPorts is meant to be executed on regular intervals, like every minute.
+monIpPorts is meant to be executed on regular intervals, like every minute.      
+
+The command line parapeters are:      
+**-config**   The directory of the input files. Like: "-dir c:\Temp"     
+**-run**      To actually update the status on the server side. Without it you can test it without update the Jvakt server.        
+**-host**     Check a single host. This is useful if you don't want to use the csv file. Mainly used for test purposes.        
+**-port**     The port of a single host. This is useful if you don't want to use the csv file. Mainly used for test purposes.        
+**-stat**     The directory of the statistics files, like"-dir c:\Jvakt\Stats". This also triggers the statistics functionality.           
+**-show**     Show a more verbose log."         
+
 The input is read from text files with the text monIpPorts in its name and the suffix .csv.  
 e.g. **monIpPorts_01.csv**  
 A row can look like this:   
