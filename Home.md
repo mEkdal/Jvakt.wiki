@@ -4,7 +4,10 @@ Jvakt is a simple **reactive** monitoring system or maybe toolbox. It's **not** 
 
 It monitors http and https, including an optional text in the html stream and the remaining age of the https certificates.      
 It monitors IP ports and IP addresses.    
-It can monitor mail servers, databases, file folders and log files.     
+It monitors mail servers, databases, file folders and log files.     
+It monitors an IBM AS400 servers message queues.    
+It monotors your Pingdom objects.     
+Using the **RptToJv** program ( java or c# version ) you can monitor almost everything you can do from a script or program of you own, everywhere where you call the RptToJv pgm.        
      
 It's a **passive** system where the the "agents" and "monitors" are active and are updating the server side.    
 
