@@ -123,7 +123,14 @@ java -cp "C:\jVakt\bin;C:\workspace\postgresql-9.4.1211.jar" Jvakt.console2html
 
 ## GetMail2Jvakt    
 Used to let mail information into Jvakt and make it appear in the console and/or trigger a SMS text message.    
-java -cp C:\JavaSrc;C:\JavaSrc\jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.GetMail2Jvakt -config C:\Mail2Jvakt   
+
+java -cp C:\Jvakt;C:\Jvakt\jakarta.activation-api-2.0.0.jar;C:\Jvakt\jakarta.mail-2.0.0.jar Jvakt.GetMail2Jvakt -config C:\Mail2Jvakt     
+
+The parameters and their meaning are:         
+**-config**  The dir of the input files. Like: "-dir c:\Temp\"
+**-norun**   To turn of the status update to Jvakt server. Mainly for test.     
+**-show**    Show a verbose log.        
+
 It's usually started from the basejobs.cmd.  
 
 Use it by sending a mail to the mail account as seen in the Jvakt.properties file in the **smtpuser** parameter.   
