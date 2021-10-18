@@ -3,6 +3,8 @@ monIpPorts will check if the connection of a IP port is available.
 The status will be sent to the server instance by use of the class sendMsg.
 monIpPorts is meant to be executed on regular intervals, like every minute.      
 
+java -cp c:\Jvakt Jvakt.monIpPorts -run -config C:\Jvakt       
+
 The command line parameters are:      
 **-config**   The directory of the input files. Like: "-dir c:\Jvakt"     
 **-run**      To actually update the status on the server side. Without it you can test it without update the Jvakt server.        
@@ -21,7 +23,7 @@ _**Google;www.google.se;80;Check port of big search engine**_
 **The fourth field** is a descriptive field.
 
 ## monIpAddr
-java -cp c:\JavaSrc Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrSpec       
+java -cp c:\Jvakt Jvakt.monIPAddr -noloop -norun -config C:\Jvakt       
 
 The parameters and their meaning are:
 **-config**         The dir of the input files. Like: "-dir c:\Temp"       
@@ -35,7 +37,7 @@ The parameters and their meaning are:
  
 monIpAddr will check if the connection of a IP address is available.
 It will first use the native java function isReachable (echo).  
-If it fail it will make a second try using the ping command found in the OS. 
+If it fails it will make a second try using the ping command found in the OS. 
 The status will be sent to the server instance by use of the class sendMsg.
 monIpAddr is meant to be executed on regular intervals, like every minute.
 The input is read from text files with the text monIpAddr in its name and the suffix .csv.  
@@ -53,6 +55,18 @@ This means that a host in a remote location will be reported as OK if the second
 A separate test to the gateway address is recommended to get the warning of a lost connection.
 
 ## monHttp
+java -cp c:\Jvakt Jvakt.monHttp -run -config C:\Jvakt       
+
+The parameters and their meaning are:
+**-config**         The dir of the input files. Like: "-dir c:\Temp"       
+**-run**            To actually update the status on the server side.        
+**-host**           Check a single host.      
+**-port**           Default is 80.     
+**-web**            Like "-web /index.html"     
+**-webcontent**     String in the response to check for.     
+**-stat**           The dir of the statistics files.     
+**-show**           Show the response from the server.       
+
 monHttp will check if the connection of a web server is available.
 The status will be sent to the server instance by use of the class sendMsg.
 monHttp is meant to be executed on regular intervals e.g. every minute.
@@ -69,6 +83,18 @@ _**Google;www.google.se;80;;Google;Check access to search engine IP address**_
   
 
 ## monHttps
+java -cp c:\Jvakt Jvakt.monHttps -run -config C:\Jvakt       
+
+The parameters and their meaning are:
+**-config**         The dir of the input files. Like: "-dir c:\Temp"       
+**-run**            To actually update the status on the server side.        
+**-host**           Check a single host.      
+**-port**           Default is 443.     
+**-web**            Like "-web /index.html"     
+**-webcontent**     String in the response to check for. (optional and RC 401 is accepted).     
+**-stat**           The dir of the statistics files.     
+**-show**           Show the response from the server.       
+
 monHttps will check if the connection of a web server is available.     
 It will also check if the **certificate** of the server will expire within 10 days or according to the CertAgeDays variable in the Jvakt properties file.    
 The status will be sent to the server instance by use of the class sendMsg.
