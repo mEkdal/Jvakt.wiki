@@ -127,7 +127,7 @@ Used to let mail information into Jvakt and make it appear in the console and/or
 java -cp C:\Jvakt;C:\Jvakt\jakarta.activation-api-2.0.0.jar;C:\Jvakt\jakarta.mail-2.0.0.jar Jvakt.GetMail2Jvakt -config C:\Mail2Jvakt     
 
 The parameters and their meaning are:         
-**-config**  The dir of the input files. Like: "-dir c:\Temp\"
+**-config**  The dir of the input files. Like: "-dir c:\Temp\"       
 **-norun**   To turn of the status update to Jvakt server. Mainly for test.     
 **-show**    Show a verbose log.        
 
