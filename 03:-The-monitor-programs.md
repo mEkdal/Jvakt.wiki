@@ -26,9 +26,13 @@ java -cp c:\JavaSrc Jvakt.monIPAddr -noloop -norun -config C:\JavaSrc\MonIPAddrS
 The parameters and their meaning are:
 **-config**         The dir of the input files. Like: "-dir c:\Temp"       
 **-run**            To actually update the status on the server side.       
-**-loop**           To ping every second.      
-**-host**           Check a single host.      
-
+**-loop**           To ping every second. The program continues to run untill forced to stop.           
+**-host**           Check a single host.     
+**-show**           Show a verboose log.     
+**-tracert**        To make a traceroute when a check fails.      
+**-stat**           The dir of the statistics files.       
+**-sleep**          In seconds. Used with loop to sleep between checks. The default is one second.        
+ 
 monIpAddr will check if the connection of a IP address is available.
 It will first use the native java function isReachable (echo).  
 If it fail it will make a second try using the ping command found in the OS. 
