@@ -129,6 +129,7 @@ java -cp C:\Jvakt;C:\Jvakt\jakarta.activation-api-2.0.0.jar;C:\Jvakt\jakarta.mai
 The parameters and their meaning are:         
 **-config**  The dir of the input files. Like: "-dir c:\Temp\"       
 **-norun**   To turn of the status update to Jvakt server. Mainly for test.     
+**-nomailcheck** Do not read an analyze the mails. Only log-on the mail server to verify it is possible.     
 **-show**    Show a verbose log.        
 
 It's usually started from the basejobs.cmd.  
