@@ -130,6 +130,7 @@ The parameters and their meaning are:
 **-config**  The dir of the input files. Like: "-dir c:\Temp\"       
 **-norun**   To turn of the status update to Jvakt server. Mainly for test.     
 **-nomailcheck** Do not read an analyze the mails. Only log-on the mail server to verify it is possible.     
+**-id**      Creates an ID in server showing the status of the mail server. OK when able to log-on, ERR when not.       
 **-show**    Show a verbose log.        
 
 It's usually started from the basejobs.cmd.  
