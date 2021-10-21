@@ -12,7 +12,7 @@ RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -err -body "Service I
 java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -drv C: 10 10 -drv D: 5 85 -drv E: 10 35     
 
 ## CheckLogs
-### How to check a completed logfile      
+### How to check and rename a completed logfile      
 @rem *** Checking a log file and renaming it afterwards ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos FtpSnd.log -suf .log -id SEND_FTP_CheckLogs    
 **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )      
