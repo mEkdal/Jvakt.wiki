@@ -87,7 +87,7 @@ _End of To-From.par file_
 ### Moving files depending on the content in the files.   
 java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\IN -Pos Totalin -suf .txt -tdir \\fs\IN\T2 -scan FileContent -nosub  
 
-### Checking for files older than 30 minutes and report status to Jvakt.   
+### Checking for files older than 30 minutes exists and report the status to Jvakt.   
 java.exe -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .txt -sdir E:\Integrations\Out -min 30 -nolist > c:\tmp\Check_Folders.txt     
 IF %ERRORLEVEL% EQU 0 (     
 java.exe -cp c:\JavaSrc Jvakt.RptToJv -host jvhost -id PROD_Files_from_APP -ok -body "No files from APP in queue"     
