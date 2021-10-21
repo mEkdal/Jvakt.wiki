@@ -15,16 +15,18 @@ java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -
 ### How to check and rename a completed logfile      
 @rem *** Checking a log file and renaming it afterwards ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos FtpSnd.log -suf .log -id SEND_FTP_CheckLogs    
-**CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )      
+_Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
 M;Successful transfer
+_End of file_        
 
 ### How to check a log file that constantly grows      
 @rem *** Checking a log file read-only and saving the position until next check ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
-O;Error 324      
+O;Error 324  
+_End of file_        
 
 ## How to check Hyper-V.        
 ### How to check a for events with some help from PowerShell.        
@@ -35,7 +37,7 @@ java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\H
 Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName Svr1  | Out-File .\CheckLogs-svr1.txt -Encoding utf8  -Width 240     
 Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr2  | Out-File .\CheckLogs-svr2.txt -Encoding utf8  -Width 240         
 Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr3  | Out-File .\CheckLogs-svr3.txt -Encoding utf8  -Width 240     
-**CheckLogs.csv file**  ( read by the Jvakt-CheckLogs program )      
+_Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Warning     
 E;Error     
 E; W a r n i n g      
@@ -45,6 +47,7 @@ O;19060 Error
 O;18012 Error    
 O;18016 Error    
 O;32315 Warning     
+_End of file_
 
 ### How to check for Hyper-V replication status with help from PowerShell.        
 **CMD file**       
@@ -55,9 +58,10 @@ java -cp C:\JavaSrc Jvakt.ManFiles -run -del -hou 72 -nolist -sdir C:\MonHyperVs
 **GetEvents.ps1 file**    
 Get-VMReplication -ComputerName tgtsvr | Out-File .\CheckLogs-tgtsvr.txt -Encoding utf8     
 Get-VMReplication -ComputerName srcsvr | Out-File .\CheckLogs-srcsvr.txt -Encoding utf8     
-**CheckLogs.csv file**  ( read by the Jvakt-CheckLogs program )      
+_Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
 E;Critical      
+_End of file_
 
 ## ManFiles examples
 ### How to check a folder for old files queuing up.
