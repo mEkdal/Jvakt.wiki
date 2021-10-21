@@ -1,4 +1,4 @@
-## How to check and warn if services are not running in Windows
+## How to check and warn if services are running or not in Windows
 @rem *** Check and warn if the "IndexWorker" Service is running ***      
 sc query "IndexWorker" | findstr /i "RUNNING"       
 IF %ERRORLEVEL% EQU 0 (       
