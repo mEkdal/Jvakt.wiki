@@ -32,25 +32,6 @@ _This file is empty_
 **CheckLogs.must** file  ( read by the Jvakt-CheckLogs program )      
 _This file is empty_       
 
-## How to check a folder for old files queuing up.
-@rem *** Checking files are imported into APP and not remaining on disk ***      
-java -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .xml -sdir E:\Files\APP\In -min 30 -nolist > c:\temp\Check_Folders.txt    
-IF %ERRORLEVEL% EQU 0 (     
-C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -ok  -body "No files from APP in queue"     
-) else (     
-C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -err -body "Files from APP in queue"     
-)     
-
-## How to check a for Windows Hyper-V events with some help from PowerShell.        
-### CMD file
-C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
-java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
-
-### GetEvents.ps1 file     
-Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName Svr1  | Out-File .\CheckLogs-svr1.txt -Encoding utf8  -Width 240     
-Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr2  | Out-File .\CheckLogs-svr2.txt -Encoding utf8  -Width 240         
-Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr3  | Out-File .\CheckLogs-svr3.txt -Encoding utf8  -Width 240     
-
 **CheckLogs.srch** file  ( read by the Jvakt-CheckLogs program )      
 Warning     
 Error     
@@ -67,6 +48,15 @@ Error
 **CheckLogs.must** file  ( read by the Jvakt-CheckLogs program )      
 _This file is empty_       
 
+## How to check a for Windows Hyper-V events with some help from PowerShell.        
+### CMD file
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
+java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
+
+### GetEvents.ps1 file     
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName Svr1  | Out-File .\CheckLogs-svr1.txt -Encoding utf8  -Width 240     
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr2  | Out-File .\CheckLogs-svr2.txt -Encoding utf8  -Width 240         
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr3  | Out-File .\CheckLogs-svr3.txt -Encoding utf8  -Width 240     
 
 ## How to check for Windows Hyper-V replication status with some help from PowerShell.        
 ### CMD file
@@ -88,6 +78,15 @@ _This file is empty_
 
 **CheckLogs.must** file  ( read by the Jvakt-CheckLogs program )      
 _This file is empty_       
+
+## How to check a folder for old files queuing up.
+@rem *** Checking files are imported into APP and not remaining on disk ***      
+java -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .xml -sdir E:\Files\APP\In -min 30 -nolist > c:\temp\Check_Folders.txt    
+IF %ERRORLEVEL% EQU 0 (     
+C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -ok  -body "No files from APP in queue"     
+) else (     
+C:\Java\jdk\bin\java -cp c:\JavaSrc Jvakt.RptToJv -host jvakt.domain.com -id Files_from_APP -err -body "Files from APP in queue"     
+)     
 
 
 
