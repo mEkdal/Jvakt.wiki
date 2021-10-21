@@ -54,7 +54,8 @@ Get-VMReplication -ComputerName srcsvr | Out-File .\CheckLogs-srcsvr.txt -Encodi
 E;Error      
 E;Critical      
 
-## How to check a folder for old files queuing up.
+## ManFiles examples
+### How to check a folder for old files queuing up.
 @rem *** Checking files are imported into APP and not remaining on disk ***      
 java -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .xml -sdir E:\Files\APP\In -min 30 -nolist > c:\temp\Check_Folders.txt    
 IF %ERRORLEVEL% EQU 0 (     
