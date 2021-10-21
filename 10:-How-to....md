@@ -17,7 +17,7 @@ java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos FtpSnd.log -suf .log -id SEND_FTP_CheckLogs    
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
-M;Successful transfer
+M;Successful transfer     
 _End of file_        
 
 ### How to check a log file that constantly grows      
@@ -25,7 +25,7 @@ _End of file_
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
-O;Error 324  
+O;Error 324   
 _End of file_        
 
 ## How to check Hyper-V.        
@@ -84,11 +84,11 @@ java -cp c:\JavaSrc\ Jvakt.ManFiles -parfile Copy2fs.par -jvakt -id PROD-Copy2fs
 
 ### Executing the ManFiles commands from inside the parameter file To-From.par in a never ending loop.  
 C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile To-From -loop  
-_Beginning of To-From.par file_  
+_Beginning of **To-From.par** file_  
 \# Comments    
 -run -move -suf .txt -pos EX2_ -list -nosub -sdir E:\ToY   -tdir \\fs\FromX  -adir E:\Copies  
 -run -move -suf .txt -pos EX2_ -list -nosub -sdir \\fs\ToX -tdir E:\FromY    
-_End of To-From.par file_  
+_End of **To-From.par** file_  
    
 ### Moving files depending on the content in the files.   
 java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\IN -Pos Totalin -suf .txt -tdir \\fs\IN\T2 -scan FileContent -nosub  
