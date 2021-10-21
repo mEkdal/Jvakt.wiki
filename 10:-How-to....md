@@ -32,6 +32,16 @@ _This file is empty_
 **CheckLogs.must** file  ( read by the Jvakt-CheckLogs program )      
 _This file is empty_       
 
+## How to check a for Windows Hyper-V events with some help from PowerShell.        
+### CMD file
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
+java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
+
+### GetEvents.ps1 file     
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName Svr1  | Out-File .\CheckLogs-svr1.txt -Encoding utf8  -Width 240     
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr2  | Out-File .\CheckLogs-svr2.txt -Encoding utf8  -Width 240         
+Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr3  | Out-File .\CheckLogs-svr3.txt -Encoding utf8  -Width 240     
+
 **CheckLogs.srch** file  ( read by the Jvakt-CheckLogs program )      
 Warning     
 Error     
@@ -48,15 +58,6 @@ Error
 **CheckLogs.must** file  ( read by the Jvakt-CheckLogs program )      
 _This file is empty_       
 
-## How to check a for Windows Hyper-V events with some help from PowerShell.        
-### CMD file
-C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
-java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
-
-### GetEvents.ps1 file     
-Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName Svr1  | Out-File .\CheckLogs-svr1.txt -Encoding utf8  -Width 240     
-Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr2  | Out-File .\CheckLogs-svr2.txt -Encoding utf8  -Width 240         
-Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-Hyper-V-VMMS-Admin'; StartTime=( (Get-Date).AddMinutes(-16))} -ComputerName svr3  | Out-File .\CheckLogs-svr3.txt -Encoding utf8  -Width 240     
 
 ## How to check for Windows Hyper-V replication status with some help from PowerShell.        
 ### CMD file
