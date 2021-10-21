@@ -11,21 +11,23 @@ RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -err -body "Service I
 @rem *** Check the C: D: and E: drives ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -drv C: 10 10 -drv D: 5 85 -drv E: 10 35     
 
-## How to check a completed logfile      
+## CheckLogs
+### How to check a completed logfile      
 @rem *** Checking a log file and renaming it afterwards ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos FtpSnd.log -suf .log -id SEND_FTP_CheckLogs    
 **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )      
 E;Error      
 M;Successful transfer
 
-## How to check a log file that constantly grows      
+### How to check a log file that constantly grows      
 @rem *** Checking a log file read-only and saving the position until next check ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
 **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )      
 E;Error      
 O;Error 324      
 
-## How to check a for Windows Hyper-V events with some help from PowerShell.        
+## How to check Hyper-V.        
+### How to check a for events with some help from PowerShell.        
 **CMD file**      
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
@@ -44,7 +46,7 @@ O;18012 Error
 O;18016 Error    
 O;32315 Warning     
 
-## How to check for Windows Hyper-V replication status with some help from PowerShell.        
+### How to check for Hyper-V replication status with help from PowerShell.        
 **CMD file**       
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype R -ren -dir C:\MonHyperVstatus\ -pos CheckLogs-tgtsvr -suf .txt -id Hyper-V_tgtsvr_Status      
