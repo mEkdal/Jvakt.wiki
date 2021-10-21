@@ -22,7 +22,7 @@ M;Successful transfer
 ### How to check a log file that constantly grows      
 @rem *** Checking a log file read-only and saving the position until next check ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
-**CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )      
+_Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
 O;Error 324      
 
