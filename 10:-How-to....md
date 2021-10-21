@@ -73,10 +73,10 @@ java -cp C:\JavaSrc Jvakt.ManFiles -sdir c:\temp -suf .xml -move -list -tdir C:\
 ### Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping. 
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir \\share\in -list -nosub -fdat 20150101000000 -tdat 20151231999999 -tdir N:\out\2015 -move -run -loop 
 
-### ManFile is executing the rows inside the parameter file Copy2fs.par and reporting the status to the Jvakt server.  
+### Executing the rows inside the parameter file Copy2fs.par and reporting the status to the Jvakt server.  
 java -cp c:\JavaSrc\ Jvakt.ManFiles -parfile Copy2fs.par -jvakt -id PROD-Copy2fs  
 
-### ManFile is executing the rows inside the parameter file To-From.par in a never ending loop.  
+### Executing the ManFiles commands from inside the parameter file To-From.par in a never ending loop.  
 C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile To-From -loop  
 _Beginning of To-From.par file_  
 \# Comments    
@@ -84,10 +84,10 @@ _Beginning of To-From.par file_
 -run -move -suf .txt -pos EX2_ -list -nosub -sdir \\fs\ToX -tdir E:\FromY    
 _End of To-From.par file_  
    
-### ManFile is moving files depending on content in the files.  
+### Moving files depending on the content in the files.   
 java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\IN -Pos Totalin -suf .txt -tdir \\fs\IN\T2 -scan FileContent -nosub  
 
-### ManFile is checking for old files.  
+### Checking for files older than 30 minutes and report status to Jvakt.   
 java.exe -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .txt -sdir E:\Integrations\Out -min 30 -nolist > c:\tmp\Check_Folders.txt     
 IF %ERRORLEVEL% EQU 0 (     
 java.exe -cp c:\JavaSrc Jvakt.RptToJv -host jvhost -id PROD_Files_from_APP -ok -body "No files from APP in queue"     
