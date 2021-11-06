@@ -194,6 +194,14 @@ Unomaly;user1@live.com
 Unomaly;user2@gmail.com;35    
 Unomaly;user4@hotmail.com    
 
+### SarchMail-01.csv
+\# ID of checkpoint ; M or O (Mandatory or Optional mail) ; D or S ( mark mail as Deleted or Seen ) ; G or B ( mail regardeed as Good/Bad ) ;         
+MAIL_SUNET.SE_Echo;M;D;G;@sunet.se;Echo from Perstorp;;     
+MAIL_From_BarTender;O;S;G;BarTender;;found the Seagull License Server;     
+MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Motos is stopped;;     
+MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Auto mode Ready;;     
+MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;;     
+
 ## Examples of cmd files 
 
 ### basejobs.cmd  ( recomended to be excuted every minute. )   
