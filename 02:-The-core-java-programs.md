@@ -163,6 +163,13 @@ If the type remains I the entry will be removed by the housekeeping routine.
 **GetMail2Jvakt** can also be used to monitor the availability to an email server. It try to log in the the server using the imap protocoll and then logs out again without opening any mail.     
 To use GetMail2Jvakt in this way add the **-id** parameter and the **-nomailcheck** parameter to the command line.     
 
+## SearchMail    
+Used to check a mailbox for expected and unexpected mails, good or bad.    
+
+java -cp C:\Jvakt;C:\Jvakt\jakarta.activation-api-2.0.0.jar;C:\Jvakt\jakarta.mail-2.0.0.jar Jvakt.SearchMail -config C:\Mail2Jvakt     
+
+The parameters and their meaning are:         
+**-config**  The dir of the input files. Like: "-dir c:\Jvakt\SearchMail\"       
 
 
 
