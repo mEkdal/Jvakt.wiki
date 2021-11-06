@@ -171,9 +171,26 @@ java -cp C:\Jvakt;C:\Jvakt\jakarta.activation-api-2.0.0.jar;C:\Jvakt\jakarta.mai
 The parameters and their meaning are:         
 **-config**  The dir of the input files. Like: "-dir c:\Jvakt\SearchMail\"       
 
+The files **SearchMail-01.csv** and the **Jvakt.properties** file will be read from the config folder.    
 
+The **SearchMail-01.csv** file contains a number of parameters separated by a semicolon.     
+ 
+The ID;M or O (Mandatory or Optional mail);D or S (mark mail as Deleted or Seen);G or B (mail regarded as Good/Bad);Sender (part of);Subject (part of);Body (part of)        
 
+**ID field**: Used in to identify the checkpoint.     
+**M or O field**: Use M in situations where you require for a mail to be present, for instance as a reply from a mail echo server. When you use M and the mail is missing an error is reported to the Jvakt server. When found an OK is reported. Use O in situations where a missing mail is good.      
+**D or S field**: Use D if you want the found mail to be deleted from the mailbox. Use S to mark it as seen.      
+**G or B field**: Use G if the mail searched for is considered good and B if it is a bad mail. This for the program to know when to issue a good or bad report to the Jvakt server.      
+**Sender field**: Used to identify the mail. Enter a string to search for of the sender of the mail.       
+**Subject field**: Used to identify the mail. Enter a string to search for in the subject of the mail.      
+**Body field**: Used to identify the mail. Enter a string to search for in the body and attached text files of the mail.      
+      
+Sender, subject and body hits must be made to consider the mail found and a report to be made.        
+If sender, subject and body is empty they are considered a hit by default.
 
+The **..;UPS-BY892;;;** creates a search for a mail with UPS-BY892 somewhere in the name of the sender with any text in the subject and body.      
+
+     
 
 
 
