@@ -190,6 +190,10 @@ If sender, subject and body is empty they are considered a hit by default.
 
 The **..;UPS-BY892;;;** creates a search for a mail with UPS-BY892 somewhere in the name of the sender with any text in the subject and body.      
 
+MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Motos is stopped;;      
+MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Auto mode Ready;;      
+MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;;       
+
      
 
 
