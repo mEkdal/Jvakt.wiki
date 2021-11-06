@@ -194,7 +194,7 @@ MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Motos is stopped;;
 MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Auto mode Ready;;      
 MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;;       
 
-     
+MAIL_SUNET.SE_Echo;M;D;G;@sunet.se;Echo from Sunet;;           
 
 
 
