@@ -8,8 +8,19 @@ RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -err -body "Service I
 )     
 
 ## How to check and warn about low diskspace in Windows
-@rem *** Check the C: D: and E: drives ***      
+
+@rem *** Check the C: D: and E: drives. Automatically found drives are checked using default values ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -drv C: 10 10 -drv D: 5 85 -drv E: 10 35     
+
+@rem *** Check all drives using the default valuess 10 % and 10 GB ***      
+java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt      
+
+-jvakt  A switch to enable report to Jvakt. Default is no connection to Jvakt.     
+-id     Used as identifier in the Jvakt monitoring system     
+-config The directory where to find the Jvakt.properties file. like \"-config c:\\Temp\". Optional. Default is the current directory    
+-drv    Three values is mandatory: drive min-percentage min-gigabyte. e.g -drv D: 10 150 -drv F: 12 120 (optional)    
+        Automatically found drives are checked against the default values 10 % and 10 GB       
+Returncode is 0 when OK else 12.   
 
 ## CheckLogs
 ### How to check and rename a completed logfile      
