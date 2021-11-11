@@ -1,12 +1,13 @@
 # The console GUI 
 
-You can start the console gui like:   
-* javaw -cp console.jar Jvakt.console  
-* javaw -cp c:\JavaSrc;c:\JavaSrc\postgresql.jar Jvakt.console  
+You can start the console GUI like:   
+* **javaw -cp console.jar Jvakt.console**  
+* **javaw -cp c:\JavaSrc;c:\JavaSrc\postgresql.jar Jvakt.console**  
 
-This depends on where you have stored the classes.  
+This depends on where you have stored the classes.   
+I.e. the **console.jar** contains the content of the **postgresql.jar** in additions of the Jvakt classes.
 
-The console must also find the file console.properties in the 'current' directory.  
+The console must also find the file **console.properties** in the 'current' directory.  
 
 It must contain these rows:  
 
