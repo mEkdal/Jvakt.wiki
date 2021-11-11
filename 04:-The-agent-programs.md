@@ -104,5 +104,29 @@ First the drive letter (C:),
 second the minimum percentage allowed (%) 
 and last the minimum allowed disk space (GB).     
 
+## SearchMail  
+SearchMail is used to the remaining space in the disk drives.   
+It can be executed from the command line.   
+The **Jvakt.properties** file must be present in the directory indicated by the -config parameter.   
+The **SearchMail-(01).csv** file(s) must be present in the directory indicated by the -config parameter.   
+
+**-config** = The directory where to find the input files. like **-config c:\Temp\**. The default is the current directory.            
+              Jvakt.properties and SearchMail-01.csv will be needed."    
+
+_Start example **SearchMail-01.csv**      _
+# ID of checkpoint ; M or O (Mandatory or Optional mail) ; D or S ( mark mail as Deleted or Seen ) ; G or B ( mail regarded as Good/Bad ) ; Sender (part of) ; Subject (part of); Body (part of)    
+
+MAIL_SUNET.SE_Echo;M;D;G;@sunet.se;Echo from Perstorp;;   
+
+MAIL_From_MS_Defender;O;S;B;wdatpntf@microsoft.com;;;   
+
+MAIL_From_PTPGroup;O;S;B;PTPGroup;;;    
+
+MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Motos is stopped;;   
+MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Auto mode Ready;;    
+MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;;    
+_End example **SearchMail-01.csv**      _
+
+
 
 
