@@ -190,12 +190,26 @@ If sender, subject and body is empty they are considered a hit by default.
 
 The **..;UPS-BY892;;;** creates a search for a mail with UPS-BY892 somewhere in the name of the sender with any text in the subject and body.      
 
+_Begining of example SearchMail-01.csv_      
 MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Motos is stopped;;      
 MAIL_From_Diesel_Generator;O;S;G;UPS_Notification;Auto mode Ready;;      
 MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;;       
-
+MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;Error;       
 MAIL_SUNET.SE_Echo;M;D;G;@sunet.se;Echo from;;           
+_End of example SearchMail-01.csv_   
 
+It need the **jVakt.properties** file.
 
+The values read from the Jvakt.properties file are:      
+jvport      
+jvhost      
+jvport      
+smtpuser      
+smtppwd     
+imaphost     
+imapport      
+imapssl     
+imaprw     
+imapFolder     
 
 
