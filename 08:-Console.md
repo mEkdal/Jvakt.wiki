@@ -9,7 +9,7 @@ I.e. the **console.jar** contains the content of the **postgresql.jar** in addit
 
 **N.B.** The console must also find the file **console.properties** in the 'current' directory.  
 
-It must contain these rows:  
+The **console.properties** file must contain these rows:  
 
 \## This file is used by the console GUI.  
 \# PostgreSQL DB name  
