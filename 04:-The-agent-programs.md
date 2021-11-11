@@ -105,7 +105,7 @@ second the minimum percentage allowed (%)
 and last the minimum allowed disk space (GB).     
 
 ## SearchMail  
-SearchMail is used to the remaining space in the disk drives.   
+Search for specific mails identified by the rows in he csv files.   
 It can be executed from the command line.   
 The **Jvakt.properties** file must be present in the directory indicated by the -config parameter.   
 The **SearchMail-(01).csv** file(s) must be present in the directory indicated by the -config parameter.   
