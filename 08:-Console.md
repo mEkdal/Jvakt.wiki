@@ -7,7 +7,7 @@ You can start the console GUI like:
 This depends on where you have stored the classes.   
 I.e. the **console.jar** contains the content of the **postgresql.jar** in additions of the Jvakt classes.
 
-The console must also find the file **console.properties** in the 'current' directory.  
+**N.B.** The console must also find the file **console.properties** in the 'current' directory.  
 
 It must contain these rows:  
 
