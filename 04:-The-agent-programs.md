@@ -125,6 +125,17 @@ MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;;
 MAIL_From_Diesel_Generator;O;S;B;UPS_Notification;;error;    
 _End example SearchMail-01.csv_       
 
+It need the **jVakt.properties** file.      
 
-
+The values read from the Jvakt.properties file are:    
+jvport     
+jvhost   
+jvport     
+smtpuser     
+smtppwd     
+imaphost    
+imapport     
+imapssl     
+imaprw      
+imapFolder     
 
