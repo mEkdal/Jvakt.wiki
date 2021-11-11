@@ -114,7 +114,7 @@ The **SearchMail-(01).csv** file(s) must be present in the directory indicated b
               Jvakt.properties and SearchMail-01.csv will be needed."    
 
 _Start example SearchMail-01.csv_
-\# ID of checkpoint ; M or O (Mandatory or Optional mail) ; D or S ( mark mail as Deleted or Seen ) ; G or B ( mail regarded as Good/Bad ) ; Sender (part of) ; Subject (part of); Body (part of)    
+\# ID of checkpoint ; M or O (Mandatory or Optional mail) ; D or S ( mark mail as Deleted or Seen ) ; G or B ( mail regarded as Good/Bad ) ; Sender (part of) ; Subject (part of); Body (part of)      
 MAIL_SUNET.SE_Echo;M;D;G;@sunet.se;Echo from Perstorp;;   
 MAIL_From_MS_Defender;O;S;B;wdatpntf@microsoft.com;;;   
 MAIL_From_PTPGroup;O;S;B;PTPGroup;;;    
