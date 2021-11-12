@@ -134,6 +134,7 @@ jvport = 1956
 \# The command to start related apps, which runs a a completely separate process.        
 cmdHst = javaw -cp console.jar Jvakt.consoleHst       
 cmdSts = javaw -cp console.jar Jvakt.consoleSts       
+cmdStat = javaw -cp /Jvakt/jvakt.jar Jvakt.StatisticsChartLauncher    
 cmdStats = javaw -cp /Jvakt/jvakt.jar Jvakt.StatisticsChart    
 \# statsDir is optional. It will help other apps to easy find the folder of the statistical files.     
 statsDir = c:/Jvakt/Stat     
