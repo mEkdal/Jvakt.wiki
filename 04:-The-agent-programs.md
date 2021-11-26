@@ -120,4 +120,6 @@ The Jvakt.properties file must be present if the -jvakt switch is used.
 The default is monitoring the Running status of all Windows services with startup type "Automatic" but not service with "Delayed Start" or "Trigger Start".       
 Using a -in parameter like "-in SAP" will check that all services where the string SAP is found has the status "Running".     
 No matter if it is "Delayed Start" or "Trigger Start".    
+The Windows tool **SC.exe** is used to find the status.      
+
 
