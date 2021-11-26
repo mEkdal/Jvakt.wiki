@@ -97,10 +97,26 @@ The Jvakt.properties file must be present if the -jvakt switch is used.
 
 **-id**  = Used as identifier in the Jvakt monitoring system. Optional.  
 **-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
-**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Temp\**. The default is the current directory. Optional.    
+**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Jvakt\**. The default is the current directory. Optional.    
 **-drv** = List of drives to be checked. -drv D: 10 150 -drv F: 12 120 -drv C: 12 120    
 On every -drv there has to be three values.  
 First the drive letter (C:), 
 second the minimum percentage allowed (%) 
 and last the minimum allowed disk space (GB).     
+
+## monWinServices  
+monWinServices is used to monitor the Services of a Windows server.   
+It can be executed from the command line.   
+The Jvakt.properties file must be present if the -jvakt switch is used.   
+
+**-id**  = Used as identifier in the Jvakt monitoring system. Optional.  
+**-run** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
+**-config** = The directory where to find the Jvakt.properties file. like **-config c:\Jvakt\**. The default is the current directory. Optional.    
+**-in** = Include a "Service Name" to be monitored (not "Display Name"!). A part of the name is accepted.     
+                Up to 99 -in is accepted. e.g. -in postgresql -in gp and so on...     
+**-ex** = Exclude a "Service Name" from being monitored (not "Display Name"!). A part of the name is accepted.     
+                Up to 99 -ex is accepted. e.g. -in postgresql12 -in gpupdate and so on...     
+
+The default is monitoring the Running status of all Windows services with startup type "Automatic" but not service with "Delayed Start" or "Trigger Start".       
+Using a -in parameter like "-in SAP" will check that all services where the string SAP is found has the status "Running". No matter if it is "Delayes Start" or "trigger Start".    
 
