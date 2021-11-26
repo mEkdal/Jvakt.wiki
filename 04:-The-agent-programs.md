@@ -118,5 +118,6 @@ The Jvakt.properties file must be present if the -jvakt switch is used.
                 Up to 99 -ex is accepted. e.g. -in postgresql12 -in gpupdate and so on...     
 
 The default is monitoring the Running status of all Windows services with startup type "Automatic" but not service with "Delayed Start" or "Trigger Start".       
-Using a -in parameter like "-in SAP" will check that all services where the string SAP is found has the status "Running". No matter if it is "Delayes Start" or "trigger Start".    
+Using a -in parameter like "-in SAP" will check that all services where the string SAP is found has the status "Running".     
+No matter if it is "Delayed Start" or "Trigger Start".    
 
