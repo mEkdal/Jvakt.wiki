@@ -94,7 +94,7 @@ An optional descriptive field of comments set by hand.
 ## plugin	The plugin to run when msg is triggered
 An optional program triggered when a Error is reported.
 e.g. C:\JavaSrc\Plugin01.cmd
-The fields **id**, **prio**, **status **and **body **are sent as parameters.
+The fields **id**, **prio**, **status** and **body** are sent as parameters.
 
 ## agent	Description of the reporting agent
 The host-name and IP-address of the agent whom updated the row.
