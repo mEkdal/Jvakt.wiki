@@ -91,7 +91,8 @@ Timestamp of when the console updates.
 ## info	Description of the checkpoint
 An optional descriptive field of comments set by hand.
 
-## plugin	The plugin to run when msg is triggered
+## plugin	The plugin to run when msg is triggered      
+**N.B. This functionality is disabled**      
 An optional program triggered when a Error is reported.
 e.g. C:\JavaSrc\Plugin01.cmd
 The fields **id**, **prio**, **status** and **body** are sent as parameters.
