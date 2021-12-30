@@ -34,7 +34,7 @@ Monitoring jobs can be starting at regular intervals to check access to resource
 
 Status jobs can be started at regular intervals to send status mails or SMS.
 
-The Java Compiler Complience level is 1.6.  
+From release 2.3 the Java Compliance level is 1.8, previous releases support the Java Compiler Complience level 1.6.   
 Newer versions of java are working too. 
 Java 8 is most used so far.   
 
