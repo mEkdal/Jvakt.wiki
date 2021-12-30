@@ -18,7 +18,7 @@ Example:
 PropUpdateJv is a command line program that changes a **Jvakt.properties** file.  
 
 Example:   
-**java -cp C:\JavaSrc Jvakt.PropUpdateJv -config C:\JavaSrc -mode active**  
+**java -cp C:\JavaSrc Jvakt.PropUpdateJv -config C:\JavaSrc -mode active -encode**  
 
 The only parameters are **-config** and **-mode**.   
 '**-config C:\JavaSrc**' to make the program find the Jvakt.properties file.  
