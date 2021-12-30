@@ -23,6 +23,10 @@ Example:
 The only parameters are **-config** and **-mode**.   
 '**-config C:\JavaSrc**' to make the program find the Jvakt.properties file.  
 '**-mode active**' or '**-mode dormant**' to change the mode variable inside the file to either dormant or active.  
+'**-encode**' will encode the passwords in the a properties file. Jvakt.properties is the default file.  
+'**-filename console.properties**' will make the program to change another file than the default file.  
+
+
 
 A companion command is:   
 **java -cp C:\JavaSrc Jvakt.RptToJv -host 127.0.0.1 -port 1956 -type Active -id Jvakt -config C:\JavaSrc**      
