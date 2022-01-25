@@ -52,10 +52,10 @@ Update cron (the Linux scheduler)
 Be sure to do this logged on as jvakt go update your personal cron file.      
 Edit the cron text file and add the four lines:
 **crontab -e**     
-* * * * * /home/jvakt/Jvakt/basejobs.sh      
-* * * * * /home/jvakt/Jvakt/monjobs.sh      
+\* \* \* \* \* /home/jvakt/Jvakt/basejobs.sh      
+\* \* \* \* \* /home/jvakt/Jvakt/monjobs.sh      
 @reboot /home/jvakt/Jvakt/StartServer.sh      
-0 10 * * * /home/jvakt/Jvakt/Housekeeping.sh       
+0 10 \* \* \* /home/jvakt/Jvakt/Housekeeping.sh       
 
 **crontab -l**     
 
