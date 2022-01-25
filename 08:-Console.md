@@ -99,3 +99,9 @@ It's possible to trigger a cmd file when an error occur.  Enter the name in the 
 
 ![Plugin Field](https://user-images.githubusercontent.com/26957803/99083041-4026c600-25c5-11eb-9ea4-692f6e451dc9.png)
 
+### Statistics   
+
+Use **F10** in the Console-windows to start the StatisticsChartLauncher app.   
+Here you can make a selection of the statistical files collectd by the monitorin files.        
+Don't forget to enter **statsDir = "statitics mapp"** in the console.properties file to show the luncher where the stats files are.    
+
