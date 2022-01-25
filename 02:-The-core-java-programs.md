@@ -104,11 +104,11 @@ dbport = 5433
 jvhost = 127.0.0.1  
 jvport = 1956  
  The command to start the other apps, which runs in a completely separate process.    
-cmdHst = javaw -cp /Jvakt/Jvakt.jar Jvakt.consoleHst     
-cmdSts = javaw -cp /Jvakt/Jvakt.jar Jvakt.consoleSts     
-cmdStat = javaw -cp /Jvakt/Jvakt.jar Jvakt.StatisticsChartLauncher     
-cmdStats = javaw -cp /Jvakt/Jvakt.jar Jvakt.StatisticsChart     
-statsDir = c:/Jvakt/Stat     
+cmdHst = javaw -cp Jvakt.jar Jvakt.consoleHst     
+cmdSts = javaw -cp Jvakt.jar Jvakt.consoleSts     
+cmdStat = javaw -cp Jvakt.jar Jvakt.StatisticsChartLauncher     
+cmdStats = javaw -cp Jvakt.jar Jvakt.StatisticsChart     
+statsDir = //jvakthost/Stat     
 
 console.java uses also the three clases **consoleCR.java**, **consoleDM.java** and **consoleROW.java**.  
 
