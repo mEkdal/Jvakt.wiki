@@ -11,7 +11,8 @@
 
 -(You will by default get at "headless" java (no gui support) installation. If you want to use the console in the Linux PC be sure to install a full Java installation.)     
 
--Check Java is installed correctly:      
+-Check Java is installed correctly.      
+-The reponse should be something like below.       
 **java -version**    
 _openjdk version "1.8.0_312"_      
 _OpenJDK Runtime Environment (build 1.8.0_312-8u312-b07-0ubuntu1~21.10-b07)_      
