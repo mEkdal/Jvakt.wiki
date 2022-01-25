@@ -1,8 +1,8 @@
 # Jvakt in Linux (Ubuntu)
 
-Create a regular Linux (Ubuntu) .      
-Install PostreSQL, Java 8, Samba and cron.     
-Log in to Linux using the root user.      
+-Create a regular Linux (Ubuntu) .      
+-Install PostreSQL, Java 8, Samba and cron.     
+-Log in to Linux using the root user.      
     
 **sudo apt-get install postgresql**     
 **sudo apt-get install openjdk-8-jdk**     
