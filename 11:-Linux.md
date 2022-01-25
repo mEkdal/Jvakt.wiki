@@ -9,63 +9,64 @@
 **sudo apt-get install samba**     
 **sudo apt-get install cron**     
 
-(You will by default get at "headless" java (no gui support) installation. If you want to use the console in the Linux PC be sure to install a full Java installation.)     
+-(You will by default get at "headless" java (no gui support) installation. If you want to use the console in the Linux PC be sure to install a full Java installation.)     
 
-Check Java is installed correctly:      
+-Check Java is installed correctly:      
 **java -version**    
 openjdk version "1.8.0_312"      
 OpenJDK Runtime Environment (build 1.8.0_312-8u312-b07-0ubuntu1~21.10-b07)     
 OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)    
 
-Create the PostgreSQL objects. Read and follow the PostgreSQL Database chapter.      
+-Create the PostgreSQL objects. Read and follow the PostgreSQL Database chapter.      
 
-Create a jvakt user and assign a password.      
+-Create a jvakt user and assign a password.      
 **sudo useradd -m jvakt**      
 **sudo passwd username**     
 
-Log in to linux using the user jvakt.      
-Create a Jvakt directory and some sub directories you may need:      
+-Log in to linux using the user jvakt.      
+-Create a Jvakt directory and some sub directories you may need:      
 **mkdir Jvakt**   
 **cd Jvakt**   
 **mkdir Stat**   
 **mkdir Logs**   
 **mkdir Mail**     
 
-Log in to Linux using the root user.      
+-Log in to Linux using the root user.      
 
 **sudo nano /etc/samba/smb.conf**       
-Add to the bottom of the file:     
+-Add to the bottom of the file:     
 [jvStats]     
     comment = Jvakt statistics         
     path = /home/jvakt/Stat      
     read only = yes          
     browsable = yes     
-Save the text file (CTRL+x and Y).     
 
-Add a Samba password to the user jvakt.
+-Save the text file (CTRL+x and Y).     
+
+-Add a Samba password to the user jvakt.     
 **sudo smbpasswd -a jvakt**      
 
-Log into Linux using the user jvakt.      
+-Log into Linux using the user jvakt.      
 
-Download the Jvakt software into the Jvakt sub folder. Read the **Files chapter**.           
-The file Jvakt.jar is of cause essential but you will also need the *.sh files and the *.properties files.     
-Download the *.samples files and rename and edit the one you will use.      
+-Download the Jvakt software into the Jvakt sub folder. Read the **Files chapter**.           
+-The file Jvakt.jar is of cause essential but you will also need the *.sh files and the *.properties files.     
+-Download the *.samples files and rename and edit the one you will use.      
 
-Update the Jvakt.properties file with your unique data, users, passwords, hosts, ports and so on.       
-Do the same with .sh and .csv files.       
+-Update the Jvakt.properties file with your unique data, users, passwords, hosts, ports and so on.       
+-Do the same with .sh and .csv files.       
 
-Update cron (the Linux scheduler)       
+-Update cron (the Linux scheduler)       
 
-Be sure to do this logged on as jvakt go update your personal cron file.      
-Edit the cron text file and add the four lines:      
+-Be sure to do this logged on as jvakt go update your personal cron file.      
+-Edit the cron text file and add the four lines:      
 **crontab -e**     
 \* \* \* \* \* /home/jvakt/Jvakt/basejobs.sh      
 \* \* \* \* \* /home/jvakt/Jvakt/monjobs.sh      
 @reboot /home/jvakt/Jvakt/StartServer.sh      
 0 10 \* \* \* /home/jvakt/Jvakt/Housekeeping.sh       
 
-List the cron text file to check the lines are there:      
-**crontab -l**     
+-List the cron text file to check the lines are there:      
+**crontab -l**      
 
 
 
