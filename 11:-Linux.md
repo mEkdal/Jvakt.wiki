@@ -33,7 +33,7 @@ _OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)_
 **sudo passwd jvakt**     
 
 -Log in to linux using the user jvakt.      
--Create a Jvakt directory and some sub directories you may need:      
+-Create a Jvakt directory and some sub directories you might need:      
 **mkdir Jvakt**   
 **cd Jvakt**   
 **mkdir Stat**   
