@@ -131,13 +131,13 @@ dbport = 5432
 \# host name and port of Jvakt server process       
 jvhost = 127.0.0.1       
 jvport = 1956       
-\# The command to start related apps, which runs a a completely separate process.        
-cmdHst = javaw -cp console.jar Jvakt.consoleHst       
-cmdSts = javaw -cp console.jar Jvakt.consoleSts       
-cmdStat = javaw -cp /Jvakt/jvakt.jar Jvakt.StatisticsChartLauncher    
-cmdStats = javaw -cp /Jvakt/jvakt.jar Jvakt.StatisticsChart    
+\# The commands to start the history and status app, which runs in completely separate processes. (Note the front slashes! Don't use backslash.)   
+cmdHst = javaw -cp jvakt.jar Jvakt.consoleHst       
+cmdSts = javaw -cp jvakt.jar Jvakt.consoleSts       
+cmdStat = javaw -cp jvakt.jar Jvakt.StatisticsChartLauncher    
+cmdStats = javaw -cp jvakt.jar Jvakt.StatisticsChart    
 \# statsDir is optional. It will help other apps to easy find the folder of the statistical files.     
-statsDir = c:/Jvakt/Stat     
+statsDir = //ubuntu1/jvStats     
 
 ## csv files    
 
