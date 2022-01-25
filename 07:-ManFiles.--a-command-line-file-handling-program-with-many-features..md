@@ -5,14 +5,13 @@ The program ManFiles is a command line utility program with many features.
 The parameters and switches in ManFiles are:    
 
 **-parfile**  
-The name prefix of the parameter file (default is ManFiles). 
-The suffix must end with .par.
-In the default case, files named ManFiles01.par, ManFiles02.par and so on will be found.
-The files must reside in the current directory.
-NOTE: Used in a par file -sdir and -tdir can contain maximum one blank in the string.
-NOTE: Used in a par file no single or dubble quotes are allowed anyware in the file.  
+The name prefix of the parameter file (default is ManFiles).     
+The file must end with **.par**     
+In the default case, files named ManFiles01.par, ManFiles02.par and so on will be found.     
+The files must reside in the current directory.    
+NOTE: Used in a par file -sdir and -tdir can contain maximum one blank in the string.     
+NOTE: Used in a par file no single or double quotes are allowed anywhere in the file.     
 NOTE: Spaces can be substituted with a ? if more than one space are needed.     
-NOTE: No single or dubble quotes are allowed anyware in the file.     
 **-sdir**  
 The name of the source directory, like "-sdir c:\source"  
 **-tdir**  
