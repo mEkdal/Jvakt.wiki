@@ -30,7 +30,7 @@ _OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)_
 
 -Create a jvakt user and assign a password.      
 **sudo useradd -m jvakt**      
-**sudo passwd username**     
+**sudo passwd jvakt**     
 
 -Log in to linux using the user jvakt.      
 -Create a Jvakt directory and some sub directories you may need:      
