@@ -11,6 +11,8 @@ In the default case, files named ManFiles01.par, ManFiles02.par and so on will b
 The files must reside in the current directory.
 NOTE: Used in a par file -sdir and -tdir can contain maximum one blank in the string.
 NOTE: Used in a par file no single or dubble quotes are allowed anyware in the file.  
+NOTE: Spaces can be substituted with a ? if more than one space are needed.     
+NOTE: No single or dubble quotes are allowed anyware in the file.     
 **-sdir**  
 The name of the source directory, like "-sdir c:\source"  
 **-tdir**  
