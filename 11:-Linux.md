@@ -11,6 +11,12 @@ Log in to Linux using the root user.
 
 (You will by default get at "headless" java (no gui support) installation. If you want to use the console in the Linux PC be sure to install a full Java installation.)     
 
+Check Java is installed correctly:      
+**java -version**    
+openjdk version "1.8.0_312"      
+OpenJDK Runtime Environment (build 1.8.0_312-8u312-b07-0ubuntu1~21.10-b07)     
+OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)    
+
 Create the PostgreSQL objects. Read and follow the PostgreSQL Database chapter.      
 
 Create a jvakt user and assign a password.      
