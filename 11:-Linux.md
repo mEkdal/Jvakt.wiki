@@ -9,7 +9,7 @@
 **sudo apt-get install samba**     
 **sudo apt-get install cron**     
 
--You will likley by default get at "headless" java (no gui support) installation.     
+-You will likley by default get a "headless" java (no gui support) installation.     
 -If you want to use the console in the Linux PC be sure to install a full Java installation.     
 
 -Check Java is installed correctly.      
