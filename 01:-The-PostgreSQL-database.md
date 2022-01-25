@@ -3,6 +3,8 @@ The database used is PostgreSQL.
 Tested versions
 PostgreSQL v9.6.x   
 
+The **pgAdmin** app works fine to administer PostgreSQL.     
+
 ## Change pg_hba.conf in the data directory to allow connections from external PC (example)     
 ¤IPv4 local connections:      
 ¤host   all             all             **127.0.0.1/32**            scram-sha-256       
