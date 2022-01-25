@@ -25,7 +25,8 @@ _openjdk version "1.8.0_312"_
 _OpenJDK Runtime Environment (build 1.8.0_312-8u312-b07-0ubuntu1~21.10-b07)_      
 _OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)_        
 
--Create the PostgreSQL objects. Read and follow the PostgreSQL Database chapter.      
+-Create the PostgreSQL objects.     
+-Read and follow the PostgreSQL Database chapter.      
 
 -Create a jvakt user and assign a password.      
 **sudo useradd -m jvakt**      
