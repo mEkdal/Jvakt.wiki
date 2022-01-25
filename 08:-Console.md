@@ -24,8 +24,12 @@ dbport = 5432
 jvhost = jvaktserver.domain.com  
 jvport = 1956  
 \# The commands to start the history ans status app, which runs in completely separate processes.  
-cmdHst = javaw -cp console.jar Jvakt.consoleHst  
-cmdSts = javaw -cp console.jar Jvakt.consoleSts  
+cmdHst = javaw -cp jvakt.jar Jvakt.consoleHst  
+cmdSts = javaw -cp jvakt.jar Jvakt.consoleSts  
+cmdStat = javaw -cp jvakt.jar Jvakt.StatisticsChartLauncher
+cmdStats = javaw -cp Jvakt.jar Jvakt.StatisticsChart
+statsDir = //ubuntu1/jvStats
+
 
 ![GUI](https://user-images.githubusercontent.com/26957803/99075126-4020c900-25b9-11eb-8fe5-349129691833.png)  
 
