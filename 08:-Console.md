@@ -23,7 +23,7 @@ dbport = 5432
 \# host name and port of Jvakt server process  
 jvhost = jvaktserver.domain.com  
 jvport = 1956  
-\# The commands to start the history ans status app, which runs in completely separate processes. (Note the front slash! Don't use backslash.)        
+\# The commands to start the history and status app, which runs in completely separate processes. (Note the front slash! Don't use backslash.)        
 cmdHst = javaw -cp jvakt.jar Jvakt.consoleHst  
 cmdSts = javaw -cp jvakt.jar Jvakt.consoleSts  
 cmdStat = javaw -cp jvakt.jar Jvakt.StatisticsChartLauncher      
