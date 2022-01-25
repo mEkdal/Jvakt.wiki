@@ -10,7 +10,13 @@
 **sudo apt-get install cron**     
 
 -You will likley by default get a "headless" java (no gui support) installation.     
--If you want to use the console in the Linux PC be sure to install a full Java installation.     
+-If you want to use the console in the Linux PC be sure to install a full Java installation.    
+
+-Uninstall the unwanted Java versions like this.      
+-Check what is installed.     
+**sudo dpkg --list | grep -i jdk**      
+-Remove unwanted versions.       
+**sudo apt-get remove openjdk-11-jre**      
 
 -Check Java is installed correctly.      
 -The reponse should be something like below.       
