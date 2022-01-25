@@ -44,20 +44,22 @@ Download the Jvakt software into the Jvakt sub folder. Read the **Files chapter*
 The file Jvakt.jar is of cause essential but you will also need the *.sh files and the *.properties files.     
 Download the *.samples files and rename and edit the one you will use.      
 
-Update the Jvakt.properties file with your unique data, users, passwords, hosts and so on.       
+Update the Jvakt.properties file with your unique data, users, passwords, hosts, ports and so on.       
 Do the same with .sh and .csv files.       
 
 Update cron (the Linux scheduler)       
 
 Be sure to do this logged on as jvakt go update your personal cron file.      
-Edit the cron text file and add the four lines:
+Edit the cron text file and add the four lines:      
 **crontab -e**     
 \* \* \* \* \* /home/jvakt/Jvakt/basejobs.sh      
 \* \* \* \* \* /home/jvakt/Jvakt/monjobs.sh      
 @reboot /home/jvakt/Jvakt/StartServer.sh      
 0 10 \* \* \* /home/jvakt/Jvakt/Housekeeping.sh       
 
+List the cron text file to check the lines are there:      
 **crontab -l**     
+
 
 
 
