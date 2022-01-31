@@ -12,6 +12,15 @@ Sample startup scripts (win):
 @rem - Jvakt.server receives all reports from all agents amd monitors and updates the database.        
 **C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log**
 
+Sample startup scripts (Linux):         
+**StartServer.sh (should be started by the cron scheduler when the server starts.)**          
+#!/usr/bin/bash    
+# @reboot /home/jvakt/Jvakt/StartServer.sh    (cron)     
+# Send the activate_dly.sh script to the background. It will activate Jvakt.Server which starts in dormant mode by default.    
+/home/jvakt/Jvakt/activate_dly.sh &     
+#  Start Jvakt.Server which receive reports from agents and monitors and update the database.     
+java -cp /home/jvakt/Jvakt/Jvakt.jar Jvakt.Server -log -config /home/jvakt/Jvakt >> /home/jvakt/Jvakt/Logs/Server.log  2> /home/jvakt/Jvakt/Logs/ServerE.log     
+
 **Activate_dly.cmd:**          
 @rem This script is started from StartServer.cmd.        
 @rem Aktivates the Jvakt.Server after 15 minutes       
