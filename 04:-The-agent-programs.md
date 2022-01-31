@@ -67,9 +67,9 @@ The parameters and their meaning are:
 ### Example 1  
 This example checks log file without changing them in any way. 
 It creates a “position” (-psav) file to know where the log file ended. 
-The next time ChekLogs continues from where it ended.  
-The “srch” file contains ORA- to react to all strings starting with ORA-.  
-The “okay” file contains ORA-01013 and some more to make these specific strings acceptable..  
+The next time CheckLogs continues from where it ended.  
+The “srch” file contains ORA- (or E;ORA- in the csv file) to react to all strings starting with ORA-.  
+The “okay” file contains ORA-01013 (or O;ORA-01013 in the csv file) and some more to make these specific strings acceptable..  
 java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA  
 
 ### Example 2  
@@ -77,8 +77,8 @@ This example scans files ending with AftgSndFtp.log created by FTP.
 The status is sent to the Jvakt server. 
 It also checks the ERRORLEVEL variable and sends an email depending of the result.  
 When the log file is scanned it will be renamed (-ren) in order for it not to read it the next time.  
-The “srch” file contains a number of string known to appear if the FTP transfer fails.  
-The “must” file contains “Upload successful”. 
+The “srch” file contains a number of strings (or E;error in the csv file) known to appear if the FTP transfer fails.  
+The “must” file contains “Upload successful” (or M;Upload successful in the csv file). 
 If missing in the log file an error is sent to Jvakt and ERRORLEVEL is increased by 1.  
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos AftgSndFtp.log -suf .log -id SEND_FTP_CheckLogs  
 set RC=%ERRORLEVEL%  
