@@ -52,11 +52,12 @@ It might need the **jVakt.properties** file containing jvphost and jvport.
 The environmental variable Errorlevel is set to the number of errors found, else 0.    
 
 The parameters and their meaning are:   
-**-dir** = The name of the directory to scan for log files, like **-dir c:\Temp\**  
-**-suf** = The suffix of the log files you want to include in the scan, like **-suf .log**  
-**-pos** = Text that must be contained in the log file names, like **-pos glassfish**  
-**-id**  = Used as identifier in the Jvakt monitoring system. Optional.  
-**-psav** = A switch that saves the position of the scanned file until next scan. No rename of the logfile is made.  
+**-dir** = The name of the directory to scan for log files, like **-dir c:\Temp\**   
+**-suf** = The suffix of the log files you want to include in the scan, like **-suf .log**.  (optional)         
+**-pos** = Text that must be contained in the log file names, like **-pos glassfish** (optional)       
+**-id**  = Used as identifier in the Jvakt monitoring system. (optional).   
+**-csav** = Saves the position of the scanned fil in the -config directory. Optional.   
+**-psav** = Saves the position of the scanned fil in the logfiles directory. Optional.  
 **-ren** = A switch that makes the scanned file be renamed instead of saving position.    
 **-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
 **-jvtype** = The type of the Jvakt report. Optional.  The default is **R**. Optional.    
