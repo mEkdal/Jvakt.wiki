@@ -14,11 +14,11 @@ Sample startup scripts (win):
 
 Sample startup scripts (Linux):         
 **StartServer.sh (should be started by the cron scheduler when the server starts.)**          
-#!/usr/bin/bash    
-# @reboot /home/jvakt/Jvakt/StartServer.sh    (cron)     
-# Send the activate_dly.sh script to the background. It will activate Jvakt.Server which starts in dormant mode by default.    
+\#!/usr/bin/bash    
+\# @reboot /home/jvakt/Jvakt/StartServer.sh    (cron)     
+\# Send the activate_dly.sh script to the background. It will activate Jvakt.Server which starts in dormant mode by default.    
 /home/jvakt/Jvakt/activate_dly.sh &     
-#  Start Jvakt.Server which receive reports from agents and monitors and update the database.     
+\#  Start Jvakt.Server which receive reports from agents and monitors and update the database.     
 java -cp /home/jvakt/Jvakt/Jvakt.jar Jvakt.Server -log -config /home/jvakt/Jvakt >> /home/jvakt/Jvakt/Logs/Server.log  2> /home/jvakt/Jvakt/Logs/ServerE.log     
 
 **Activate_dly.cmd:**          
