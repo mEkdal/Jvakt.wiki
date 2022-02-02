@@ -108,7 +108,7 @@ E;ERROR
 E;WARNING    
 O;WARNING&stopping nxlog service         
 
-**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\\\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
+**java -cp Jvakt.jar Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\\\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
 
 ### Example 2. Used with no end log files (older solution)       
 Used with ever growing logs, i.e. Syslog server logs, DB logs, app server logs and so on.
@@ -120,7 +120,7 @@ The rules for the search is entered in the .must and .srch files. (This deprecat
 The “srch” file contains ORA- (or **E;ORA-** in the csv file) to react to all strings starting with ORA-.  
 The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and some more to make these specific strings acceptable.  
 
-**java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA**    
+**java -cp Jvakt.jar Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA**    
 
 ### Example 3  
 This example scans files ending with AftgSndFtp.log created by FTP. 
@@ -139,7 +139,7 @@ if %RC% GEQ 1 ( "send FAIL mail" )
 This example scans a FTP server logs. 
 The status is sent to the Jvakt server. 
 The “srch” file contains “key check failure” to be aware of if the host key of the remote host was changed.  
-java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype R -psav -dir C:\CoreFTPServer\Log\ -suf .log -id CoreFTPServer_CheckLogs  
+java -cp Jvakt.jar Jvakt.CheckLogs -jvakt -jvtype R -psav -dir C:\CoreFTPServer\Log\ -suf .log -id CoreFTPServer_CheckLogs  
 
 
 ## CheckDiskSpace  
@@ -174,4 +174,4 @@ Using a -in parameter like "-in SAP" will check that all services where the stri
 No matter if it is "Delayed Start" or "Trigger Start".    
 The Windows tool **SC.exe** is used to find the status.      
 
-
+**java -cp C:\Jvakt\Jvakt.jar Jvakt.monWinServices -run -config c:\Jvakt -id MickePC -in PostgreSQL**     
