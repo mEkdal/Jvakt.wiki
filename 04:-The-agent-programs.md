@@ -108,7 +108,7 @@ E;ERROR
 E;WARNING    
 O;WARNING&stopping nxlog service         
 
-**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
+**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\\\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
 
 ### Example 2. Used with no end log files (older solution)       
 Used with ever growing logs, i.e. Syslog server logs, DB logs, app server logs and so on.
