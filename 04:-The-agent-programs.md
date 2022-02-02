@@ -95,7 +95,7 @@ The parameters and their meaning are:
 **-config** = The directory where to find the setup files. Like **-config c:\Temp**. Default is current directory. Optional.    
 **-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...    
 
-### Example 1. Used with no end log files       
+### Example 1. Used with no end log files (newer solution)       
 Used with ever growing logs, i.e. DB logs, app server logs and so on.      
 This example checks log file without changing them in any way, you need only read/only access.   
 It creates “position” files in the **-config** directory in order to know where the log file ended.   
@@ -109,7 +109,7 @@ O;ORA-00054
 
 **java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\jvLogs -dir c:\DBlogs\ -suf .log -id OraSystemA**  
 
-### Example 2. Used with no end log files       
+### Example 2. Used with no end log files (older solution)       
 Used with ever growing logs, i.e. DB logs, app server logs and so on.
 This example checks log file without changing them in any way.  
 It creates “position” files in the **-dir** directory in order to know where the log file ended.  
