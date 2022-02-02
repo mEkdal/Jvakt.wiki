@@ -110,7 +110,7 @@ O;ORA-00054
 **java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
 
 ### Example 2. Used with no end log files (older solution)       
-Used with ever growing logs, i.e. DB logs, app server logs and so on.
+Used with ever growing logs, i.e. Syslog server logs, DB logs, app server logs and so on.
 This example checks log file without changing them in any way.  
 It creates “position” files in the **-dir** directory in order to know where the log file ended.  
 The next time CheckLogs continues from where it ended the last time.   
