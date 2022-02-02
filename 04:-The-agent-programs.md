@@ -77,7 +77,7 @@ E;FTP port did not open
 E;Script: Failed     
 E;The network path was not found     
 M;Upload successful      
-_--- end file example ---      _     
+_--- end file example ---_      
 
 It might need the **jVakt.properties** file containing jvphost and jvport.  
 The environmental variable Errorlevel is set to the number of errors found, else 0.    
@@ -102,8 +102,8 @@ It creates a “position” (-csav or -psav) file to know where the log file end
 The next time CheckLogs continues from where it ended the last time.   
 
 The rules for the search is entered either in the .csv file or the old .must and .srch files.    
-The “srch” file contains ORA- (or E;ORA- in the csv file) to react to all strings starting with ORA-.  
-The “okay” file contains ORA-01013 (or O;ORA-01013 in the csv file) and some more to make these specific strings acceptable..  
+The “srch” file contains ORA- (or **E;ORA-** in the csv file) to react to all strings starting with ORA-.  
+The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and some more to make these specific strings acceptable..  
 java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA  
 
 ### Example 2  
