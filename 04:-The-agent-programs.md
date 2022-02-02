@@ -96,9 +96,9 @@ The parameters and their meaning are:
 **-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...    
 
 ### Example 1. Used with no end log files       
-Used with ever growing logs, i.e. DB logs, app server logs and so on.
-This example checks log file without changing them in any way, you need only read/only access. 
-It creates a “position” file in the **-config** directory in order to know where the log file ended.   
+Used with ever growing logs, i.e. DB logs, app server logs and so on.      
+This example checks log file without changing them in any way, you need only read/only access.   
+It creates “position” files in the **-config** directory in order to know where the log file ended.   
 It expect to find the .csv files ant the Jvakt.properties file in the **-config** directory.     
 The next time CheckLogs continues from where it ended the last time.   
 
@@ -107,19 +107,19 @@ The .csv file could look like this:
 E;ORA-    
 O;ORA-00054    
 
-**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config -dir c:\logs\ -suf .log -id OraSystemA**  
+**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\jvLogs -dir c:\DBlogs\ -suf .log -id OraSystemA**  
 
 ### Example 2. Used with no end log files       
 Used with ever growing logs, i.e. DB logs, app server logs and so on.
-This example checks log file without changing them in any way. 
-It creates a “position” (-csav or -psav) file to know where the log file ended.  
-(-csav maintains a "position" file in the -config directory -psav maintains a "position" file in the -log directory)     
+This example checks log file without changing them in any way.  
+It creates “position” files in the **-dir** directory in order to know where the log file ended.  
 The next time CheckLogs continues from where it ended the last time.   
 
-The rules for the search is entered either in the .csv file or the old .must and .srch files.    
+The rules for the search is entered in the .must and .srch files. (This deprecated, it can be replaced by the .csv file.)    
 The “srch” file contains ORA- (or **E;ORA-** in the csv file) to react to all strings starting with ORA-.  
-The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and some more to make these specific strings acceptable..  
-java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA  
+The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and some more to make these specific strings acceptable.  
+
+**java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA**    
 
 ### Example 3  
 This example scans files ending with AftgSndFtp.log created by FTP. 
