@@ -104,8 +104,9 @@ The next time CheckLogs continues from where it ended the last time.
 
 The rules for the search is entered in the .csv file.    
 The .csv file could look like this:    
-E;ORA-    
-O;ORA-00054    
+E;ERROR    
+E;WARNING    
+O;WARNING&stopping nxlog service         
 
 **java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
 
