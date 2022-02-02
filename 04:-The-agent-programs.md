@@ -43,10 +43,40 @@ _-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_
 ## CheckLogs.java
 CheckLogs is used to check text file based logs of different types.
 It can be executed from the command line.   
-It expects three text files to be present, **CheckLogs.srch**, **CheckLogs.okay** and **CheckLogs.must**.   
+
+(Deprecated)    
+ It expects three text files to be present, **CheckLogs.srch**, **CheckLogs.okay** and **CheckLogs.must**.   
 **CheckLogs.srch** must contain error strings to search for. e.g. **ORA-**  
 **CheckLogs.okay** Can be empty. Strings considered okay even when triggered by the CheckLogs.srch file. e.g. **ORA-01013**   
-**CheckLogs.must** Can be empty. Can contain strings that must be present. e.g. **Successfull transfer**   
+**CheckLogs.must** Can be empty. Can contain strings that must be present. e.g. **Successfull transfer**    
+(Deprecated)    
+
+It expects one .csv file to be present, like **CheckLogs01.csv.    
+_--- start file example ---_     
+# rows starting E; are strings to search for. At least one is neccesary to raise an error.     
+# rows starting O; are strings that can turn off th error found in a row. Optional.     
+# rows starting M; are strings must be found in the logfile, else an error is raised. Optional.    
+E;Error     
+E;warning     
+E;critical     
+E;ORA-    
+O;ORA-00054    
+E;Disconnected: Unable to authenticate    
+E;Connection failed.     
+E;Server unexpectedly closed network connection      
+E;Server refused public-key signature despite accepting key     
+E; 550     
+E;The system cannot find the file specified       
+E;Password authentication failed     
+E;Access denied     
+E;Failed to connect to     
+E;FTP port did not open      
+E;Script: Failed     
+E;The network path was not found     
+M;Upload successful      
+_--- end file example ---      _     
+
+
 
 It might need the **jVakt.properties** file containing jvphost and jvport.  
 The environmental variable Errorlevel is set to the number of errors found, else 0.    
