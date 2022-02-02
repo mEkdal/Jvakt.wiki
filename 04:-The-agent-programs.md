@@ -139,7 +139,8 @@ if %RC% GEQ 1 ( "send FAIL mail" )
 This example scans a FTP server logs. 
 The status is sent to the Jvakt server. 
 The “srch” file contains “key check failure” to be aware of if the host key of the remote host was changed.  
-java -cp Jvakt.jar Jvakt.CheckLogs -jvakt -jvtype R -psav -dir C:\CoreFTPServer\Log\ -suf .log -id CoreFTPServer_CheckLogs  
+
+**java -cp Jvakt.jar Jvakt.CheckLogs -jvakt -jvtype R -psav -dir C:\CoreFTPServer\Log\ -suf .log -id CoreFTPServer_CheckLogs**   
 
 
 ## CheckDiskSpace  
@@ -155,6 +156,11 @@ On every -drv there has to be three values.
 First the drive letter (C:), 
 second the minimum percentage allowed (%) 
 and last the minimum allowed disk space (GB).     
+
+Automatically found drives are checked against the default values 10 % and 10 GB   
+Returncode is 0 when OK else 12.  
+
+**java -cp C:\Jvakt\Jvakt.jar Jvakt.CheckDiskSpace -jvakt -id MickesPC -config C:\Jvakt -drv C: 20 20**    
 
 ## monWinServices  
 monWinServices is used to monitor the Services of a Windows server.   
