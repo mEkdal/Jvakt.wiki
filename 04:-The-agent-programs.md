@@ -66,8 +66,11 @@ The parameters and their meaning are:
 
 ### Example 1  
 This example checks log file without changing them in any way. 
-It creates a “position” (-psav) file to know where the log file ended. 
-The next time CheckLogs continues from where it ended.  
+It creates a “position” (-csav or -psav) file to know where the log file ended.  
+(-csav maintains a "position" file in the -config directory -psav maintains a "position" file in the -log directory)     
+The next time CheckLogs continues from where it ended the last time.   
+
+The rules for the search is entered either in the .csv file or the old .must and .srch files.    
 The “srch” file contains ORA- (or E;ORA- in the csv file) to react to all strings starting with ORA-.  
 The “okay” file contains ORA-01013 (or O;ORA-01013 in the csv file) and some more to make these specific strings acceptable..  
 java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA  
