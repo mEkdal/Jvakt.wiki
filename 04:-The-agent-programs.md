@@ -95,7 +95,22 @@ The parameters and their meaning are:
 **-config** = The directory where to find the setup files. Like **-config c:\Temp**. Default is current directory. Optional.    
 **-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...    
 
-### Example 1  
+### Example 1. Used with no end log files       
+Used with ever growing logs, i.e. DB logs, app server logs and so on.
+This example checks log file without changing them in any way, you need only read/only access. 
+It creates a “position” file in the **-config** directory in order to know where the log file ended.   
+It expect to find the .csv files ant the Jvakt.properties file in the **-config** directory.     
+The next time CheckLogs continues from where it ended the last time.   
+
+The rules for the search is entered in the .csv file.    
+The .csv file could look like this:    
+E;ORA-    
+O;ORA-00054    
+
+**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config -dir c:\logs\ -suf .log -id OraSystemA**  
+
+### Example 2. Used with no end log files       
+Used with ever growing logs, i.e. DB logs, app server logs and so on.
 This example checks log file without changing them in any way. 
 It creates a “position” (-csav or -psav) file to know where the log file ended.  
 (-csav maintains a "position" file in the -config directory -psav maintains a "position" file in the -log directory)     
@@ -106,7 +121,7 @@ The “srch” file contains ORA- (or **E;ORA-** in the csv file) to react to al
 The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and some more to make these specific strings acceptable..  
 java -cp C:\JavaSrc Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA  
 
-### Example 2  
+### Example 3  
 This example scans files ending with AftgSndFtp.log created by FTP. 
 The status is sent to the Jvakt server. 
 It also checks the ERRORLEVEL variable and sends an email depending of the result.  
@@ -119,11 +134,12 @@ set RC=%ERRORLEVEL%
 if %RC% EQU 0 ( "send OK mail" )  
 if %RC% GEQ 1 ( "send FAIL mail" )  
 
-### Example 3
+### Example 4
 This example scans a FTP server logs. 
 The status is sent to the Jvakt server. 
 The “srch” file contains “key check failure” to be aware of if the host key of the remote host was changed.  
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype R -psav -dir C:\CoreFTPServer\Log\ -suf .log -id CoreFTPServer_CheckLogs  
+
 
 ## CheckDiskSpace  
 CheckDiskSpace is used to the remaining space in the disk drives.   
