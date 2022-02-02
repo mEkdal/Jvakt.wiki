@@ -107,7 +107,7 @@ The .csv file could look like this:
 E;ORA-    
 O;ORA-00054    
 
-**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\jvLogs -dir c:\DBlogs\ -suf .log -id OraSystemA**  
+**java -cp C:\JavaSrc Jvakt.CheckLogs -csav -config C:\Jvakt\CheckLogs\nxLogs -dir \\win1\nxlog-Syslog_data -suf .log -id nxlogSyslogSvr**  
 
 ### Example 2. Used with no end log files (older solution)       
 Used with ever growing logs, i.e. DB logs, app server logs and so on.
