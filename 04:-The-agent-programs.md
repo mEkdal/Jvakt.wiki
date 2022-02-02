@@ -31,7 +31,7 @@ or
 
 _-host    - The host of the Jvakt server. The default is 127.0.0.1_  
 _-port    - The Jvakt server port. The default is 1956_  
-_-id      - The key of the monitoring set_     
+_-id      - The Jvakt id key of the monitoring set_     
 _-ok      -> short for -sts OK_  
 _-err     -> short for -sts ERR_  
 _-info    -> short for -sts INFO_  
@@ -39,6 +39,7 @@ _-sts     - default is OK (or rather use -ok, -err or -info)_
 _-body    - Any descriptive text_  
 _-prio    - default is 30_     
 _-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_     
+
 
 ## CheckLogs.java
 CheckLogs is used to check text file based logs of different types.
@@ -53,9 +54,11 @@ It can be executed from the command line.
 
 It expects one .csv file to be present, like **CheckLogs01.csv.    
 _--- start file example ---_     
-# rows starting E; are strings to search for. At least one is neccesary to raise an error.     
-# rows starting O; are strings that can turn off th error found in a row. Optional.     
-# rows starting M; are strings must be found in the logfile, else an error is raised. Optional.    
+\# rows starting E; are strings to search for. At least one is neccesary to raise an error.     
+\# rows starting O; are strings that can turn off th error found in a row. Optional.     
+\# rows starting M; are strings must be found in the logfile, else an error is raised. Optional.    
+\# the searchstring can be divided by a ampersand (&) to contain several search strings.
+\# E.g. O;Error not found&ftpuserxx
 E;Error     
 E;warning     
 E;critical     
@@ -75,8 +78,6 @@ E;Script: Failed
 E;The network path was not found     
 M;Upload successful      
 _--- end file example ---      _     
-
-
 
 It might need the **jVakt.properties** file containing jvphost and jvport.  
 The environmental variable Errorlevel is set to the number of errors found, else 0.    
