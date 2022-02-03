@@ -41,8 +41,7 @@ _-prio    - default is 30_
 _-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_     
 
 
-## CheckLogs.java
-CheckLogs is used to check text file based logs of different types.
+## CheckLogs is used to check text file based logs of different types.      
 It can be executed from the command line.   
 
 (Deprecated)    
@@ -54,10 +53,10 @@ It can be executed from the command line.
 
 It expects one .csv file to be present, like **CheckLogs01.csv.    
 _--- start file example ---_     
-\# rows starting E; are strings to search for. At least one is neccesary to raise an error.     
-\# rows starting O; are strings that can turn off th error found in a row. Optional.     
-\# rows starting M; are strings must be found in the logfile, else an error is raised. Optional.    
-\# the searchstring can be divided by a ampersand (&) to contain several search strings.
+\# rows starting E; are strings to search for. At least one is necessary to raise an error.     
+\# rows starting O; are strings that can turn off the error found in a row. Optional.     
+\# rows starting M; are strings must be found in the log-file, else an error is raised. Optional.    
+\# the search string can be divided by a ampersand (&) to contain several search strings.
 \# E.g. O;Error not found&ftpuserxx
 E;Error     
 E;warning     
@@ -79,16 +78,16 @@ E;The network path was not found
 M;Upload successful      
 _--- end file example ---_      
 
-It might need the **jVakt.properties** file containing jvphost and jvport.  
-The environmental variable Errorlevel is set to the number of errors found, else 0.    
+It might need the **jVakt.properties** file containing jvhost and jvport.  
+The environmental variable Error-level is set to the number of errors found, else 0.    
 
 The parameters and their meaning are:   
 **-dir** = The name of the directory to scan for log files, like **-dir c:\Temp**   
 **-suf** = The suffix of the log files you want to include in the scan, like **-suf .log**.  (optional)         
 **-pos** = Text that must be contained in the log file names, like **-pos glassfish** (optional)       
 **-id**  = Used as identifier in the Jvakt monitoring system. (optional).   
-**-csav** = Saves the position of the scanned fil in the -config directory. Optional.   
-**-psav** = Saves the position of the scanned fil in the logfiles directory. Optional.  
+**-csav** = Saves the position of the scanned file in the -config directory. Optional.   
+**-psav** = Saves the position of the scanned file in the log-files directory. Optional.  
 **-ren** = A switch that makes the scanned file be renamed instead of saving position.    
 **-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
 **-jvtype** = The type of the Jvakt report. Optional.  The default is **R**. Optional.    
@@ -122,7 +121,7 @@ The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and 
 
 **java -cp Jvakt.jar Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA**    
 
-### Example 3  
+### Example 3 Used with "logical end" log-files (e.g. FTP transfter, backup jobs...)     
 This example scans files ending with AftgSndFtp.log created by FTP. 
 The status is sent to the Jvakt server. 
 It also checks the ERRORLEVEL variable and sends an email depending of the result.  
@@ -130,10 +129,11 @@ When the log file is scanned it will be renamed (-ren) in order for it not to re
 The “srch” file contains a number of strings (or E;error in the csv file) known to appear if the FTP transfer fails.  
 The “must” file contains “Upload successful” (or M;Upload successful in the csv file). 
 If missing in the log file an error is sent to Jvakt and ERRORLEVEL is increased by 1.  
-java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos AftgSndFtp.log -suf .log -id SEND_FTP_CheckLogs  
+
+**java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos AftgSndFtp.log -suf .log -id SEND_FTP_CheckLogs**   
 set RC=%ERRORLEVEL%  
 if %RC% EQU 0 ( "send OK mail" )  
-if %RC% GEQ 1 ( "send FAIL mail" )  
+if %RC% GEQ 1 ( "send FAIL mail" )    
 
 ### Example 4
 This example scans a FTP server logs. 
