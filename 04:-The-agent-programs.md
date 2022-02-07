@@ -63,7 +63,7 @@ E;warning
 E;critical     
 E;ORA-    
 O;ORA-00054    
-E;Disconnected: Unable to authenticate    
+E;Disconnected&Unable to authenticate    
 E;Connection failed.     
 E;Server unexpectedly closed network connection      
 E;Server refused public-key signature despite accepting key     
@@ -73,7 +73,7 @@ E;Password authentication failed
 E;Access denied     
 E;Failed to connect to     
 E;FTP port did not open      
-E;Script: Failed     
+E;Script&Failed     
 E;The network path was not found     
 M;Upload successful      
 _--- end file example ---_      
