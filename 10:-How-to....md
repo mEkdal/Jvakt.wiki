@@ -28,15 +28,24 @@ Returncode is 0 when OK else 12.
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype S -ren -dir C:\Logs\ -pos FtpSnd.log -suf .log -id SEND_FTP_CheckLogs    
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
+O;No Error(s)&completed
 M;Successful transfer     
 _End of file_        
 
-### How to check a log file that constantly grows      
-@rem *** Checking a log file read-only and saving the position until next check ***      
+### How to check a log file that constantly grows (old)      
+@rem *** Checking a read-only log file and saving the position in the -dir folder until next check ***      
 java.exe -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -psav -suf .log -dir D:\glassfish\logs\ -pos server.log -id ChkLogs_glassfish      
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
-O;Error 324   
+O;Error&324   
+_End of file_        
+
+### How to check many log files that constantly grows (new)      
+@rem *** Checking many log files in a read-only -dir folder and saving the position in the -config folder until next check ***      
+java.exe -cp Jvakt.jar Jvakt.CheckLogs -csav -dir \\win1\nxlog-Syslog_data -suf .log -jvakt -id nxlog-Syslog       
+_Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
+E;Error      
+O;Error&324   
 _End of file_        
 
 ## How to check Hyper-V.        
