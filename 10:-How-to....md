@@ -45,6 +45,7 @@ _End of file_
 java.exe -cp Jvakt.jar Jvakt.CheckLogs -csav -dir \\win1\nxlog-Syslog_data -suf .log -jvakt -id nxlog-Syslog       
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
 E;Error      
+E;<88>
 O;Error&324   
 _End of file_        
 
