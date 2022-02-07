@@ -45,7 +45,7 @@ _-type    - R=repetetive S=scheduled T=regular(no timeout) I=immediate D=delete_
 It can be executed from the command line.   
 
 It expects at least one .csv file to be present in the -config folder or the current folder, like **CheckLogs01.csv**.    
-If the -jakt switch is used one .properties file to be present to identify the host and port of the Jvakt server.    
+If the -jakt switch is used one **Jvakt.properties** file must be present to identify the host and port of the Jvakt server.    
 
 (Deprecated)    
  It expects three text files to be present, **CheckLogs.srch**, **CheckLogs.okay** and **CheckLogs.must**.   
