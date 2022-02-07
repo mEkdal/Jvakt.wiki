@@ -54,7 +54,7 @@ If the -jakt switch is used one **Jvakt.properties** file must be present to ide
 **CheckLogs.must** Can be empty. Can contain strings that must be present. e.g. **Successfull transfer**    
 (Deprecated)    
 
-_--- start file example ---_     
+_--- start csv file example ---_     
 \# rows starting E; are strings to search for. At least one is necessary to raise an error.     
 \# rows starting O; are strings that can turn off the error found in a row. Optional.     
 \# rows starting M; are strings must be found in the log-file, else an error is raised. Optional.    
