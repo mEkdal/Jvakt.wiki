@@ -104,6 +104,7 @@ The next time CheckLogs continues from where it ended the last time.
 The rules for the search is entered in the .csv file.    
 The .csv file could look like this:    
 E;ERROR    
+E;<88>
 E;WARNING    
 O;WARNING&stopping nxlog service         
 
