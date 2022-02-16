@@ -57,8 +57,11 @@ You will find **jt400.jar** inside the downloaded zip file.
 
 ### jfreechart.jar
 The homepage of the JFreeChart is here:  https://www.jfree.org/jfreechart/      
-Donload of the binary jar can be made from here: https://jar-download.com/artifacts/org.jfree/jfreechart     
+Download of the binary jar can be made from here: https://jar-download.com/artifacts/org.jfree/jfreechart     
 
+### commons-codec.jar
+The homepage of the Apache Commons Codec is here:  https://commons.apache.org/proper/commons-codec/      
+Download of the binary jar can be made from here: https://commons.apache.org/proper/commons-codec/download_codec.cgi     
 
 ## Properties files   
 
