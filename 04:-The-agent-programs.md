@@ -94,7 +94,8 @@ The parameters and their meaning are:
 **-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
 **-jvtype** = The type of the Jvakt report. Optional.  The default is **R**. Optional.    
 **-config** = The directory where to find the setup files. Like **-config c:\Temp**. Default is current directory. Optional.    
-**-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...    
+**-charset** = Default is UTF8. It could be UTF-16, UTF-32, ASCII, ISO8859_1...     
+The program will usually detect UTF-16 and UTF8 so don't use the -charset parameter unnecessarily.    
 
 ### Example 1. Used with no end log files (newer solution)       
 Used with ever growing logs, i.e. DB logs, app server logs and so on.      
