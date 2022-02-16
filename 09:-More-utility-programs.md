@@ -29,6 +29,7 @@ The only parameters are **-config** and **-mode**.
 '**-charset UTF16**' Default input file charset is UTF8. It could be UTF-16, UTF_16BE, UTF_16LE, UTF-32, ASCII, ISO8859_1...       
    If not used the PropUpdateJv will try to figure out the proper charset.     
    The output file charset will always be UTF8!"      
+   The program will usually detect UTF-16 and UTF8 so don't use the -charset parameter unnecessarily.
 [See which charset you can choose from](https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html)
 
 
