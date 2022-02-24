@@ -8,7 +8,7 @@ It monitors http and https, including an optional text in the html stream and th
 It monitors IP ports and IP addresses.   Like a FTP server, print server or anything with an open port to check.            
 It monitors mail servers, databases, file folders and log files using specialized monitoring programs.     
 It monitors an IBM AS400 servers message queues. You will probably at least monitor QSYSOPR and QSYSMSG message queses.     
-( Thank to PUB400.COM for providing a great test As400! )     
+( Thanks to PUB400.COM for providing a great test As400! )     
 It monitors your Pingdom objects.     
 
 By use of the **RptToJv** program ( java or c# version ) you can monitor almost everything you can do from a script or program of you own, everywhere where you call the RptToJv pgm.        
