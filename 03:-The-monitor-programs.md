@@ -173,15 +173,15 @@ A status of **up**, **paused** or **unknown** is considered OK, any other genera
 ## MonAS400msgq   
 MonAS400msgq will monitor an AS400 message queue and report to the Jvakt server.  
 The jt400.jar is used to access As400 and the message queue.      
-**java c:\JavaSrc;\JavaSrc\jt400.jar Jvakt.monIPAddr Jvakt.MonAS400msgq -ah ashost -us asuser -pw aspw -jh jvhost -q /qsys.lib/qsysmsg.msgq -config /JavaSrc/**    
+**java c:\JavaSrc;\JavaSrc\jt400.jar Jvakt.monIPAddr Jvakt.MonAS400msgq -ah ashost -us asuser -pw aspw -jh jvhost -q /qsys.lib/qsysmsg.msgq -config /Jvakt/**    
 
 **-config**  The dir of the input files. Like: -dir c:\Temp\    
-**-ah**      The host-name of the AS400 server..    
+**-ah**      The host-name of the AS400 server.    
 **-us**      The as400 user name.  
 **-pw**      The as400 password.  
 **-jh**      The host-name of the Jvakt server.     
 **-jp**      The port of the Jvakt server. ( default 1956).   
-**-dormant** Overrides the filter and sets all priorities below 30 to 51. Used to avoid SMS and mail when the filter is incomplete    
+**-dormant** Overrides the filter and sets all priorities below 30 to 51. Used to avoid SMS and mail when the filter is incomplete. When in dormant         mode autoanswer is disabled.      
 
 It can be included in an AS400 CL program like this:    
 
