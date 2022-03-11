@@ -40,7 +40,9 @@ E;Error
 O;Error&324   
 _End of file_        
 
-### How to check many log files that constantly grows (new)      
+### How to check many log files that constantly grows (new) like sys log files     
+This example checks the log files created by the nxlog Syslog collector.        
+[NXLog Community Edition](https://nxlog.co/products/nxlog-community-edition)     
 @rem *** Checking many log files in a read-only -dir folder and saving the position in the -config folder until next check ***      
 java.exe -cp Jvakt.jar Jvakt.CheckLogs -csav -dir \\win1\nxlog-Syslog_data -suf .log -jvakt -id nxlog-Syslog       
 _Beginning of **CheckLogs.csv** file  ( read by the Jvakt-CheckLogs program )_        
