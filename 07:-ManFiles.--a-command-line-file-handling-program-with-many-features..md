@@ -132,12 +132,13 @@ The default is one second.
 Errorlevel is set to the number of found files. Max value is 255 though.  
      
 
-**Examples:**  
+## Examples     
      
-**-- Move files from -sdir to -tdir. The text ptp050 must occur inside the file. The files must end with -xml.**   
+### Move files from -sdir to -tdir The text ptp050 must occur inside the file. The files must end with -xml.     
+
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir c:\temp -suf .xml -move -list -tdir C:\tmp -run -scan ptp050 -nosub 
 
-**-- Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping.** 
+**-- Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping.         
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir \\share\in -list -nosub -fdat 20150101000000 -tdat 20151231999999 -tdir N:\out\2015 -move -run -loop 
 
 **-- ManFile is executing the rows inside the parameter file Copy2fs.par and reporting the status to the Jvakt server.**  
