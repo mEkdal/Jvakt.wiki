@@ -2,7 +2,7 @@
 
 The program ManFiles is a command line utility program with many features.    
 
-The parameters and switches in ManFiles are:    
+## The parameters and switches in ManFiles    
 
 **-parfile**  
 The name prefix of the parameter file (default is ManFiles).     
