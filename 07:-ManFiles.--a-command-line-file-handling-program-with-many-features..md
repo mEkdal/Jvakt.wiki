@@ -138,13 +138,16 @@ Errorlevel is set to the number of found files. Max value is 255 though.
 
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir c:\temp -suf .xml -move -list -tdir C:\tmp -run -scan ptp050 -nosub 
 
-**-- Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping.         
+### Move files from -sdir to -tdir. File file change date is in the 2015 intervall. The program is looping.    
+      
 java -cp C:\JavaSrc Jvakt.ManFiles -sdir \\share\in -list -nosub -fdat 20150101000000 -tdat 20151231999999 -tdir N:\out\2015 -move -run -loop 
 
-**-- ManFile is executing the rows inside the parameter file Copy2fs.par and reporting the status to the Jvakt server.**  
+### ManFile is executing the rows inside the parameter file Copy2fs.par and reporting the status to the Jvakt server.      
+
 java -cp c:\JavaSrc\ Jvakt.ManFiles -parfile Copy2fs.par -jvakt -id PROD-Copy2fs  
 
-**-- ManFile is executing the rows inside the parameter file To-From.par in a never ending loop.**  
+### ManFile is executing the rows inside the parameter file To-From.par in a never ending loop.      
+
 C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile To-From -loop  
 _Beginning of To-From.par file_  
 \# Comments    
@@ -152,10 +155,12 @@ _Beginning of To-From.par file_
 -run -move -suf .txt -pos EX2_ -list -nosub -sdir \\fs\ToX -tdir E:\FromY    
 _End of To-From.par file_  
    
-**-- ManFile is moving files depending on content in the files.**  
+### ManFile is moving files depending on content in the files.      
+
 java -cp c:\JavaSrc\ Jvakt.ManFiles -run -move -nosub -sdir \\fs\IN -Pos Totalin -suf .txt -tdir \\fs\IN\T2 -scan FileContent -nosub  
 
-**-- ManFile is checking for old files.**  
+### ManFile is checking for old files.      
+
 java.exe -cp C:\JavaSrc Jvakt.ManFiles -nosub -pre SAP_ -suf .txt -sdir E:\Integrations\Out -min 30 -nolist > c:\tmp\Check_Folders.txt     
 IF %ERRORLEVEL% EQU 0 (     
 java.exe -cp c:\JavaSrc Jvakt.RptToJv -host jvhost -id PROD_Files_from_APP -ok -body "No files from APP in queue"     
