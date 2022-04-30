@@ -127,6 +127,7 @@ cmdSts = javaw -cp Jvakt.jar Jvakt.consoleSts
 cmdStat = javaw -cp Jvakt.jar Jvakt.StatisticsChartLauncher     
 cmdStats = javaw -cp Jvakt.jar Jvakt.StatisticsChart     
 statsDir = //jvakthost/Stat     
+NOTE that you must use forward slashes / not back slashes \ !     
 
 console.java uses also the three clases **consoleCR.java**, **consoleDM.java** and **consoleROW.java**.  
 
