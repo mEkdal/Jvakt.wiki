@@ -139,7 +139,7 @@ set RC=%ERRORLEVEL%
 if %RC% EQU 0 ( "send OK mail" )  
 if %RC% GEQ 1 ( "send FAIL mail" )    
 
-### Example 4
+### Example 4 To scan a FTP server logs.      
 This example scans a FTP server logs. 
 The status is sent to the Jvakt server. 
 The “srch” file contains “key check failure” to be aware of if the host key of the remote host was changed.  
