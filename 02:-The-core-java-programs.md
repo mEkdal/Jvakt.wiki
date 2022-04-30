@@ -70,11 +70,11 @@ Sample startup scripts (win):
 ****java -cp C:\JavaSrc;C:\JavaSrc\postgresql-42.2.5.jar;jakarta.activation-api-2.0.0.jar;C:\JavaSrc\jakarta.mail-2.0.0.jar Jvakt.SendMail**     
 
 ## SendSMS
-SendSMS sends a SMS text message whenever the status has changed either way. 
-The prio must be below 30. It is used for more important issues to SMS text interested parties.
-SendSMS sends SMS text decided by the CheckStatus program. The Status table is read and updated regarding SMS issues.
-The property toSMS in file **jVakt.properties** is read to decide the interested parties.
-To send SMS via a "**Cinterion MC55i Terminal GPRS modem with serial conn**" and a "**W&T COM Port Redirector**" that connects the terminal to ethernet.
+Use a "**Cinterion MC55i Terminal GPRS modem with serial conn**" and a "**W&T COM Port Redirector**" to get a SMS modem. Google it and you will easy find such a modem.       
+SendSMS sends a SMS text message whenever the status has changed either way, positive or negative.     
+The prio must be below 30. It is used for more important issues to SMS text interested parties.     
+SendSMS sends SMS text decided by the CheckStatus program. The Status table is read and updated regarding SMS issues.      
+The property toSMS in file **jVakt.properties** is read to decide the interested parties.       
 
 Sample startup scripts (win):         
 **SendSMS.cmd:**          
