@@ -65,14 +65,13 @@ Files are copied or moved to the -sdir with the original directory structure (de
 **-pref**  
 (include) a file prefix to look for. like "-pref Z". To use more -pref strings, separate them with a semicolon like stra;strb;strc       
 **-pos**   
-(include) a any string in the file name to look for. like "-pos per". To use more -pos strings, separate them with a semicolon like stra;strb       
+(include) a string in the file name to look for. like "-pos per". To use more -pos strings, separate them with a semicolon like stra;strb    
 **-inpath**  
 (include) a string in the path name. like "-inpath INV". To use more -inpath strings, separate them with a semicolon like stra;strb      
 **-expath**    
 (exclude) string in the path name. like "-expath INV". To use more -expath strings, separate them with a semicolon like stra;strb       
 **-exfile**  
 (exclude) string in the file name. like "-exfile TEMP01". To use more -exfile strings, separate them with a semicolon like flda;fldb       
-  To use more exfile strings separate them with a ; like flda;fldb   
 **-fdat**  
 Select files from the date it was last changed.  
 like -fdat 20181101000000  
