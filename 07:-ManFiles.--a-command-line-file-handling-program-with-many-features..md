@@ -13,7 +13,7 @@ NOTE: Used in a par file -sdir and -tdir can contain maximum one blank in the st
 NOTE: Used in a par file no single or double quotes are allowed anywhere in the file.     
 NOTE: Spaces can be substituted with a ? if more than one space are needed.     
 **-pardir**     
-The name of the -parfile  directory, like "-pardir c:\Temp"    
+The name of the -parfile  directory, like "-pardir c:\Temp" (optional)     
 **-sdir**  
 The name of the source directory, like "-sdir c:\source"  
 **-tdir**  
