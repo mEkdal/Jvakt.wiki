@@ -124,6 +124,14 @@ java.exe -cp c:\JavaSrc Jvakt.RptToJv -host jvhost -id PROD_Files_from_APP -ok -
 java.exe -cp c:\JavaSrc Jvakt.RptToJv -host jvhost -id PROD_Files_from_APP -err -body "Files from APP in queue"     
 )     
 
+### Executing the ManFiles commands from inside the parameter file Copyfiles01.par.  
+Copies files ending with xml or json and add the new suffix of "copied" to the source files.
+C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile Copyfiles -pardir c:\ManFiles\Task01   
+_Beginning of **Copyfiles01.par** file_  
+\# Comments    
+-run -copy -sdir \temp -tdir \temp\bu -suf xml;json -asuf copied -nosub -list    
+_End of **To-From.par** file_  
+   
 
 
 
