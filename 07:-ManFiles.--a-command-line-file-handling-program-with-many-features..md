@@ -8,10 +8,12 @@ The program ManFiles is a command line utility program with many features.
 The name prefix of the parameter file (default is ManFiles).     
 The file must end with **.par**     
 In the default case, files named ManFiles01.par, ManFiles02.par and so on will be found.     
-The files must reside in the current directory.    
+The files must reside in the current directory or the directory indicated by -pardir.    
 NOTE: Used in a par file -sdir and -tdir can contain maximum one blank in the string.     
 NOTE: Used in a par file no single or double quotes are allowed anywhere in the file.     
 NOTE: Spaces can be substituted with a ? if more than one space are needed.     
+**-pardir**     
+The name of the -parfile  directory, like "-pardir c:\Temp"    
 **-sdir**  
 The name of the source directory, like "-sdir c:\source"  
 **-tdir**  
