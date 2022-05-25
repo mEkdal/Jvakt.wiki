@@ -130,8 +130,10 @@ C:\Java\jdk\bin\java -cp C:\JavaSrc Jvakt.ManFiles -parfile Copyfiles -pardir c:
 _Beginning of **Copyfiles01.par** file_  
 \# Comments    
 -run -copy -sdir \temp -tdir \temp\bu -suf xml;json -asuf copied -nosub -list    
-_End of **To-From.par** file_  
+_End of **Copyfiles01.par** file_  
    
+### Deleting files older than 30 days (30*24 hours) with the suffix "copied".   
+java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run -del -nosub -suf .copied -sdir \temp -hou 720 -nolist > c:\tmp\Check_Folders.txt     
 
 
 
