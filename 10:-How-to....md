@@ -55,8 +55,8 @@ E;<88>
 O;Error&324   
 _End of file_        
 
-## How to check Hyper-V.        
-### How to check a for events with some help from PowerShell.        
+## How to check Hyper-V and the event log in general.        
+### How to check the event log, with some help from PowerShell.        
 **CMD file**      
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File GetEvents.ps1      
 java -cp C:\JavaSrc Jvakt.CheckLogs -jvakt -jvtype I -ren -dir C:\MonEventLogs\Hyper-V\ -pos CheckLogs -suf .txt -id Chk_Hyper-V_events     
