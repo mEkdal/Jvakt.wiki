@@ -1,4 +1,4 @@
-## How to check and warn if services are running or not in Windows
+## How to check and warn if services are running or not in Windows (old)     
 @rem *** Check and warn if the "IndexWorker" Service is running ***      
 sc query "IndexWorker" | findstr /i "RUNNING"       
 IF %ERRORLEVEL% EQU 0 (       
@@ -7,7 +7,10 @@ RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -ok  -body "Service I
 RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -err -body "Service IndexWorker is NOT RUNNING"      
 )     
 
-## How to check and warn about low diskspace in Windows
+## How to check and warn if services are running or not in Windows (new)     
+**java -cp C:\Jvakt\Jvakt.jar Jvakt.monWinServices -run -config c:\Jvakt -id MickePC -in PostgreSQL**  
+
+## How to check and warn about low disk space in Windows
 
 @rem *** Check the C: D: and E: drives. Automatically found drives are checked using default values ***      
 **java.exe -cp C:\JavaSrc Jvakt.CheckDiskSpace -id SAP_PROD_PCP_DiskSpace -jvakt -drv C: 10 10 -drv D: 5 85 -drv E: 10 35**     
