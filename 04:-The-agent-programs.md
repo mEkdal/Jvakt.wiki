@@ -125,7 +125,7 @@ The “okay” file contains ORA-01013 (or **O;ORA-01013** in the csv file) and 
 
 **java -cp Jvakt.jar Jvakt.CheckLogs -psav -dir c:\logs\ -suf .log -id OraSystemA**    
 
-### Example 3 Used with "logical end" log-files (e.g. FTP transfter, backup jobs...)     
+### Example 3 Used with "logical end" log-files (e.g. FTP transfer, backup jobs...)     
 This example scans files ending with AftgSndFtp.log created by FTP. 
 The status is sent to the Jvakt server. 
 It also checks the ERRORLEVEL variable and sends an email depending of the result.  
