@@ -1,3 +1,7 @@
+## How to check and warn if services are running or not in Windows (new)     
+**java -cp C:\Jvakt\Jvakt.jar Jvakt.monWinServices -run -config c:\Jvakt -id MickePC -in PostgreSQL**  
+[MonWinServices](https://github.com/mEkdal/Jvakt/wiki/04:-The-agent-programs#https://github.com/mEkdal/Jvakt/wiki/04:-The-agent-programs#monwinservices)
+
 ## How to check and warn if services are running or not in Windows (old)     
 @rem *** Check and warn if the "IndexWorker" Service is running ***      
 sc query "IndexWorker" | findstr /i "RUNNING"       
@@ -6,10 +10,6 @@ RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -ok  -body "Service I
 )  else (      
 RptToJv.exe -host jvakt.domain.com -id IndexWorker-service -err -body "Service IndexWorker is NOT RUNNING"      
 )     
-
-## How to check and warn if services are running or not in Windows (new)     
-**java -cp C:\Jvakt\Jvakt.jar Jvakt.monWinServices -run -config c:\Jvakt -id MickePC -in PostgreSQL**  
-[MonWinServices](https://github.com/mEkdal/Jvakt/wiki/04:-The-agent-programs#https://github.com/mEkdal/Jvakt/wiki/04:-The-agent-programs#monwinservices)
 
 ## How to check and warn about low disk space in Windows
 
