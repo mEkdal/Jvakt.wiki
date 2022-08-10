@@ -103,7 +103,7 @@ CREATE TABLE IF NOT EXISTS Console (
 	status 	varCHAR(255) not null,  
 	body	varCHAR(255),  
 	agent	varCHAR(255),  
-        apikey  varCHAR(255),           
+        recid   varCHAR(255),           
 	PRIMARY KEY ( id, prio, type, credat ));  
   
 COMMENT ON TABLE Console IS 'Status to operator';  
@@ -116,7 +116,7 @@ COMMENT ON COLUMN Console.credat  IS 'The time when row was added';
 COMMENT ON COLUMN Console.status  IS 'OKAY or not';  
 COMMENT ON COLUMN Console.body    IS 'text by the agent';  
 COMMENT ON COLUMN Console.agent   IS 'Description of the reporting agent';  
-COMMENT ON COLUMN Console.apikey  IS 'Field used by plugin 1';  
+COMMENT ON COLUMN Console.recid  IS 'Field used by plugin 1';  
 
 
 GRANT select on console to "console";
