@@ -64,6 +64,27 @@ smtpuser = user1@gmail.com
 smtppwd = pw    
 smtpport = 587     
    
+# PlugIvantiSM (example stub program)   
+
+PlugIvantiSM is a plugin command line program triggered from the core of Jvakt when line is added or removed to the console.   
+PlugIvantiSM is not yet complete, it lacks the Ivanti SM connection.     
+It is activated when three specific lines is used in the Jvakt.properties file used by the Jvakt server.  
+\# plugin1   it is used to trigger a plugin program when rows is add3d or removed from the console!    
+\# plugin1   Keep cmdPlug1, cmdPlug1prio30 and cmdPlug1delete commented if not used.    
+\# cmdPlug1  The command to call plugin1 (used to update Ivanti Service Manager or such from the console     
+\# cmdPlug1prio30 = Y includes console messages from 30 and higher.   
+\# cmdPlug1delete = Y the plugin is triggered also when a row is deleted from the console.    
+
+Example:   
+**java -cp C:\Jvakt\Jvakt.jar Jvakt.PlugIvantiSM -config C:\Jvakt    
+
+The Jvakt.properties must contain:  
+jvhost = host.domain.com   
+jvport = 1956   
+cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM
+cmdPlug1prio30 = Y
+cmdPlug1delete = Y
+   
 
 # GetImap4Msg (example program)   
 
