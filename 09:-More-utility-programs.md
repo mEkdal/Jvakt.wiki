@@ -85,6 +85,10 @@ Example:
 The Jvakt.properties must contain:  
 jvhost = host.domain.com   
 jvport = 1956   
+database = Jvakt   
+dbuser = Jvakt   
+dbpassword = pw       
+dbport = 5432   
 cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM
 cmdPlug1prio30 = Y
 cmdPlug1delete = Y
