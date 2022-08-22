@@ -169,7 +169,22 @@ A status of **up**, **paused** or **unknown** is considered OK, any other genera
 **-show**   Show the response from the server. i.e more verbose.   
 **-auth**   The authentication string (API-token) identifying you at Pingdom. (https://my.pingdom.com/app/api-tokens)   
   
+## monSolarEdge
+monSolarEdge will monitor use the SolarEdge cloud checking thet your solar panel installation has connected as supposed and your panels is delivering power.  
+Read [https://www.solaredge.com/sites/default/files//se_monitoring_api.pdf](https://www.solaredge.com/sites/default/files//se_monitoring_api.pdf) to find out how the rest API works.    
 
+**-config** The dir of the input files. Like: -dir c:\Temp\    
+**-run**    To actually update the status in Jvakt.    
+**-host**   The host name or IP address of the SolarEdge server. (monitoringapi.solaredge.com).  
+**-port**   The port number of the pingdom server. The default is 443.     
+**-show**   Show the response from the server. i.e more verbose.   
+**-site**   The SolarEdge site id identifying your solar panel site.   
+**-auth**   The SolarEdge API key identifying your user id.   
+**-from**   From which hour the power is checked. default is 09.   
+**-to**     To which hour the power is checked.   default is 14.   
+
+java -cp C:\Jvakt\Jvakt.jar Jvakt.monSolarEdge -run -show -host monitoringapi.solaredge.com -site 212121211 -auth QWQWQWQWQWQWQWQW      
+  
 ## MonAS400msgq   
 MonAS400msgq will monitor an AS400 message queue and report to the Jvakt server.  
 The jt400.jar is used to access As400 and the message queue.      
