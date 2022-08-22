@@ -75,8 +75,12 @@ It is activated when three specific lines is used in the Jvakt.properties file u
 \# cmdPlug1prio30 = Y includes console messages from 30 and higher.   
 \# cmdPlug1delete = Y the plugin is triggered also when a row is deleted from the console.    
 
+**N.B** If you have an older installation add the field **recid** to the console table:    
+ALTER TABLE console ADD COLUMN recid varCHAR(255);     
+COMMENT ON COLUMN Console.recid IS 'Field used by plugin 1';
+
 Example:   
-**java -cp C:\Jvakt\Jvakt.jar Jvakt.PlugIvantiSM -config C:\Jvakt    
+**java -cp C:\Jvakt\Jvakt.jar Jvakt.PlugIvantiSM -config C:\Jvakt**    
 
 The Jvakt.properties must contain:  
 jvhost = host.domain.com   
