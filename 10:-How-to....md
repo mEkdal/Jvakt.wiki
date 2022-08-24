@@ -147,6 +147,12 @@ _End of **Copyfiles01.par** file_
 ### Deleting files older than 30 days (30*24 hours) with the suffix "copied".   
 java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run -del -nosub -suf .copied -sdir \temp -hou 720 -nolist
 
+### Renaming ".log" files by adding the new suffix -sav to the found files.   
+java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .log -asuf sav     
+
+### Rmoving the suffix sav on the found files.   
+java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .sav -rsuf sav     
+
 
 
 
