@@ -54,6 +54,10 @@ Do NOT Replace target file.
 Used with -norepl to create a new unique file on target.  
 **-append**  
 Append an existing target file  
+**-asuf**  
+Add a new suffix to the source file, like "-asuf transfered"    
+**-rsuf**  
+remove the suffix of the source file, like "-rsuf transfered". Use "-rsuf ." to remove any suffix        
 **-nfile**   
 Name of the new file. Used with append to merge a number of related files.  
 **-unique**  
