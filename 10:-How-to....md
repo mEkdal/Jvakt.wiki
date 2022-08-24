@@ -148,10 +148,10 @@ _End of **Copyfiles01.par** file_
 java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run -del -nosub -suf .copied -sdir \temp -hou 720 -nolist
 
 ### Renaming ".log" files by adding the new suffix -sav to the found files.   
-java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .log -asuf sav     
+java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .log -asuf saved     
 
 ### Removing the suffix sav on the found files.   
-java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .sav -rsuf sav     
+java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .saved -rsuf saved     
 
 
 
