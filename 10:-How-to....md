@@ -150,7 +150,7 @@ java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run -del -nosub -suf .copied -sd
 ### Renaming ".log" files by adding the new suffix -sav to the found files.   
 java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .log -asuf sav     
 
-### Rmoving the suffix sav on the found files.   
+### Removing the suffix sav on the found files.   
 java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .sav -rsuf sav     
 
 
