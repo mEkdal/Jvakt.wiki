@@ -25,10 +25,10 @@ Included jar files are: commons.codec.jar, jakarta.activation-api.jar, jakarta.m
 [PostgreSQL JDBC Driver Download](https://jdbc.postgresql.org/download.html)    
 If you are using Java 8 or newer then you should use the JDBC 4.2 version.
 
-### jakarta.mail.jar    
+### jakarta.mail.jar 2.0    
 [Read about the Jakarta Mail project](https://projects.eclipse.org/projects/ee4j.mail)  
 
-Both the **jakarta.mail-2.0.0.jar** and **jakarta.activation-api-2.0.0.jar** or newer is needed.  
+Both the **jakarta.mail-2.0.1.jar** and **jakarta.activation-api-2.0.1.jar** or newer is needed.  
 Older versions won't work anymore.
 
 [Download](https://eclipse-ee4j.github.io/mail/)
