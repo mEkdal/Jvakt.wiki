@@ -147,3 +147,7 @@ COMMENT ON COLUMN ConsoleHst.agent   IS 'Description of the reporting agent';
 
 
 GRANT select on consoleHst to "console";
+
+## Add missing columns         
+ALTER TABLE console      
+ADD COLUMN recid varCHAR(255);      
