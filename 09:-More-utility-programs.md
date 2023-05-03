@@ -102,11 +102,11 @@ Host, path, port, service,category, impact, ownerteam, profilelink_recid, source
 
 The **PlugIvantiSM.csv** "filter" file contains rules to which incodents to create in Ivanti.     
 There are three types of rows to make rules for the filter.      
-# E;strings   ( Exclude: if the strings are found no Ivanti incident is created )     
-# C;strings   ( Close: if the strings are found the Ivanti incident created as closed )     
-# L;strings   ( Logged: if the strings are found the Ivanti incident created as Logged )     
+\# E;strings   ( Exclude: if the strings are found no Ivanti incident is created )     
+\# C;strings   ( Close: if the strings are found the Ivanti incident created as closed )     
+\# L;strings   ( Logged: if the strings are found the Ivanti incident created as Logged )     
 
-# E;*     s   ( Special. Makes all incidents to be excluded if not identified by a L; or C;    
+\# E;*     s   ( Special. Makes all incidents to be excluded if not identified by a L; or C;    
 
 Check the PlugIvantiSM.csv.sample file for examples.    
   
