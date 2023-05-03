@@ -64,11 +64,12 @@ smtpuser = user1@gmail.com
 smtppwd = pw    
 smtpport = 587     
    
-# PlugIvantiSM (example stub program)   
+# PlugIvantiSM    
 
 PlugIvantiSM is a plugin command line program triggered from the core of Jvakt when line is added or removed to the console.   
-PlugIvantiSM is not yet complete, it lacks the Ivanti SM connection.     
-It is activated when three specific lines is used in the Jvakt.properties file used by the Jvakt server.  
+PlugIvantiSM reads three files, the Jvakt.properties file, the PlugIvantiSM.properties file and the PlugIvantiSM.csv file.    
+ 
+The plugin is activated when three specific lines are activated in the **Jvakt.properties** file used by the Jvakt server.  
 \# plugin1   it is used to trigger a plugin program when rows is add3d or removed from the console!    
 \# plugin1   Keep cmdPlug1, cmdPlug1prio30 and cmdPlug1delete commented if not used.    
 \# cmdPlug1  The command to call plugin1 (used to update Ivanti Service Manager or such from the console     
@@ -92,8 +93,23 @@ dbport = 5432
 cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM
 cmdPlug1prio30 = Y
 cmdPlug1delete = Y
-   
 
+The **PlugIvantiSM.properties** file contains a number of fields used when connecting to Ivanti and sending a Jason file.
+All fields are unique for an Ivanti connection.  
+The fields are:   
+auth (it's the rest_api_key gotten from Ivanti to be used in the rest authentication) and    
+Host, path, port, service,category, impact, ownerteam, profilelink_recid, source, urgency, causecode, resolution, firstcallresolution, owner and test.   
+
+The **PlugIvantiSM.csv** "filter" file contains rules to which incodents to create in Ivanti.     
+There are three types of rows to make rules for the filter.      
+# E;strings   ( Exclude: if the strings are found no Ivanti incident is created )     
+# C;strings   ( Close: if the strings are found the Ivanti incident created as closed )     
+# L;strings   ( Logged: if the strings are found the Ivanti incident created as Logged )     
+
+# E;*     s   ( Special. Makes all incidents to be excluded if not identified by a L; or C;    
+
+Check the PlugIvantiSM.csv.sample file for examples.    
+  
 # GetImap4Msg (example program)   
 
 GetImap4Msg is a command line program used to analyze mail directed Jvakt.   
