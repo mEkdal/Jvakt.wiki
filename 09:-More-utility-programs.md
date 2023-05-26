@@ -90,9 +90,9 @@ database = Jvakt
 dbuser = Jvakt   
 dbpassword = pw       
 dbport = 5432   
-cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM
-cmdPlug1prio30 = Y
-cmdPlug1delete = Y
+cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM      
+cmdPlug1prio30 = Y     
+cmdPlug1delete = Y     
 
 The **PlugIvantiSM.properties** file contains a number of fields used when connecting to Ivanti and sending a Jason file.
 All fields are unique for an Ivanti connection.  
