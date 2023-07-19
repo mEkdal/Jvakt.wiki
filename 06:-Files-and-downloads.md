@@ -77,6 +77,10 @@ Download of the binary jar can be made from here: https://jar-download.com/artif
 The homepage of the Apache Commons Codec is here:  https://commons.apache.org/proper/commons-codec/      
 Download of the binary jar can be made from here: https://commons.apache.org/proper/commons-codec/download_codec.cgi     
 
+### gson.jar
+The homepage of gson is here:  https://github.com/google/gson/      
+Download of the binary jar can be made from here: https://search.maven.org/artifact/com.google.code.gson/gson     
+
 ## Properties files   
 
 ### jVakt.properties    
