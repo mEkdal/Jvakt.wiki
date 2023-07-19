@@ -22,7 +22,8 @@ This file contains all Jvakt classes and has some of the jar files from below in
 Included jar files are: commons.codec.jar, jakarta.activation-api.jar, jakarta.mail.jar, freechart.jar, jt400.jar and postgresql.jar.          
 
 ### PostgreSql.jar    
-[PostgreSQL JDBC Driver Download](https://jdbc.postgresql.org/download.html)    
+[PostgreSQL JDBC Driver Homepage](https://jdbc.postgresql.org/)    
+[PostgreSQL JDBC Driver Download](https://jdbc.postgresql.org/download/)    
 If you are using Java 8 or newer then you should use the JDBC 4.2 version.
 
 ### jakarta.mail.jar 2.0    
