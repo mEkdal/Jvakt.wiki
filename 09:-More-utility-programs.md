@@ -70,44 +70,41 @@ PlugIvantiSM is a plugin triggered from the core of Jvakt when line is added or 
 
 You need to update three files: **Jvakt.properties**, **PlugIvantiSM.properties** and **PlugIvantiSM.csv**.    
  
-The plugin is activated when three specific lines are activated in the **Jvakt.properties** file used by the Jvakt server.  
-\# plugin1   it is used to trigger a plugin program when rows is add3d or removed from the console!    
-\# plugin1   Keep cmdPlug1, cmdPlug1prio30 and cmdPlug1delete commented if not used.    
-\# cmdPlug1  The command to call plugin1 (used to update Ivanti Service Manager or such from the console     
-\# cmdPlug1prio30 = Y includes console messages from 30 and higher.   
-\# cmdPlug1delete = Y the plugin is triggered also when a row is deleted from the console.    
+**Jvakt.properties.**     
+The Jvakt core reads three lines in the Jvakt.properties to know when to run the plugin.     
+\# cmdPlug1  The string to run the plugin. Like: **_javaw -cp Jvakt.jar Jvakt.PlugIvantiSM_**          
+\# cmdPlug1prio30 = Y/N Use Y to include messages from 30 and higher.   
+\# cmdPlug1delete = Y/N Use Y to trigger the plugin also when a row is deleted from the console.    
 
 **N.B** If you have an older installation add the field **recid** to the console table:    
 ALTER TABLE console ADD COLUMN recid varCHAR(255);     
 COMMENT ON COLUMN Console.recid IS 'Field used by plugin 1';
 
-Example:   
-**java -cp C:\Jvakt\Jvakt.jar Jvakt.PlugIvantiSM -config C:\Jvakt**    
+Example **Jvakt.properties**:  
+cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM -config C:\Jvakt         
+cmdPlug1prio30 = N     
+cmdPlug1delete = N     
 
-The **Jvakt.properties** must contain:  
-jvhost = host.domain.com   
-jvport = 1956   
-database = Jvakt   
-dbuser = Jvakt   
-dbpassword = pw       
-dbport = 5432   
-cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM      
-cmdPlug1prio30 = Y     
-cmdPlug1delete = Y     
-
-The **PlugIvantiSM.properties** file contains a number of fields used when connecting to Ivanti and sending a Jason file.
+**PlugIvantiSM.properties**
+The **PlugIvantiSM.properties** file is used by the plugin and contains a number of fields with default values used when connecting to Ivanti and sending a Jason file.    
 All fields are unique for an Ivanti connection.  
 The fields are:   
-auth (it's the rest_api_key gotten from Ivanti to be used in the rest authentication) and    
+**auth** (it's the rest_api_key gotten from Ivanti to be used in the rest authentication) and    
 Host, path, port, service,category, impact, ownerteam, profilelink_recid, source, urgency, causecode, resolution, firstcallresolution, owner and test.   
 
-The **PlugIvantiSM.csv** "filter" file contains rules to which incodents to create in Ivanti.     
-There are three types of rows to make rules for the filter.      
-\# E;strings   ( Exclude: if the strings are found no Ivanti incident is created )     
-\# C;strings   ( Close: if the strings are found the Ivanti incident created as closed )     
-\# L;strings   ( Logged: if the strings are found the Ivanti incident created as Logged )     
+**The filter file PlugIvantiSM.csv**     
+The **PlugIvantiSM.csv** "filter" file contains the rules to which incidents is to be sent to Ivanti.    
+Every row from the console is tested.   
+Strings can be divided by an &.    
+In the example L;monIpPort&Ubuntu&FTP, both monIpPort and Ubuntu and FTP must be present to make a hit.    
+There are three types of rows used to create the rules for the filter.      
+They start with either E; L; or C;    
 
-\# E;*     s   ( Special. Makes all incidents to be excluded if not identified by a L; or C;    
+E;strings   ( Exclude: if the strings are found no Ivanti incident is created )     
+C;strings   ( Close: if the strings are found the Ivanti incident created as closed )     
+L;strings   ( Logged: if the strings are found the Ivanti incident created as Logged )     
+
+E;*         ( Special. Makes all incidents to be initially excluded if not identified by a L; or C;    
 
 Check the PlugIvantiSM.csv.sample file for examples.    
   
