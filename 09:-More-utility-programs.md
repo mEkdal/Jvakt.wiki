@@ -66,8 +66,9 @@ smtpport = 587
    
 # PlugIvantiSM    
 
-PlugIvantiSM is a plugin command line program triggered from the core of Jvakt when line is added or removed to the console.   
-PlugIvantiSM reads three files, the **Jvakt.properties** file, the **PlugIvantiSM.properties** file and the **PlugIvantiSM.csv** file.    
+PlugIvantiSM is a plugin triggered from the core of Jvakt when line is added or removed in the console.   
+
+You need to update three files: **Jvakt.properties**, **PlugIvantiSM.properties** and **PlugIvantiSM.csv**.    
  
 The plugin is activated when three specific lines are activated in the **Jvakt.properties** file used by the Jvakt server.  
 \# plugin1   it is used to trigger a plugin program when rows is add3d or removed from the console!    
