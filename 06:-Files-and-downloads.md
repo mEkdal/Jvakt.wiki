@@ -18,8 +18,9 @@ Like:
 
 ### Jvakt.jar    
 [https://github.com/mEkdal/Jvakt/blob/master/Jvakt.jar](https://github.com/mEkdal/Jvakt/blob/master/Jvakt.jar)    
-This file contains all Jvakt classes and has some of the jar files from below included too.     
-Included jar files are: commons.codec.jar, gson.jar, jakarta.activation-api.jar, jakarta.mail.jar, jfreechart.jar, jt400.jar, postgresql.jar and syslog4j.          
+This file contains all Jvakt classes and has the jar files below included too.     
+Included jar files are:   
+commons.codec.jar, gson.jar, jakarta.activation-api.jar, jakarta.mail.jar, jfreechart.jar, jt400.jar, postgresql.jar and syslog4j.          
 
 ### PostgreSql.jar    
 [PostgreSQL JDBC Driver Homepage](https://jdbc.postgresql.org/)    
