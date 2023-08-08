@@ -81,7 +81,7 @@ ALTER TABLE console ADD COLUMN recid varCHAR(255);
 COMMENT ON COLUMN Console.recid IS 'Field used by plugin 1';
 
 Example **Jvakt.properties**:  
-cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM -config C:\Jvakt         
+cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM        
 cmdPlug1prio30 = N     
 cmdPlug1delete = N     
 
@@ -108,6 +108,45 @@ E;*         ( Special. Makes all incidents to be initially excluded if not ident
 
 Check the PlugIvantiSM.csv.sample file for examples.    
   
+# PlugSyslog    
+
+PlugSyslog is a plugin triggered from the core of Jvakt when line is added or removed in the console.   
+
+You need to update three files: **Jvakt.properties**, **PlugSyslog.properties** and **PlugSyslog.csv**.    
+ 
+**Jvakt.properties.**     
+The Jvakt core reads three lines in the Jvakt.properties to know when to run the plugin.     
+\# cmdPlug2  The string to run the plugin. Like: **_javaw -cp Jvakt.jar Jvakt.PlugSyslog_**          
+\# cmdPlug2prio30 = Y/N Use Y to include messages from 30 and higher.   
+\# cmdPlug2delete = Y/N Use Y to trigger the plugin also when a row is deleted from the console (not supported by PlugSyslog).    
+
+Example **Jvakt.properties**:  
+cmdPlug2 = javaw -cp Jvakt.jar Jvakt.PlugSyslog       
+cmdPlug2prio30 = N     
+cmdPlug2delete = N     
+
+**PlugSyslog.properties**
+The **PlugIvantiSM.properties** file is used by the plugin and contains the HOST name and UDP port to the syslog server (like checkmk).    
+The fields examples are:   
+**host = syslogserver.domain.se**     
+**port = 314**     
+
+**The filter file PlugIvantiSM.csv**     
+The **PlugSyslog.csv** "filter" file contains the rules to which incidents is to be sent to the syslog server.    
+Every row from the console is tested.   
+Strings can be divided by an &.    
+In the example L;monIpPort&Ubuntu&FTP, both monIpPort and Ubuntu and FTP must be present to make a hit.    
+There are two types of rows used to create the rules for the filter.      
+They start with either E; or L;    
+
+E;strings   ( Exclude: if the strings are found no syslog line is sent )     
+L;strings   ( Logged: if the strings are found the syslog line is sent )     
+
+E;*         ( Special. Makes all incidents to be initially excluded if not identified by a L;    
+
+Check the PlugSyslog.csv.sample file for examples.    
+  
+
 # GetImap4Msg (example program)   
 
 GetImap4Msg is a command line program used to analyze mail directed Jvakt.   
