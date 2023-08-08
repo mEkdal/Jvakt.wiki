@@ -150,9 +150,15 @@ CertAgeDays = 100
 \# cmdPlug1       = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM  (The command to call plugin1)    
 \# cmdPlug1prio30 = Y ( includes console messages from 30 and higher. )    
 \# cmdPlug1delete = Y ( the plugin is triggered also when a row is deleted from the console. )    
+\# cmdPlug2       = javaw -cp Jvakt.jar Jvakt.PlugSyslog  (The command to call plugin1)    
+\# cmdPlug2prio30 = Y ( includes console messages from 30 and higher. )    
+\# cmdPlug2delete = Y ( the plugin is triggered also when a row is deleted from the console. )    
 cmdPlug1 = javaw -cp Jvakt.jar Jvakt.PlugIvantiSM    
 cmdPlug1prio30 = Y     
 cmdPlug1delete = Y    
+cmdPlug2 = javaw -cp Jvakt.jar Jvakt.PlugSyslog 
+cmdPlug2prio30 = Y
+cmdPlug2delete = N
 
 
 ### console.properties       
