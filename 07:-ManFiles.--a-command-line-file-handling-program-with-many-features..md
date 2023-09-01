@@ -78,6 +78,12 @@ Files are copied or moved to the -sdir with the original directory structure (de
 (exclude) string in the path name. like "-expath INV". To use more -expath strings, separate them with a semicolon like stra;strb       
 **-exfile**  
 (exclude) string in the file name. like "-exfile TEMP01". To use more -exfile strings, separate them with a semicolon like flda;fldb       
+**-fsize**  
+Select files **from** the size (Bytes).  
+like -fsize 10737418240  
+**-tsize**  
+Select files **to** the size (Bytes).  
+like -tsize 10737418240  
 **-fdat**  
 Select files from the date it was last changed.  
 like -fdat 20181101000000  
