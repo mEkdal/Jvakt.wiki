@@ -46,7 +46,7 @@ _OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)_
 -Add to the bottom of the file:     
 [jvStats]     
     comment = Jvakt statistics         
-    path = /home/jvakt/Stat      
+    path = /home/jvakt/Jvakt/Stat      
     read only = yes          
     browsable = yes     
 
@@ -119,7 +119,7 @@ _OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mo
 -Add to the bottom of the file:     
 [jvStats]     
     comment = Jvakt statistics         
-    path = /home/jvakt/Stat      
+    path = /home/jvakt/Jvakt/Stat      
     read only = yes          
     browsable = yes     
 
