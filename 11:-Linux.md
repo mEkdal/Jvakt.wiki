@@ -84,7 +84,9 @@ _OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)_
 -Install PostgreSQL.     
 -Log in to Linux using the root user.      
     
-**sudo apt-get install postgresql**     
+**sudo apt-get install postgresql postgresql-contrib**     
+
+
 
 -You will likely by default get a "headless" java (no gui support) installation.     
 -If you want to use the console in the Linux PC be sure to install a full Java installation.    
