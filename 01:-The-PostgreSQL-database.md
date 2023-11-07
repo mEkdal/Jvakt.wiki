@@ -10,8 +10,12 @@ The **pgAdmin** app works fine to administer PostgreSQL.
 ¤host   all             all             **127.0.0.1/32**            scram-sha-256       
 host    all             all             **0.0.0.0/0**               scram-sha-256       
 
-## Change the port in postgresql.conf in the data directory to allow more than one Postgre DB (example)     
+Mint: pg_hba.conf is found in /etc/postgresql/14/main    
+
+## Change the port and listen_addresses in postgresql.conf in the data directory to allow more than one PostgreSQL DB (example)     
 port = 5432      
+listen_addresses = '*'
+
 
 ## create the users   
 CREATE ROLE "Jvakt" LOGIN  
