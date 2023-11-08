@@ -85,6 +85,7 @@ _OpenJDK 64-Bit Server VM (build 25.312-b07, mixed mode)_
 -Log in to Linux using the root user.      
     
 **sudo apt-get install postgresql postgresql-contrib**     
+**sudo apt-get install samba**     
 
 
 
