@@ -116,6 +116,9 @@ _OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mo
 
 -Log in to Linux using the root user.      
 
+
+[https://linux.how2shout.com/install-samba-on-linux-mint-to-share-files-with-windows/](https://linux.how2shout.com/install-samba-on-linux-mint-to-share-files-with-windows/)
+
 **sudo nano /etc/samba/smb.conf**       
 -Add to the bottom of the file:     
 [jvStats]     
