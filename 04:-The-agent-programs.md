@@ -80,7 +80,7 @@ E;The network path was not found
 M;Upload successful      
 _--- end file example ---_      
 
-It might need the **jVakt.properties** file containing jvhost and jvport.  
+It might need the **jVakt.properties** file containing jvhost, jvport and the database parameters.  
 The environmental variable Error-level is set to the number of errors found, else 0.    
 
 The parameters and their meaning are:   
@@ -91,6 +91,7 @@ The parameters and their meaning are:
 **-csav** = Saves the position of the scanned file in the -config directory. Optional.   
 **-psav** = Saves the position of the scanned file in the log-files directory. Optional.  
 **-ren** = A switch that makes the scanned file be renamed instead of saving position.    
+**-logs** = A switch to enable importing the checked log file into the Jvakt DB. Default is no import. Optional.   
 **-jvakt** = A switch to enable report to Jvakt. Default is no connection to Jvakt. Optional.    
 **-jvtype** = The type of the Jvakt report. Optional.  The default is **R**. Optional.    
 **-config** = The directory where to find the setup files. Like **-config c:\Temp**. Default is current directory. Optional.    
