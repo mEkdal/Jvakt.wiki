@@ -152,6 +152,24 @@ COMMENT ON COLUMN ConsoleHst.agent   IS 'Description of the reporting agent';
 
 GRANT select on consoleHst to "console";
 
+## create the console Logs table   
+CREATE TABLE IF NOT EXISTS logs (  
+	id  	varCHAR(255) not null,  
+	origin	varCHAR(255),  
+	credat 	timestamp,  
+	"row"	varCHAR(255),  
+	line integer;  
+  
+COMMENT ON TABLE Logs IS 'Imported logfiles';  
+
+GRANT select on logs to "console";     
+
+CREATE INDEX IF NOT EXISTS ix_credat      
+    ON public.logs USING btree      
+    (credat DESC NULLS FIRST)       
+    WITH (deduplicate_items=True)      
+    TABLESPACE pg_default;     
+
 ## Add missing columns         
 ALTER TABLE console      
 ADD COLUMN recid varCHAR(255);      
