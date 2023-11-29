@@ -158,7 +158,7 @@ CREATE TABLE IF NOT EXISTS logs (
 	origin	varCHAR(255),  
 	credat 	timestamp,  
 	"row"	varCHAR(255),  
-	line integer;  
+	line integer);  
   
 COMMENT ON TABLE Logs IS 'Imported logfiles';  
 
