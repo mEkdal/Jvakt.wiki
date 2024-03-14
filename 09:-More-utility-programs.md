@@ -255,6 +255,7 @@ If not present the **-SQLuser** and **-SQLpw** parameters is used.
 **-AS400where**  The AS400 where statement (optional, like: old='A' and lgtyp='L'.   
 **-SQLhost**     The SQL server host name or IP address.   
 **-SQLport**     The SQL server port number. (optional, the default port is 1433).  
+**-SQLisec**     Y or N. The SQL server integrated security is used to log on.  
 **-SQLuser**     The SQL server username.    (optional. Used if '-SQLisec N').  
 **-SQLpw**       The SQL server password.    (optional. Used if '-SQLisec N').  
 **-SQLdbase**    The SQL server database name.  
