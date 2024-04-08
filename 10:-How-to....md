@@ -154,6 +154,20 @@ java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .log -asuf
 java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .saved -rsuf saved     
 
 
+## How to create the CpyAS400TblToSQLsvr command file from AS400 commands
+
+### Use the DSPFD command in the AS400 to create a file containing all physical files in a particular library.    
+DSPFD FILE(AS400LIB/*ALL) TYPE(*BASATR) OUTPUT(*OUTFILE) FILEATR(*PF) OUTFILE(WORKLIB/FILENAME)    
+
+### Use an AS400 query to analyze the file and create a new file containing the names of the physical files in the library.     
+
+### Use the CPYTOIMPF command in the AS400 to create a PC-file in the IFS file system of the AS400.    
+CPYTOIMPF FROMFILE(WRKLIB/FILENAME2) TOSTMF(AS400LIB.txt) MBROPT(*REPLACE) STMFCODPAG(*PCASCII) RCDDLM(*CRLF) DTAFMT(*FIXED) STRDLM(*NONE) FLDDLM(' ')     
+
+### Use the FileZilla FTP client to retrieve the PC-file from the AS400 to the PC.    
+
+### Use the Notepad++ editor to replace the xxxxx and yyyyyy strings to the suitable java command string.    
+
 
 
 
