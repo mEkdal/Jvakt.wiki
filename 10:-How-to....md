@@ -172,10 +172,19 @@ Select output type as a 'Database file', 'Detail' and new file name as FILENAME2
 CPYTOIMPF FROMFILE(WRKLIB/FILENAME2) TOSTMF(AS400LIB.txt) MBROPT(*REPLACE) STMFCODPAG(*PCASCII) RCDDLM(*CRLF) DTAFMT(*FIXED) STRDLM(*NONE) FLDDLM(' ')     
 
 #### Use the FileZilla FTP client to retrieve the PC-file from the AS400 to the PC.    
+Use SFTP or FTP, user/password according to your preference.      
+Depending of settings in the AS400 you might not access the IFS file system by default.     
+If you add the name of the IFS folder where your file resides you should be fine.   
+Tab Advanced/Default remote directory: /home/username      
 
 #### Use the Notepad++ editor to replace the xxxxx and yyyyyy strings to the suitable java command string.    
+N.B. Some versions of the regular Notepad cannot replace long strings, thus Notepad++.    
 
+Use Search/Replace to change all xxxxx lines to something like this:    
+java.exe -Djava.library.path=C:\Jvakt -cp C:\Jvakt\jt400.jar;c:\Jvakt\mssql-jdbc.jar;c:\Jvakt\Jvakt.jar Jvakt.CpyAS400TblToSQLsvr -run -as400host AShost -as400user ASuser -as400pw ASpwpw -as400lib ASlib -as400tbl      
 
+Use Search/Replace to change all zzzzz lines to something like this:    
+-SQLhost SQLserverhost -SQLdbase AS400_history -numlog 10000 -sqlisec y >> CpyAS400TblToSQLsvr.log 2>> CpyAS400TblToSQLsvrE.log    
 
 
 
