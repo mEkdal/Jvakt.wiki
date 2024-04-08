@@ -155,18 +155,25 @@ java.exe -cp C:\Jvakt\Jvakt.jar Jvakt.ManFiles -run  -sdir \temp -suf .saved -rs
 
 
 ## How to create the CpyAS400TblToSQLsvr command file from AS400 commands
+Note that this is an example and it's possible to do it in more ways according to your preferences.   
 
-### Use the DSPFD command in the AS400 to create a file containing all physical files in a particular library.    
+#### Use the DSPFD command in the AS400 to create a file containing all physical files in a particular library.    
 DSPFD FILE(AS400LIB/*ALL) TYPE(*BASATR) OUTPUT(*OUTFILE) FILEATR(*PF) OUTFILE(WORKLIB/FILENAME)    
 
-### Use an AS400 query to analyze the file and create a new file containing the names of the physical files in the library.     
+#### Use an AS400 query to analyze the file and create a new file containing the names of the physical files in the library.     
+Use previously file as input.     
+Define two new result fields as T1 'xxxxx ' and T2 as ' zzzzz'    
+Select fields T1, ATFILE and T2 in that order.     
+Select records as ATDTAT EQ 'D'    
+Select output type as a 'Database file', 'Detail' and new file name as FILENAME2.     
 
-### Use the CPYTOIMPF command in the AS400 to create a PC-file in the IFS file system of the AS400.    
+
+#### Use the CPYTOIMPF command in the AS400 to create a PC-file in the IFS file system of the AS400.    
 CPYTOIMPF FROMFILE(WRKLIB/FILENAME2) TOSTMF(AS400LIB.txt) MBROPT(*REPLACE) STMFCODPAG(*PCASCII) RCDDLM(*CRLF) DTAFMT(*FIXED) STRDLM(*NONE) FLDDLM(' ')     
 
-### Use the FileZilla FTP client to retrieve the PC-file from the AS400 to the PC.    
+#### Use the FileZilla FTP client to retrieve the PC-file from the AS400 to the PC.    
 
-### Use the Notepad++ editor to replace the xxxxx and yyyyyy strings to the suitable java command string.    
+#### Use the Notepad++ editor to replace the xxxxx and yyyyyy strings to the suitable java command string.    
 
 
 
