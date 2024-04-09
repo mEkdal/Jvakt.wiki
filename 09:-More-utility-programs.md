@@ -170,7 +170,7 @@ imapSSL = Y
 imapRW = Y   
 imapFolder= INBOX    
    
-# DW2Jvakt(example program)   
+# DW2Jvakt (example program)   
 
 DW2Jvakt is a command line program used to analyze msgs in an AS400 server and report to Jvakt.   
 It connects to an AS400 message queue er reads and analyze messages and update the Jvakt server.  
