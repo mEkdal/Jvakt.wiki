@@ -278,3 +278,5 @@ The words DESC,OPEN,PROC,FROM,OPTION,USER,FILE,KEY,IN,IS is suffixed with '_R' t
 A field length can be very log in the AS400 but the maximum in the SQL server is 8000. So any field longer than 8000 is shortened to 8000.    
 
 The number of fields in the SQL server is 1024. If more fields is present the copy is aborted.         
+
+The maximum row size is restricted to 8060 in SQL-server. If the row size exceeds this value it might help using the **-Char2Varchar** switch.    
