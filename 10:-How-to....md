@@ -184,7 +184,9 @@ Use Search/Replace to change all xxxxx lines to something like this:
 java.exe -Djava.library.path=C:\Jvakt -cp C:\Jvakt\jt400.jar;c:\Jvakt\mssql-jdbc.jar;c:\Jvakt\Jvakt.jar Jvakt.CpyAS400TblToSQLsvr -run -as400host AShost -as400user ASuser -as400pw ASpwpw -as400lib ASlib -as400tbl      
 
 Use Search/Replace to change all zzzzz lines to something like this:    
--SQLhost SQLserverhost -SQLdbase AS400_history -numlog 10000 -sqlisec y >> CpyAS400TblToSQLsvr.log 2>> CpyAS400TblToSQLsvrE.log    
+-SQLhost SQLserverhost -SQLdbase AS400_history -numlog 10000 -sqlisec y >> CpyAS400TblToSQLsvr.log 2>> CpyAS400TblToSQLsvrE.log   
+
+Rename the file suffix to .CMD and excute. 
 
 
 
