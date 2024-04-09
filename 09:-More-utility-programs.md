@@ -236,7 +236,7 @@ If the -run parameter is used the properties **jvport** and **jvhost** is used i
 
 **CpyAS400TblToSQLsvr** is a command line program used to copy a single AS400 table to SQL-Server.    
 
-If you need to copy many tables ass all in an AS400 library, check the tips    
+If you need to copy many tables like all tables in an AS400 library, check the "How to..." pages.    
 
 Example:   
 C:\Java\jdk64\bin\java.exe -Djava.library.path=C:\Jvakt -cp C:\Jvakt\jt400.jar;c:\Jvakt\mssql-jdbc.jar;c:\Jvakt\Jvakt.jar Jvakt.CpyAS400TblToSQLsvr -run -as400host ashost -as400user asuser -as400pw as400pwpw -as400lib aslib -as400tbl trhist -SQLhost sqlhost -SQLuser sqluser -SQLpw sqlpwpw -SQLdbase sqldb -numlog 10000 -sqlisec y      
