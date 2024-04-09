@@ -234,7 +234,9 @@ If the -run parameter is used the properties **jvport** and **jvhost** is used i
    
 # CpyAS400TblToSQLsvr    
 
-**CpyAS400TblToSQLsvr** is a command line program used to copy anAS400 table to SQL-Server.   
+**CpyAS400TblToSQLsvr** is a command line program used to copy a single AS400 table to SQL-Server.    
+
+If you need to copy many tables ass all in an AS400 library, check the tips    
 
 Example:   
 C:\Java\jdk64\bin\java.exe -Djava.library.path=C:\Jvakt -cp C:\Jvakt\jt400.jar;c:\Jvakt\mssql-jdbc.jar;c:\Jvakt\Jvakt.jar Jvakt.CpyAS400TblToSQLsvr -run -as400host ashost -as400user asuser -as400pw as400pwpw -as400lib aslib -as400tbl trhist -SQLhost sqlhost -SQLuser sqluser -SQLpw sqlpwpw -SQLdbase sqldb -numlog 10000 -sqlisec y      
@@ -245,24 +247,25 @@ The **sqljdbc_auth.dll** file is needed when integrated authentication is used (
 If not present the **-SQLuser** and **-SQLpw** parameters is used.   
 
 **Parameters:  **  
-**-run**         To actually do the copy. -norun only checks the connections and the existence of the  AS400 table.    
-**-AS400host**   The AS400 host name or IP address.   
-**-AS400port**   The AS400 port number. (optional, the default port is 8471)."  
-**-AS400user**   The AS400 username."  
-**-AS400pw**     The AS400 password.  
-**-AS400lib**    The AS400 library name.  
-**-AS400tbl**    The AS400 table name.  
-**-AS400where**  The AS400 where statement (optional, like: old='A' and lgtyp='L'.   
-**-SQLhost**     The SQL server host name or IP address.   
-**-SQLport**     The SQL server port number. (optional, the default port is 1433).  
-**-SQLisec**     Y or N. The SQL server integrated security is used to log on.  
-**-SQLuser**     The SQL server username.    (optional. Used if '-SQLisec N').  
-**-SQLpw**       The SQL server password.    (optional. Used if '-SQLisec N').  
-**-SQLdbase**    The SQL server database name.  
-**-SQLtbl**      The SQL server table name.  (optional. Default name is AS400lib_as400tbl)    
-**-SQLdrop**     The SQL server table is dropped before a new table is created. (optional. 'DROP TABLE IF EXISTS')   
-**-SQLdropOnly** The SQL server table is dropped, no new table is created or copied. (optional. 'DROP TABLE IF EXISTS')   
-**-numlog**      How often the commit is done and the insert statement is shown in the log. (default is 1).    
+**-run**          To actually do the copy. -norun only checks the connections and the existence of the  AS400 table.    
+**-AS400host**    The AS400 host name or IP address.   
+**-AS400port**    The AS400 port number. (optional, the default port is 8471)."  
+**-AS400user**    The AS400 username."  
+**-AS400pw**      The AS400 password.  
+**-AS400lib**     The AS400 library name.  
+**-AS400tbl**     The AS400 table name.  
+**-AS400where**   The AS400 where statement (optional, like: old='A' and lgtyp='L'.   
+**-SQLhost**      The SQL server host name or IP address.   
+**-SQLport**      The SQL server port number. (optional, the default port is 1433).  
+**-SQLisec**      Y or N. The SQL server integrated security is used to log on.  
+**-SQLuser**      The SQL server username.    (optional. Used if '-SQLisec N').  
+**-SQLpw**        The SQL server password.    (optional. Used if '-SQLisec N').  
+**-SQLdbase**     The SQL server database name.  
+**-SQLtbl**       The SQL server table name.  (optional. Default name is AS400lib_as400tbl)    
+**-SQLdrop**      The SQL server table is dropped before a new table is created. (optional. 'DROP TABLE IF EXISTS')   
+**-SQLdropOnly**  The SQL server table is dropped, no new table is created or copied. (optional. 'DROP TABLE IF EXISTS')   
+**-Char2Varchar** Fields of type CHAR is converted to VARCHAR.   
+**-numlog**       How often the commit is done and the insert statement is shown in the log. (default is 1).    
 
 Restrictions:     
 Because the rules in SQL server are more restricted in the SQL server than As400 some changes may occur.     
@@ -270,7 +273,7 @@ A dollar sign ($) in the field name is changed to a 'S' and the prefix '_R' is a
 An 'at' sign (@) in the field name is changed to a 'A' and the prefix '_R' is added.    
 
 Some words are prohibited to use as filed names in the SQL server but not in the AS400.     
-The words DESC,OPEN,PROC,FROM,OPTION,USER,FILE,KEY is prefixed with '_R'.    
+The words DESC,OPEN,PROC,FROM,OPTION,USER,FILE,KEY,IN,IS is suffixed with '_R' to be allowed in SQL-server.    
 
 A field length can be very log in the AS400 but the maximum in the SQL server is 8000. So any field longer than 8000 is shortened to 8000.    
 
