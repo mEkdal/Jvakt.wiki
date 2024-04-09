@@ -269,14 +269,14 @@ If not present the **-SQLuser** and **-SQLpw** parameters is used.
 
 Restrictions:     
 Because the rules in SQL server are more restricted in the SQL server than As400 some changes may occur.     
-A dollar sign ($) in the field name is changed to a 'S' and the prefix '_R' is added.     
-An 'at' sign (@) in the field name is changed to a 'A' and the prefix '_R' is added.    
+A dollar sign ($) in the field name is changed to a 'S' and the sufix '_R' is added.     
+An 'at' sign (@) in the field name is changed to a 'A' and the sufix '_R' is added.    
 
-Some words are prohibited to use as filed names in the SQL server but not in the AS400.     
+Some words are prohibited to use as field names in the SQL server but not so in the AS400.     
 The words DESC,OPEN,PROC,FROM,OPTION,USER,FILE,KEY,IN,IS is suffixed with '_R' to be allowed in SQL-server.    
 
-A field length can be very log in the AS400 but the maximum in the SQL server is 8000. So any field longer than 8000 is shortened to 8000.    
+A field length can be very long in the AS400 but the maximum in the SQL server is 8000. So any field longer than 8000 is shortened to 8000.    
 
-The number of fields in the SQL server is 1024. If more fields is present the copy is aborted.         
+The number of fields in the SQL server is limited to 1024. If more fields is present the copy is aborted.         
 
 The maximum row size is restricted to 8060 in SQL-server. If the row size exceeds this value it might help using the **-Char2Varchar** switch.    
