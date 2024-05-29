@@ -8,6 +8,7 @@ The fields state, prio, type, chkday, chktim and accerr are fields sometimes in 
 ### state	A=Active I=Inactive D=Dormant
 **A** is the default value set in an auto-created row.    
 **D** means any errors regarding the row is visible in the Console but no mail or SMS text messages are issued.     
+**H** means any messages regarding the row is moving directly to history and is not shown in the console.     
 **I** means the row is ignored.
 
 ### id	Descriptive key
