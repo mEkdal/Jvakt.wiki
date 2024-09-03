@@ -75,11 +75,25 @@ SendSMS sends a SMS text message whenever the status has changed either way, pos
 The prio must be below 30. It is used for more important issues to SMS text interested parties.     
 SendSMS sends SMS text decided by the CheckStatus program. The Status table is read and updated regarding SMS issues.      
 The property toSMS in file **jVakt.properties** is read to decide the interested parties.       
+The properties SMShost and SMSport is also read from the Jvakt.Properties file in order to find the Cinterion box on the network.      
 
 Sample startup scripts (win):         
 **SendSMS.cmd:**          
 @rem - The SendSMS.cmd should be started by the Task Scheduler every minute.          
 **java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.SendSMS -config D:\Jvakt-console\config >> SendSMS.log 2> SendSMSE.log**     
+
+## SendSMShttp     
+Use a "**Telonika RUT241 router/modem**" to be able to send SMS using HTTP. Google it and you will easily find such a modem.       
+SendSMShttp sends a SMS text message whenever the status has changed either way, positive or negative.     
+The prio must be below 30. It is used for more important issues to SMS text interested parties.     
+SendSMShttp sends SMS text decided by the CheckStatus program. The Status table is read and updated regarding SMS issues.      
+The property toSMS in file **jVakt.properties** is read to decide the interested parties.       
+The properties SMSuser, SMSpwd, SMShost and SMSport is also read from the Jvakt.Properties file in order to find the Telonika box on the network.      
+
+Sample startup scripts (win):         
+**SendSMS.cmd:**          
+@rem - The SendSMS.cmd should be started by the Task Scheduler every minute.          
+**java -cp C:\JavaSrc;C:\JavaSrc\postgresql.jar Jvakt.SendSMShttp -config D:\Jvakt-console\config >> SendSMShttp.log 2> SendSMSEhttp.log**     
 
 ## SendMail30
 SendMail30 sends mail whenever a status row has changed either way.
