@@ -14,7 +14,7 @@ If the Jvakt.Server would need more menory use x64 with the -Xmx parameter
 Like:   
 **C:\Java\jdk64\bin\java.exe -Xmx4096m -Xms1024m -cp Jvakt.jar;postgresql.jar Jvakt.Server -log -config C:\JavaSrc > Server.log 2> ServerE.log**    
 
-## jar files   
+## JAR files   
 
 ### Jvakt.jar    
 [https://github.com/mEkdal/Jvakt/blob/master/Jvakt.jar](https://github.com/mEkdal/Jvakt/blob/master/Jvakt.jar)    
