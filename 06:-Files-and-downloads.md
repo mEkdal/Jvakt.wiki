@@ -70,6 +70,7 @@ Maybe ojdbc7.jar is better with a new Oracle DB but the ojdbc6 has worked fine s
 ### jt400.jar    
 
 [JTOpen: The Open Source version of the IBM Toolbox for Java ](https://github.com/IBM/JTOpen/)  
+[Download jt400.jar](https://github.com/IBM/JTOpen/releases)
 
 You will find **jt400.jar** inside the downloaded zip file.    
 [Documentation of JT400](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_71/rzahh/page1.htm)
