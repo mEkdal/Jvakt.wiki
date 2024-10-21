@@ -59,6 +59,8 @@ You must use the 32-bit or 64 bit version depending on if the java is 32 or 64 b
 
 ### ojdbc6.jar    
 
+NOTE: The Oracle jar isn't included in the Jvakt.jar file, but is needed in the -cp path when monitoring Oracle DBs.
+
 [Oracle Database 11 JDBC Drivers](https://www.oracle.com/se/database/technologies/jdbcdriver-ucp-downloads.html)      
 [Oracle Database 12 JDBC Driver](https://www.oracle.com/database/technologies/jdbc-drivers-12c-downloads.html)   
 
