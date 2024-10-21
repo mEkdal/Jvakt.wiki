@@ -86,6 +86,7 @@ Download of the binary jar can be made from here: https://commons.apache.org/pro
 ### gson.jar
 The homepage of gson is here:  https://github.com/google/gson/      
 Download of the binary jar can be made from here: https://search.maven.org/artifact/com.google.code.gson/gson     
+or [Download gson](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.11.0/)     
 
 ### syslog4j-0.9.61.jar    
 The homepage of syslog4j is here:  https://github.com/graylog-labs/syslog4j-graylog2/ and http://www.syslog4j.org/           
