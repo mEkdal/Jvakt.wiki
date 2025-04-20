@@ -66,6 +66,7 @@ CREATE TABLE IF NOT EXISTS Status (
         msg30 character varying(1),    
         msgdat30 timestamp without time zone,    
         chktimto TIME,
+        recid   varCHAR(255),       
 	PRIMARY KEY ( id, prio, type ));  
 
 COMMENT ON TABLE status IS 'Status of the agents';  
@@ -92,6 +93,7 @@ COMMENT ON COLUMN status.smsdat  IS 'Time the SMS routine was triggered';
 COMMENT ON COLUMN status.msg30   IS 'Blank,M,R,S or T. To be handled by the MSG30 routine';  
 COMMENT ON COLUMN status.msgdat30 IS 'Time the MSG30 routine was triggered';  
 COMMENT ON COLUMN status.chktimto  IS 'The end time for check';  
+COMMENT ON COLUMN status.recid   IS 'Field used by plugin 1';  
 GRANT select on status to "console";    
 GRANT update on status to "console";    
 GRANT insert on status to "console";
@@ -120,7 +122,7 @@ COMMENT ON COLUMN Console.credat  IS 'The time when row was added';
 COMMENT ON COLUMN Console.status  IS 'OKAY or not';  
 COMMENT ON COLUMN Console.body    IS 'text by the agent';  
 COMMENT ON COLUMN Console.agent   IS 'Description of the reporting agent';  
-COMMENT ON COLUMN Console.recid  IS 'Field used by plugin 1';  
+COMMENT ON COLUMN Console.recid   IS 'Field used by plugin 1';  
 
 
 GRANT select on console to "console";
@@ -172,4 +174,6 @@ CREATE INDEX IF NOT EXISTS ix_credat
 
 ## Add missing columns         
 ALTER TABLE console      
+ADD COLUMN recid varCHAR(255);      
+ALTER TABLE status      
 ADD COLUMN recid varCHAR(255);      
