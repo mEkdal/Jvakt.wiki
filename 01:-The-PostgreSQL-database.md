@@ -65,7 +65,7 @@ CREATE TABLE IF NOT EXISTS Status (
         smsdat	timestamp,   
         msg30 character varying(1),    
         msgdat30 timestamp without time zone,    
-        chktimto TIME,
+        chktimto TIME,      
         recid   varCHAR(255),       
 	PRIMARY KEY ( id, prio, type ));  
 
