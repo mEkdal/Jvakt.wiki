@@ -39,7 +39,7 @@ Older versions won't work anymore.
 
 Jakarta mail 2.1 also works but you need to run Jvakt using Java version 11 or higher. (It's tested with Java 17.)     
 In this case you will need jakarta.activation-api-2.1.3.jar, angus-activation-2.0.2.jar,     
-jakarta.mail-api-2.1.3.jar and angus.mail-2.0.2.jar.   
+jakarta.mail-api-2.1.3.jar and angus.mail-2.0.3.jar.   
 
 [Download mail API](https://repo1.maven.org/maven2/jakarta/mail/jakarta.mail-api/2.1.3/)
 [Download activation API](https://repo1.maven.org/maven2/jakarta/activation/jakarta.activation-api/2.1.3/)          
