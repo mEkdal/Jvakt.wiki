@@ -27,7 +27,7 @@ commons.codec.jar, gson.jar, jakarta.activation-api.jar, jakarta.mail.jar, jfree
 [PostgreSQL JDBC Driver Download](https://jdbc.postgresql.org/download/)    
 If you are using Java 8 or newer then you should use the JDBC 4.2 version.
 
-### jakarta.mail.jar 2.0    
+### jakarta.mail.jar     
 [Read about the Jakarta Mail project](https://projects.eclipse.org/projects/ee4j.mail)  
 
 Both the **jakarta.mail-2.0.1.jar** and **jakarta.activation-api-2.0.1.jar** or newer is needed.  
