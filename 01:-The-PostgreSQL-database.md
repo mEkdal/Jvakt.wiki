@@ -172,7 +172,7 @@ CREATE INDEX IF NOT EXISTS ix_credat
     WITH (deduplicate_items=True)      
     TABLESPACE pg_default;     
 
-## Add missing columns         
+## Add columns maybe missing in old tables         
 ALTER TABLE console      
 ADD COLUMN recid varCHAR(255);      
 ALTER TABLE status      
