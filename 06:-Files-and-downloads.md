@@ -8,7 +8,7 @@
 
 [AdoptOpenJDK](https://adoptopenjdk.net/index.html)
 
-Jvakt is mainly tested with penJDK 8 (LTS) with JVM HotSpot. Both x64 and x86 is fine. 
+Jvakt is mainly tested with OpenJDK 8 (LTS) with JVM HotSpot. Both x64 and x86 is fine. 
 If the Jvakt.Server would need more menory use x64 with the -Xmx parameter    
 
 Like:   
